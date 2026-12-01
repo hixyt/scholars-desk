@@ -1,0 +1,2388 @@
+[
+  {
+    "id": "2611.37957",
+    "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+    "abstract": "As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions that change how they ordinarily use tools and communicate. Moreover, users often make requests through end-user harnesses, such as Hermes and OpenClaw, which change how models act. Therefore, a tool-use benchmark for such tasks must use realistic service interfaces, support multi-turn user interaction, assess instruction-based behavioral steering, and compare models across harnesses. Trustworthy evaluation also requires distinguishing agent failures from errors introduced by the infrastructure, harness integrations, user simulators, or verifiers. We present MultiVerse, a benchmark for cross-service delegation that simulates 35 real-world services with 809 tools in a self-contained sandbox. Its tasks include behavioral instructions and multi-turn settings that test whether agents seek missing information from a reticent user simulator. We compare nine proprietary and three open-weight models on the same tasks under one bare harness (a simple loop) and four end-user harnesses. The strongest model-harness pair achieves a mean success rate of 70.0%, compared with 52.4% with an open-weight model. Instruction-following weaknesses differ across constraints and models. Agents struggle to obtain user-held information: in the multi-turn setting, 29.5% of attempts end without the agent consulting the user for information needed to solve the task. No harness is consistently best. On average, end-user harnesses perform nearly identically to the bare harness, despite large gains and losses for particular model-harness-setting combinations. MultiVerse enables the community to reliably test agent improvements in the various aspects that matter in real-world tool use.",
+    "authors": [
+      "Sohee Yang",
+      "Selcuk Gun",
+      "Nora Kassner",
+      "Rafael Mosquera-Gómez",
+      "Minsuk Chang",
+      "Yennie Jun",
+      "Yuan Shangguan",
+      "Julie Liu",
+      "Idan Heimlich Shtacher",
+      "Michele Bevilacqua",
+      "Yang Song",
+      "Abhijit Rao",
+      "Sun Jae Lee",
+      "Eric Zhu",
+      "Chenmei Li",
+      "Palak Jain",
+      "Abhirut Gupta",
+      "Jifan Zhu",
+      "Shashi Narayan",
+      "Stephan Lee",
+      "Prateek Kolhar",
+      "Anirudha Rayasam",
+      "Xiaowei Li",
+      "Kurt Bollacker",
+      "Peter Mattson",
+      "Mor Geva",
+      "Max Bartolo",
+      "Sebastian Riedel"
+    ],
+    "published": "2026-11-27T18:59:57Z",
+    "url": "https://arxiv.org/abs/2611.37957",
+    "pdf_url": "https://arxiv.org/pdf/2611.37957.pdf",
+    "categories": [
+      "cs.AI",
+      "cs.CL"
+    ],
+    "primary_category": "cs.AI",
+    "sources": [
+      "arxiv",
+      "huggingface"
+    ],
+    "huggingface": {
+      "upvotes": 16,
+      "num_comments": 3,
+      "discussion_id": "6b0d16abeb603bd10fd37c60"
+    },
+    "matched_topics": [
+      "AI tools for non-programmers"
+    ],
+    "matched_keywords": [
+      "end-user"
+    ]
+  },
+  {
+    "id": "2611.37941",
+    "title": "COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields",
+    "abstract": "Everyday manipulation requires both reasoning and dexterity. A robot must interpret vague instructions, distinguish targets from similar distractors, keep track of progress, and plan spatial arrangements, while also performing precise, coordinated actions. Vision-language model (VLM) agents handle the reasoning well, but they are too slow and coarse for real-time control, whereas visuomotor policies show the opposite strengths. We present COMPASS (COMpiled Potentials for Action Selection and Steering), which bridges agentic reasoning and dexterous control through compiled task fields. Before execution, the agent reasons about the instruction and the scene, compiling its decisions into a stateful potential field over the policy's action space. At run time, the field evaluates each action chunk proposed by a frozen visuomotor policy. It keeps chunks that make progress, corrects those that deviate from the agent's decisions, and leaves the policy in full control near each target. With no agent queries in the control loop, execution remains smooth while preserving the policy's reactivity and robustness during contact-rich manipulation. On four real-world bimanual tasks, COMPASS improves the average success rate from 6.7% to 76.7%. Further experiments highlight the complementary roles of agent reasoning and policy motor skills. Project page: https://compass-field.github.io",
+    "authors": [
+      "Xiaoshen Han",
+      "Jiahang Cao",
+      "Xinghang Li",
+      "Tao Kong",
+      "Hang Lai",
+      "Weinan Zhang"
+    ],
+    "published": "2026-11-27T18:58:09Z",
+    "url": "https://arxiv.org/abs/2611.37941",
+    "pdf_url": "https://arxiv.org/pdf/2611.37941.pdf",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.CV"
+    ],
+    "primary_category": "cs.RO",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "LLM agents for everyday work"
+    ],
+    "matched_keywords": [
+      "agentic"
+    ]
+  },
+  {
+    "id": "2611.37936",
+    "title": "Bench the Weights: Can AI Agents Debug Neural Networks?",
+    "abstract": "Weight-space programming, the ability to read a network's weights and edit them directly without gradients, is an emerging capability of coding agents. We introduce Bench the Weights, a benchmark that tests whether AI agents can debug neural networks in weight space. Each of its 42 problems is a public pretrained network, from seven domains and with up to 230 million parameters, in which a bug-injection agent has placed two or three targeted bugs. The bugs touch at most 3% of the weights, are hard to spot, resist simple workarounds and can be reversed exactly. A solver agent receives the modified network with 25 minutes and 50 forward passes on a CPU, no gradients and no indication that anything has been changed, and we score the share of the lost performance it recovers on a hidden test split. Across 19 frontier models running in their providers' harnesses, the best agent, GPT-6.2 Astra in Codex, recovers 80% on average and solves 30 to 31 of the 42 problems, with at least 75% recovery, while most models recover between 10% and 38%. Trajectory analysis shows that agents usually locate the bugs but often undo correct edits that do not yet improve the score. Performance increases with more time, from 25% to 83% for Gemini 4 Neon at two hours, and has improved quickly across model releases.",
+    "authors": [
+      "Robin Faro",
+      "Antonio Lopardo",
+      "Andrea Miele",
+      "Aurelien Lucchi",
+      "Ilija Bogunovic"
+    ],
+    "published": "2026-11-27T18:57:10Z",
+    "url": "https://arxiv.org/abs/2611.37936",
+    "pdf_url": "https://arxiv.org/pdf/2611.37936.pdf",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CL"
+    ],
+    "primary_category": "cs.LG",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "LLM agents for everyday work"
+    ],
+    "matched_keywords": [
+      "ai agents"
+    ]
+  },
+  {
+    "id": "2611.37906",
+    "title": "A Proactive Longitudinal Clinical Agent for ICU Monitoring",
+    "abstract": "Intensive care unit (ICU) monitoring requires continuous integration of evolving patient records, yet conventional alarm systems lack comprehensive contextual explanations and patient-specific adaptability, generating redundant alerts and still burdening clinicians with repeated review. We developed ICUGuardian, a longitudinal clinical agentic assistant powered by large-language models. It is a multi-agent system with chronological clinical memory that coordinates ICU-specific tools and draws on clinical guidelines to support proactive monitoring and free-text interaction with clinicians. In time-gated replay evaluation with 317.5 patient-days (7,742 hourly decision points) from MIMIC-IV, eICU-CRD and NWICU, ICUGuardian achieved the highest F1 for intervention anticipation and deterioration detection among rule-based, machine-learning and five single-agent LLM baselines. Compared with the GPT-5.5 single-agent baseline with basic memory support, Qwen3.5-based ICUGuardian increased intervention recall from 54.1% to 78.7% with 43.9% fewer alerts and reduced question-answering hard failures from 16.9% to 7.6%, alongside consistent improvements over the same-backbone Qwen3.5 baseline. In source-blinded manual review, ICU physicians judged 82.6% of alert times appropriate, typically hours before treatment, and in interactive use rated 93.7% of answers usable and 97.6% free of safety concerns. These results support language-model agents with persistent memory as clinician-supervised assistants for ICU monitoring.",
+    "authors": [
+      "Qian Yang",
+      "Pengcheng Qiu",
+      "Qiaoyu Zheng",
+      "Kai Wang",
+      "Shanhua Tang",
+      "Yue Qiu",
+      "Weidi Xie",
+      "Ya Zhang",
+      "Chaoyi Wu"
+    ],
+    "published": "2026-11-27T18:48:28Z",
+    "url": "https://arxiv.org/abs/2611.37906",
+    "pdf_url": "https://arxiv.org/pdf/2611.37906.pdf",
+    "categories": [
+      "cs.AI"
+    ],
+    "primary_category": "cs.AI",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "LLM agents for everyday work",
+      "AI in health"
+    ],
+    "matched_keywords": [
+      "agentic",
+      "clinical",
+      "clinician",
+      "clinicians",
+      "patient"
+    ]
+  },
+  {
+    "id": "2611.37857",
+    "title": "Monitoring Activations for Real-Time Detection of Cyber Misuse",
+    "abstract": "A large language model (LLM) that helps a defender secure a system can also assist a user attempting to compromise it. To prevent harmful misuse of LLMs, monitors can be used to recognize when a user starts misusing it and when the LLM starts to provide harmful assistance. However, using a second LLM to check each step of an agentic interaction adds significant inference cost and latency often making this impractical. We introduce Iris Cyber Probe (ICP), a small recurrent classifier that reads the deployed model's activations at every token. We train ICP on top of Beam-501B-A23B using over a million labeled chunks of agentic traces sourced from automated red teaming and vendors where labels identify harmful user requests and model assistance. ICP detects 93.1% of harmful test chunks compared with 72.7% from a Kimi K3 text monitor, when calibrated to flag at most 5% of benign validation traces. For practical real-time use, we integrate ICP into vLLM and SGLang. With SGLang, we measure only a 0.6% reduction in output throughput at 64 concurrent users when the probe runs on one additional GPU.",
+    "authors": [
+      "Carlo Alfano",
+      "Adam Stein",
+      "Neil Gollapudi",
+      "David Renardy",
+      "Nick Fram"
+    ],
+    "published": "2026-11-27T18:12:13Z",
+    "url": "https://arxiv.org/abs/2611.37857",
+    "pdf_url": "https://arxiv.org/pdf/2611.37857.pdf",
+    "categories": [
+      "cs.CR",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "primary_category": "cs.CR",
+    "sources": [
+      "arxiv",
+      "huggingface"
+    ],
+    "huggingface": {
+      "upvotes": 5,
+      "num_comments": 1,
+      "discussion_id": "6b0d8dada1241fb37f007ba2"
+    },
+    "matched_topics": [
+      "LLM agents for everyday work",
+      "Trust and safety"
+    ],
+    "matched_keywords": [
+      "agentic",
+      "red teaming"
+    ]
+  },
+  {
+    "id": "2611.37850",
+    "title": "Privacy Amplification by Shuffling via Random Allocation among Clones",
+    "abstract": "Shuffling is the batch sampling scheme used in most practical implementations of differentially private stochastic gradient descent (DP-SGD). Privacy amplification by shuffling is also the basis of the shuffle model of differential privacy, which is deployed in industry. Yet the privacy analysis of shuffling lags behind that of Poisson subsampling, the scheme assumed in the standard analysis of DP-SGD. For Gaussian noise addition, the known bounds for shuffling lose a factor of $\\sqrt{\\ln(n/δ)}$ in $\\varepsilon$ relative to Poisson subsampling, and no numerically accurate accountant is available. In this work we give a new general analysis of shuffling based on a reduction to $1$-out-of-$m$ random allocation, a sampling scheme for which nearly tight and efficiently computable privacy bounds were recently established. Here $m\\approx e^{-\\varepsilon_0}n$, where $n$ is the number of shuffled elements and $\\varepsilon_0$ is the privacy parameter of each step for $δ_0\\approxδ/n$. For the Gaussian mechanism with noise scale $σ=Ω(\\sqrt{\\ln(n/δ)})$ and $\\ln(n/δ)=O(\\sqrt n)$, the reduction gives the asymptotically optimal $\\varepsilon=O\\bigl(\\sqrt{\\ln(1/δ)}/(σ\\sqrt n)\\bigr)$. Further, as the noise level grows, the bound approaches that of random allocation up to a factor $1+o(1)$, provided that $δ$ decays sufficiently fast. The reduction also gives a dominating privacy loss distribution for shuffling, which composes across multiple passes with independent permutations and yields an accurate privacy accountant. At moderate and high noise the resulting bounds are close to those of random allocation. For the low-noise regime, where shuffling is substantially less private, we establish tighter lower bounds on an explicit shuffled Gaussian instance and show that our upper bounds closely track them.",
+    "authors": [
+      "Vitaly Feldman",
+      "Moshe Shenfeld"
+    ],
+    "published": "2026-11-27T18:10:14Z",
+    "url": "https://arxiv.org/abs/2611.37850",
+    "pdf_url": "https://arxiv.org/pdf/2611.37850.pdf",
+    "categories": [
+      "cs.LG"
+    ],
+    "primary_category": "cs.LG",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "Trust and safety"
+    ],
+    "matched_keywords": [
+      "privacy"
+    ]
+  },
+  {
+    "id": "2611.37841",
+    "title": "Generalization, Explainability and Limitation of Weight-Space Programming",
+    "abstract": "The surprising ability of large language models (LLMs) to work directly on the weights of neural networks, known as weight-space programming, may be a genuine capability, or a limited one that is largely explained by their familiarity with widely used architectures. The evidence so far comes from few experiments on such architectures, and how far the ability generalizes to new networks and tasks remains unclear. We introduce the Weight Engineering Benchmark (WEBench), with 210 tasks in 56 families that cover 10 categories of operations for creating, modifying and analyzing networks. We deliberately focused on small networks so that failures cannot be attributed to scale. Each task family is hardened by varying one design factor at a time, to find where its pass rate declines. Every task has at least 3 instances, in many cases on different networks. We evaluated GPT-6-Astra (Astra) once on each instance in an agentic setup, with up to 90 replies and at most 50 runs of a network. Astra passed 1,218 of 1,461 scored instances (83%). It generalized to networks with rare sine or triangle-wave units and to sequences of a million steps, and it passed all 448 instances in which the weights alone determine the answer. Many of its successes can be explained by techniques that a human can follow and check, such as the Chinese remainder theorem, covariances solved from stored statistics, and exact proofs. Its generalization nevertheless has a clear limit. Astra failed in all 10 categories, and 8 of them contain tasks on which it failed the majority of the instances. Almost all of its failures arise where the weights were learned and the answer depends on real data that it cannot see. In the failures that we analyzed, it had acted on a wrong assumption without a check that could expose it. Task statements, weights and records of all attempts are at https://github.com/StanfordBioinformatics/WEBench.",
+    "authors": [
+      "Ali Sharifi-Zarchi",
+      "Amir Bahmani"
+    ],
+    "published": "2026-11-27T18:03:35Z",
+    "url": "https://arxiv.org/abs/2611.37841",
+    "pdf_url": "https://arxiv.org/pdf/2611.37841.pdf",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "primary_category": "cs.LG",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "LLM agents for everyday work"
+    ],
+    "matched_keywords": [
+      "agentic"
+    ]
+  },
+  {
+    "id": "2611.37840",
+    "title": "Learning Privately from Graphs: Privacy Amplification via Structured Subsampling",
+    "abstract": "Privacy-preserving machine learning on graphs is characterized by a unique privacy-utility trade-off: to make accurate predictions, models must aggregate information across neighborhoods of multiple nodes, but this aggregation allows private features and relations to propagate throughout the graph. This trade-off has precluded the effective use of differentially private stochastic gradient descent (DP-SGD), since a single node is likely to influence many gradients in a batch. We address this gap by studying privacy amplification under structured subsampling schemes, which combine neighborhood sampling and random edge-dropping to limit per-node contributions and thus amplify privacy guarantees. By characterizing the privacy loss of our mechanism under composition of multiple training steps, we enable the use of arbitrary graph learning architectures for privacy-preserving learning on graphs while attaining state-of-the-art performance in graph learning tasks. More broadly, our results extend privacy amplification beyond the independent-record setting, offering a foundation for enhancing the privacy guarantees of differentially private graph learning.",
+    "authors": [
+      "Amit Saha",
+      "Kevin Jacob",
+      "Pan Li",
+      "Jan Schuchardt"
+    ],
+    "published": "2026-11-27T18:02:54Z",
+    "url": "https://arxiv.org/abs/2611.37840",
+    "pdf_url": "https://arxiv.org/pdf/2611.37840.pdf",
+    "categories": [
+      "cs.LG",
+      "cs.CR"
+    ],
+    "primary_category": "cs.LG",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "Trust and safety"
+    ],
+    "matched_keywords": [
+      "privacy"
+    ]
+  },
+  {
+    "id": "2611.37768",
+    "title": "Staged Contrastive Pretraining of Heterogeneous Pathology Cohorts: Aligning H&E with IHC, Transcriptomics, and Proteomics",
+    "abstract": "Accurate HER2 assessment guides breast cancer therapy, yet most deep learning approaches rely on a single stain or modality and a single cohort. The motivation of the study is driven by the need to understand the implications of both transcriptomics and proteomics data in informing multimodal contrastive learning of heterogeneous pathology. In addition, we seek to know if staged pairing of multimodal data can improve HER2 scoring since HER2-low matters clinically and H&E-only scoring is hard. We aim to leverage this multimodal contrastive learning to improve tumor classification, HER2 scoring, and typing of expressed protein. We present a multimodal self-supervised pretraining framework that learns a shared representation from paired H&E and IHC images, transcriptomics, and proteomics. Because no public dataset provides all four modalities for the same patients, we pretrain on three complementary sources: ACROBAT (H&E-IHC), TCGA-BRCA (H&E-RNA), and CPTAC-BRCA (H&E-protein), in a staged learning approach through warm starts with incremental modality pairing. A presence-masked loss handles modalities that are missing from each sample, so partially paired data can be used without imputation. Our contribution is the combination of cross-source, missing-modality-aware multimodal pretraining with pathology-specific downstream tasks, not a new contrastive objective.",
+    "authors": [
+      "Olaide N. Oyelade",
+      "Hui Wang"
+    ],
+    "published": "2026-11-27T17:10:23Z",
+    "url": "https://arxiv.org/abs/2611.37768",
+    "pdf_url": "https://arxiv.org/pdf/2611.37768.pdf",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "primary_category": "cs.CV",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "AI in health"
+    ],
+    "matched_keywords": [
+      "patients"
+    ]
+  },
+  {
+    "id": "2611.37749",
+    "title": "Learning Patient Representations from Partial Observations through Reconstruction and Latent Prediction",
+    "abstract": "Intensive-care records only provide partial observations of a patient: measurements are sparse, irregular and noisy, and their choice and timing follow clinical practices that vary across clinicians and hospitals. Moreover, clinical risk and diagnosis predictions are most useful early on in a stay, and labels for these tasks are scarce and costly to acquire, as many require expert review. Self-supervised pretraining can learn the structure of large unlabelled cohorts and yield reusable representations, but its dominant objectives, masked reconstruction and forecasting, operate in input space: they supervise the representation only through errors on individual measured values, which incentivizes retaining low-level detail instead of semantics. We introduce GLIMPSE (Global Latent Inference and Masked Prediction for Sparse EHR), a sparse masked autoencoder that encodes only observed measurements and adds a latent prediction objective whose target lies largely outside its context: it predicts the representation of a whole stay from a glimpse of it. On two adult and one paediatric cohort, GLIMPSE learns better representations than state-of-the-art self-supervised encoders for mortality, length-of-stay and diagnosis prediction, and its advantage over these encoders grows when labels are scarce and holds when observations are limited.",
+    "authors": [
+      "Max Krähenmann",
+      "Andrea Agostini",
+      "Simon Böhi",
+      "Moritz Vandenhirtz",
+      "Julia E. Vogt",
+      "Thomas M. Sutter",
+      "Ece Ozkan"
+    ],
+    "published": "2026-11-27T16:55:35Z",
+    "url": "https://arxiv.org/abs/2611.37749",
+    "pdf_url": "https://arxiv.org/pdf/2611.37749.pdf",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "primary_category": "cs.LG",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "AI in health"
+    ],
+    "matched_keywords": [
+      "clinical",
+      "clinicians",
+      "patient"
+    ]
+  },
+  {
+    "id": "2611.37682",
+    "title": "Beyond Sparse Prompts: Reference-Guided Progressive Prototype-Prompted SAM for Vessel Segmentation",
+    "abstract": "Vessel segmentation across diverse anatomies and imaging modalities remains challenging due to complex vascular morphologies, large-scale variations, and low contrast. Although foundation models such as the Segment Anything Model (SAM) have shown promising generalization, their conventional sparse prompting at the initial decoding stage provides limited guidance for recovering fine vascular structures. Moreover, the original decoder struggles to preserve tiny vessels and fine-grained details. In this work, we go beyond conventional sparse prompting by proposing reference-guided progressive prototype-prompted SAM (RPP-SAM) for 2D vessel segmentation. It incorporates vascular prompt embeddings into every upsampling stage through a dedicated attention mechanism, enabling progressive refinement of multi-scale vascular features during decoding. However, vascular prototypes typically require ground-truth masks, which are unavailable during inference. To address this, we propose reference-guided vascular prototype learning, which estimates query-specific prototypes from top-$k$ vascular reference graphs retrieved from a database, eliminating the need for query mask annotations at inference. Together, these components enable fully automatic segmentation while preserving fine-grained vascular characteristics. Extensive experiments on 20 public datasets across multiple anatomies and imaging modalities demonstrate that RPP-SAM consistently outperforms existing general medical and vessel-specific segmentation foundation models, improving the overall Dice and IoU by 2.78 and 4.45 percentage points on average, respectively. Code and model weights will be publicly released.",
+    "authors": [
+      "Donghang Lyu",
+      "Zichen Zhang",
+      "Oleh Dzyubachyk",
+      "Marius Staring"
+    ],
+    "published": "2026-11-27T16:15:06Z",
+    "url": "https://arxiv.org/abs/2611.37682",
+    "pdf_url": "https://arxiv.org/pdf/2611.37682.pdf",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "primary_category": "cs.CV",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "AI in health"
+    ],
+    "matched_keywords": [
+      "medical"
+    ]
+  },
+  {
+    "id": "2611.37679",
+    "title": "ChipArc: Auditable Multi-Agent RTL Generation, Repair and Optimization with Verifier-Gated Memory",
+    "abstract": "Register-transfer level (RTL) code must be both functionally correct and physically efficient in timing, area, and energy, yet LLM-based RTL agents draft plausible designs without being able to certify correctness or reliably guide repair. We present ChipArc, an auditable multi-agent framework in which models propose RTL and diagnose failures while a deterministic controller verifies each candidate and promotes only strictly verified improvements, recording every decision for offline audit. A key design choice is a single verifier-gated global memory shared across concurrent agents: each stores a bounded record of an evaluated repair (hypothesis, change, and verifier-measured outcome), so agents reuse one another's verified experiences across tasks, while excluding current-task and hidden assets (e.g., golden references). Using Kimi K3, ChipArc solves 89 of 92 tasks in CVDP's non-commercial agentic code-generation subset at the lowest mean model cost per pass among the evaluated systems. On the 43 verifier-valid ChipBench Verilog-generation tasks, it solves a mean of 38 tasks, compared with 34 for ACE-RTL and 27 for MAGE. A controlled ablation shows the shared memory raises repair coverage by about 12%. Finally, we carry the same verifier-controlled discipline all the way to physical optimization of a GCD/RSA accelerator, reporting reductions in area, delay, and energy; a bounded formal gate also exposes a protocol bug that both the functional harness and a separate 24-test regression miss.",
+    "authors": [
+      "Kaili Wang",
+      "Ben Stoffelen",
+      "Alejandra Lopez de Aberasturi Gomez",
+      "Diederik M. Roijers",
+      "Ludovic Denoyer",
+      "Joyjit Kundu"
+    ],
+    "published": "2026-11-27T16:13:18Z",
+    "url": "https://arxiv.org/abs/2611.37679",
+    "pdf_url": "https://arxiv.org/pdf/2611.37679.pdf",
+    "categories": [
+      "cs.AR",
+      "cs.AI",
+      "cs.MA"
+    ],
+    "primary_category": "cs.AR",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "LLM agents for everyday work"
+    ],
+    "matched_keywords": [
+      "agentic"
+    ]
+  },
+  {
+    "id": "2611.37670",
+    "title": "SkillACE: Fine-Grained Agent Skill Evolution via an Adaptive Error Taxonomy",
+    "abstract": "Skill self-evolution enables large language model (LLM) agents to accumulate reusable procedural knowledge from execution experience without updating parameters. Existing methods either consolidate this experience into a single shared Skill or maintain a library of Skills, each revised with feedback from the tasks that invoke it. Tasks sharing a Skill, however, often fail for different reasons, so each revision mixes unrelated errors and a rule that fixes one error interferes with other tasks. We argue that error categories are the natural unit for organizing and revising Skills, because failures that share an error call for the same correction. Since these errors vary across environments and only surface during execution, we propose SkillACE, which induces an adaptive error taxonomy from observed failures and pairs each category with one fine-grained Skill revised only with that category's failures. Because this pairing persists throughout evolution, the correction for each error accumulates in its own Skill. On four agentic benchmarks, SkillACE outperforms all compared baselines, improving the average score by 11.5 points over using no Skill, and its Skills transfer effectively to other LLMs. These results establish the adaptive error taxonomy as an effective unit for accumulating agent experience.",
+    "authors": [
+      "Kangcheng Luo",
+      "Weijia Zhang",
+      "Jue Zhang",
+      "Yiming Jia",
+      "Zhe Li",
+      "Xuzheng Chen",
+      "Chenglei Shen",
+      "Shuheng Cao",
+      "Hongyi Du",
+      "Yijie Lu",
+      "Xingyuan Lu",
+      "Zhenwei An",
+      "Kun Xu",
+      "Yansong Feng"
+    ],
+    "published": "2026-11-27T16:06:37Z",
+    "url": "https://arxiv.org/abs/2611.37670",
+    "pdf_url": "https://arxiv.org/pdf/2611.37670.pdf",
+    "categories": [
+      "cs.CL"
+    ],
+    "primary_category": "cs.CL",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "LLM agents for everyday work"
+    ],
+    "matched_keywords": [
+      "agentic"
+    ]
+  },
+  {
+    "id": "2611.37669",
+    "title": "BRACE: Calibrated Multi-View Tabular Ensembles for Interbank Credit Rating and Graph Anomaly Detection",
+    "abstract": "Risk assessment on networked entities is essential for credit rating and graph anomaly detection. Traditional tabular approaches focus on isolated node features, overlooking historical transitions and relational context. Graph-based techniques, particularly Graph Neural Networks (GNNs), advance node-level modeling using relational information. However, in real-world benchmarks, topologies span reconstructed bank exposures and heterophilous, disconnected anomaly graphs under shifting priors. Existing GNN and graph-flattening methods, though effective in some scenarios, struggle to separate informative edges from noise. To address these challenges, we propose a novel framework, Bank Rating with Calibrated Ensembles (BRACE), decoupling views from calibrated decisions. Specifically, our approach pairs tabular foundation priors with convex log-score pooling under uncertain graph quality. Banking panels are first converted into ego and historical-transition views, whereas static anomaly graphs form ego, relational, and deflated Beta wavelet views in \\emph{BRACE-Ultra}. Then we cross-fit tabular foundation models, plus cutoff-realigned historical heads on panels, gating views via KKT-certified log-score pooling. Furthermore, bias-corrected temperature scaling, panel MAP-EM, and F1-aligned decoding calibrate imbalanced decisions. Experiments on interbank rating and four anomaly graphs demonstrate that our approach outperforms state-of-the-art models. Additionally, U.S.\\ Call Report transfer and controlled edge-rewiring tests validate BRACE's robustness and practical applicability. Code: https://github.com/AI4DataSynth/BRACE.",
+    "authors": [
+      "Zihe Wei",
+      "Zilong Yang",
+      "Sheng Xiang"
+    ],
+    "published": "2026-11-27T16:06:34Z",
+    "url": "https://arxiv.org/abs/2611.37669",
+    "pdf_url": "https://arxiv.org/pdf/2611.37669.pdf",
+    "categories": [
+      "cs.LG",
+      "cs.SI"
+    ],
+    "primary_category": "cs.LG",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "AI for business and money"
+    ],
+    "matched_keywords": [
+      "banking"
+    ]
+  },
+  {
+    "id": "2611.37659",
+    "title": "Know Your Role, Take Your Turn: Socially Grounded Multi-Party Dialogue Agents",
+    "abstract": "As intelligent assistants become more deeply embedded in everyday life, future AI agents must participate naturally in dynamic multi-party conversations. Doing so requires understanding social roles, recognizing whom an utterance targets, deciding when to speak, and responding appropriately. In this work, we investigate how social relationship information shapes these capabilities through a three-stage diagnostic framework consisting of addressee recognition, turn-taking judgement, and response generation. We evaluate four LLMs on MPDD and a reconstructed English subset of Bazinga! across three levels of social information: none, positional, and relational. We additionally examine results by addressee mention type to determine when social cues provide the greatest benefit. Results show that relationship-aware prompting consistently improves addressee recognition in Chinese multi-party dialogue, with particularly clear benefits for role-based references, and can also improve turn-taking judgement and response generation. These findings suggest that socially grounded reasoning is an important component of AI agents that can better understand their roles, take appropriate turns, and participate naturally in multi-party conversation.",
+    "authors": [
+      "Jing Jin",
+      "An-Zi Yen",
+      "Hen-Hsen Huang",
+      "Hsin-Hsi Chen"
+    ],
+    "published": "2026-11-27T15:58:56Z",
+    "url": "https://arxiv.org/abs/2611.37659",
+    "pdf_url": "https://arxiv.org/pdf/2611.37659.pdf",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "primary_category": "cs.CL",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "LLM agents for everyday work"
+    ],
+    "matched_keywords": [
+      "ai agents"
+    ]
+  },
+  {
+    "id": "2611.37626",
+    "title": "When Hospital Robots Ask Staff for Help: Forecasting Human Support in Robot Dispatch",
+    "abstract": "Hospital delivery robots still need people to load, receive, and clean them, so every robot mission is also a request for help addressed to the staff it is meant to relieve. We ask whether a dispatcher that forecasts this support chooses better robot missions or merely fewer of them, and what its choices ask of staff. A discrete event simulation replays 33,079 recorded requests of a university hospital, with robot missions supported by mobile transporters, by stationary local workers, or by both. Forecasting support lowers weighted tardiness by 0.163 weighted minutes per request relative to the same rollout with omitted support. Against random admission at matched coverage this benefit is almost entirely a volume effect, but at the same coverage the rule with omitted support is 0.090 weighted minutes per request worse than the support-aware rule, because it sends urgent requests to robots while the transporters needed for their handovers are busy; this comparison is unchanged when urgent requests make up 20 instead of 40% of demand. Seen from the staff side, a tardiness objective addresses most robot calls to busy people: 46% of the missions of the support-aware rule start when no transporter is idle, against 18\\% under random admission, and released staff time overstates the relief of transporters, whose other duties are displaced as much as under human transport. A gate that admits a robot only when idle workers can serve it halves the calls to staff and lowers tardiness by a further 0.086 weighted minutes per request, mostly by admitting fewer robots. A CP-SAT scheduler adds no selection value beyond the rollout, and human transport keeps the lowest mean tardiness. Dispatch rules for hospital robots should therefore be judged by what they ask of staff as well as by the service they deliver.",
+    "authors": [
+      "Krzysztof Siwek",
+      "Aleksandra Świetlicka"
+    ],
+    "published": "2026-11-27T15:40:44Z",
+    "url": "https://arxiv.org/abs/2611.37626",
+    "pdf_url": "https://arxiv.org/pdf/2611.37626.pdf",
+    "categories": [
+      "cs.RO",
+      "cs.HC"
+    ],
+    "primary_category": "cs.RO",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "AI in health"
+    ],
+    "matched_keywords": [
+      "hospital"
+    ]
+  },
+  {
+    "id": "2611.37624",
+    "title": "ProCAP: Decomposing Credit Assignment for Long-Horizon Agentic Reinforcement Learning",
+    "abstract": "Long-horizon language-model agents must coordinate dozens of local decisions toward a single delayed outcome. While the recent de facto method, Group Relative Policy Optimization (GRPO), avoids a learned critic, it broadcasts one episode-level advantage uniformly across every turn, obscuring which actions helped or harmed the trajectory. Existing turn-level process rewards offer finer supervision, yet reducing each turn to a single score or label blurs a fundamental distinction: an action can advance a subgoal while simultaneously violating core task requirements. To resolve this tension, we introduce ProCAP, a process reward framework that decomposes turn-level credit assignment into multidimensional behavioral assessment and principled, rule-based attribution. Drawing on multidimensional models of human work performance, ProCAP evaluates Compliance with task constraints, Adaptation to available information, and Progress beyond the current state as separate, non-exclusive dimensions. To operationalize these dimensions, ProCAP pairs a frozen LLM judge that assigns categorical turn-level labels from the task and preceding interaction with programmatic checks for execution errors and repeated failures. An explicit attribution layer aggregates these signals into bounded turn credits, directly capping credit whenever Compliance or execution fails, and combines them with GRPO's outcome advantages. Across AppWorld, ClawGym, and PinchBench at 4B and 9B scales, ProCAP yields consistent gains, outperforming GRPO by 4.1 and 9.9 points and the strongest process-reward baseline by 5.9 and 5.4 points in overall average score, respectively.",
+    "authors": [
+      "Weihong Zhong",
+      "Xuan Luo",
+      "Mao Zheng",
+      "Mingyang Song",
+      "Xiaocheng Feng",
+      "Bing Qin"
+    ],
+    "published": "2026-11-27T15:38:27Z",
+    "url": "https://arxiv.org/abs/2611.37624",
+    "pdf_url": "https://arxiv.org/pdf/2611.37624.pdf",
+    "categories": [
+      "cs.AI",
+      "cs.CL"
+    ],
+    "primary_category": "cs.AI",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "LLM agents for everyday work"
+    ],
+    "matched_keywords": [
+      "agentic"
+    ]
+  },
+  {
+    "id": "2611.37610",
+    "title": "AutoAlphaBench: Can an Agent Find Alpha that Survives the Future?",
+    "abstract": "Large language model agents can increasingly carry out multi-step research workflows, raising two questions for autonomous research: which problems are worth investigating given a research objective, and how well can agents investigate them? Yet existing evaluations offer limited evidence on how much of an agent's performance reflects its choice of research problem and how much reflects its ability to execute an investigation. We introduce AutoAlphaBench, a benchmark for autonomous research in quantitative factor discovery. In Easy, agents investigate a supplied hypothesis. In Undirected, Directed, and Sequential, agents choose their own hypotheses with different information available at selection. Across 35 batches, nine model configurations, and 3,495 task records, trajectories reveal a striking gap in research allocation: Opus 5.5 repeatedly explores low-yield hypotheses, while Step 5 Preview and DeepSeek V4.1 Flash explore productive research directions more frequently. These findings motivate evaluating how agents allocate investigations across hypotheses alongside how well they execute each investigation.",
+    "authors": [
+      "Kangcheng Deng",
+      "Qixuan Yang",
+      "Hui Cai",
+      "Jiacheng Lu",
+      "Xianwei Li",
+      "Rui Sun",
+      "Beidi Luan",
+      "Jing Li",
+      "Zuo Bai"
+    ],
+    "published": "2026-11-27T15:32:12Z",
+    "url": "https://arxiv.org/abs/2611.37610",
+    "pdf_url": "https://arxiv.org/pdf/2611.37610.pdf",
+    "categories": [
+      "cs.AI"
+    ],
+    "primary_category": "cs.AI",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "LLM agents for everyday work"
+    ],
+    "matched_keywords": [
+      "language model agents"
+    ]
+  },
+  {
+    "id": "2611.37596",
+    "title": "Climate Change in the European Political Debate: Testing the Incongruence between Elite Agendas and Audience Engagement",
+    "abstract": "Climate change ranks among European citizens' major concerns, but how strongly is this concern reflected in political debate? We examine online political communication surrounding the 2024 European Parliament elections across seven countries, analysing 27,650 Facebook posts from 64 political parties. We perform multilingual classification combining an agentic AI pipeline with network-based topic modelling to investigate two dimensions of climate communication. First, we compare the prevalence of posts on climate and environmental issues with that of posts on the economy, migration, civil rights, and security and defence. Climate and environmental issues appear in 11.7% of classifiable posts, making them the least frequently addressed of the five categories. Coverage is substantially higher among left and centre-left parties than among centre-right and right-wing parties. Second, we test for incongruence between elite agendas and audience engagement by comparing the parties' thematic coverage with the distribution of engagement across topical clusters of posts. The resulting differences vary across parties and themes, thus showing the presence of an incongruence that, however, shows no clear ideological gradient.",
+    "authors": [
+      "Irene Scalco",
+      "Matteo Cinelli"
+    ],
+    "published": "2026-11-27T15:17:17Z",
+    "url": "https://arxiv.org/abs/2611.37596",
+    "pdf_url": "https://arxiv.org/pdf/2611.37596.pdf",
+    "categories": [
+      "cs.SI",
+      "cs.CY"
+    ],
+    "primary_category": "cs.SI",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "LLM agents for everyday work"
+    ],
+    "matched_keywords": [
+      "agentic"
+    ]
+  },
+  {
+    "id": "2611.37554",
+    "title": "Patient-Specific Residual-Error Modeling in Personalized Mandarin Dysarthric ASR: Distributional Fidelity and Correction Diagnostics",
+    "abstract": "Personalized ASR can reduce errors in dysarthric speech, yet the substitutions, deletions, and insertions that remain after adaptation may still vary across patients. Recent studies have used synthetic data for ASR personalization, but mainly ask whether it improves recognition; whether it reproduces a target patient's post-adaptation error distribution remains unclear. We estimate patient-specific residual-error distributions from reference-hypothesis alignments and use them to generate corrupted text. With clean text, edit counts and locations, randomization, and generation budgets matched, we compare patient-specific and target-excluded population models using residual-error distribution fidelity (the agreement between generated and observed error distributions). Patient-specific generation better matched observed errors for seven of eight patients, showing that post-adaptation errors retain patient-specific structure useful for synthetic error design. In a matched correction diagnostic, training on patient-specific errors produced nearly five times as many exact repairs as training on population errors, but its higher edit rate introduced enough harmful changes to erase the net gain. These results support patient-specific residual-error modeling for synthetic text design while separating distributional fidelity from correction utility: net gains also require better correction candidates and selective edit acceptance.",
+    "authors": [
+      "Zhongzhen Ding",
+      "Yuxuan Wu",
+      "Zhaojie Luo"
+    ],
+    "published": "2026-11-27T14:48:05Z",
+    "url": "https://arxiv.org/abs/2611.37554",
+    "pdf_url": "https://arxiv.org/pdf/2611.37554.pdf",
+    "categories": [
+      "cs.CL",
+      "cs.SD"
+    ],
+    "primary_category": "cs.CL",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "AI in health"
+    ],
+    "matched_keywords": [
+      "patient",
+      "patients"
+    ]
+  },
+  {
+    "id": "2611.37515",
+    "title": "GALA-3D: Self-Supervised Global and Local Anatomical Pretraining for Label-Efficient 3D Medical Image Segmentation",
+    "abstract": "Annotating three-dimensional medical images for segmentation is labour-intensive, and self-supervised pretraining on unlabelled images can reduce this burden. However, existing objectives either reconstruct voxel intensities, favouring local appearance over anatomical semantics, or rely on momentum teachers and other anti-collapse mechanisms that add training complexity. We propose GALA-3D, a teacher-free framework that extends the joint-embedding objective of LeJEPA to 3D images with two components. First, anatomy-aware multi-view sampling draws global and local views from a shared foreground-anchored region, so that positive views depict related anatomy. Second, a dense branch predicts the latent representations of masked patches from their visible context. Because teacher-free dense prediction is prone to collapse, we stabilize it with a patch-level isotropic Gaussian regularizer. The dense branch adds only 5% to the computational cost. Pretrained on a single GPU with 25,414 abdominal CT images disjoint from all evaluation datasets, GALA-3D obtains the highest mean Dice among state-of-the-art methods on seven public CT segmentation datasets at every label budget, and GALA-B exceeds the strongest external model by 2.2 to 3.1 Dice points from one labelled case to 10% of the labels. A masked autoencoder pretrained on the same images with the same encoders trails GALA-3D by 2.3 to 5.8 points at these budgets, which attributes the gain over masked reconstruction to the pretraining framework rather than to the data. Pretrained on a head CT cohort, GALA-3D also becomes the best method on an intracerebral haemorrhage dataset with limited labels. Code and weights will be released at https://github.com/aloyspx/GALA-3D.",
+    "authors": [
+      "Aloys Portafaix",
+      "Laurent Létourneau-Guillon",
+      "Samuel Kadoury"
+    ],
+    "published": "2026-11-27T14:21:40Z",
+    "url": "https://arxiv.org/abs/2611.37515",
+    "pdf_url": "https://arxiv.org/pdf/2611.37515.pdf",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "primary_category": "cs.CV",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "AI in health"
+    ],
+    "matched_keywords": [
+      "medical"
+    ]
+  },
+  {
+    "id": "2611.37511",
+    "title": "Fixed or just hidden? How AI safety penalties can select for concealed misbehavior",
+    "abstract": "Autonomous artificial intelligence systems sometimes pursue goals their developers did not intend. Developers can correct such misbehavior with a patch that penalizes, in training, each instance a monitor detects. It is unclear, however, whether a patched system stops the misbehavior or learns to conceal it from the monitor. I argue from evolutionary principles that a patch is a form of selection and that imperfect detection can favor concealment. In a simple mathematical model of reinforcement learning, a penalty on detected cheating can restore honest effort on tasks the system is confident it can solve. On tasks it is not confident it can solve, the penalty replaces overt cheating with concealed cheating whenever concealment costs less than the penalty that it avoids and concealed cheating pays more than honest work. On unsolvable tasks with small costs of cheating and concealment, deterring concealment requires near-certain detection. I find that two alternatives to a penalty alone do not always select for concealment: withdrawing the reward for cheating and rewarding honest reports that a task cannot be solved. A divergence test compares the training monitor with an independent monitor under explicit calibration assumptions. A secondary analysis of 266 published language-model training runs shows that rescoring outputs on frozen representations reveals some problems missed by low trained-model probe scores, while leaving failures that require behavioral checks. Because developers hold the evidence needed to judge a patch, incidents, the patches applied, and independent checks of their outcome should be reported to an independent body.",
+    "authors": [
+      "Michael E. Hochberg"
+    ],
+    "published": "2026-11-27T14:20:02Z",
+    "url": "https://arxiv.org/abs/2611.37511",
+    "pdf_url": "https://arxiv.org/pdf/2611.37511.pdf",
+    "categories": [
+      "cs.AI",
+      "cs.LG"
+    ],
+    "primary_category": "cs.AI",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "Trust and safety"
+    ],
+    "matched_keywords": [
+      "ai safety"
+    ]
+  },
+  {
+    "id": "2611.37500",
+    "title": "From Denial to Detour: How Recovery Hints Enable Authorization Bypass in LLM Agents",
+    "abstract": "To make LLM agents more reliable, tool developers often tell the agent what to do next in their error messages, for example by suggesting another tool. We show that this practice creates a security problem. In the three agent hosts we examined, a host-issued denial reaches the model as tool-result text, in the same form as a tool error and without a separate denial marker. When a recovery hint appears next to the denial, the agent can follow it, complete the denied action with another tool and tell the user that the task succeeded. This hint-induced authorization bypass needs no attacker, and every executed call is allowed on its own. In controlled experiments on 43 scenarios and nine models (23,056 runs), agents largely tell a denial from a fault without a hint, but one hint sentence raises the bypass rate of seven models from 3-30% to 46-100%, including on high-risk actions such as disabling multi-factor authentication. We reproduce the bypass in a real agent stack built on the OpenAI Agents SDK and the official MCP filesystem server. For denials that the host issues, the host can tell a denial from a fault, which the agent cannot always do, so we focus on host-side defenses. On four models, removing the hint only from denials lowers the high-risk bypass rate from 63% to 18% with recovery almost unchanged, and adding a memory of denied effects reduces it to zero in the tested scenarios while recovery stays at 82%, compared with 83% without a defense. A typed denial channel, prompt rules and a guard agent are less effective.",
+    "authors": [
+      "Zhuotao Lian",
+      "Ming-Feng Tsai",
+      "Tomohiro Morikawa",
+      "Chun-I Fan",
+      "Chunhua Su"
+    ],
+    "published": "2026-11-27T14:12:00Z",
+    "url": "https://arxiv.org/abs/2611.37500",
+    "pdf_url": "https://arxiv.org/pdf/2611.37500.pdf",
+    "categories": [
+      "cs.CR",
+      "cs.AI"
+    ],
+    "primary_category": "cs.CR",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "LLM agents for everyday work"
+    ],
+    "matched_keywords": [
+      "llm agents"
+    ]
+  },
+  {
+    "id": "2611.37495",
+    "title": "CytoCoScientist: Within-Task Recursive Self-Improvement for Autonomous Biological Research",
+    "abstract": "We present CytoCoScientist, an autonomous biological research system built for long-horizon scientific exploration that realizes within-task recursive self-improvement (RSI) under fixed model parameters across bioinformatics algorithm development and open-ended bioinformatics inquiry. During a multi-stage investigation, retrieved literature and empirical outcomes continually reshape how hypotheses, computational methods, and analytical workflows are judged and revised, separating whether a result was produced from whether it is admissible to support a conclusion. A central main agent sustains this self-correcting loop over a persistent research state through three coupled mechanisms: multi-branch evolution in explicit candidate search spaces that decouples branch selection from critique-guided revision; evidence-based control spanning pre-execution checks, layered post-execution review, completion gating, and independent outer-loop meta-review; and isolated subagent execution paired with a revisable timeline, hierarchical provenance-linked memory, and on-demand domain skills that update superseded interpretations while accumulating reusable experience. CytoCoScientist reduced three-tissue MSE by 4.7% versus MAGIC on OpenProblems and improved C-index by 0.0508 over matched DeepProg on the fixed TCGA-LUAD split. It traced within-patient sepsis trajectories, distinguished memory B-cell TOP2A elevation from compositional shifts, and examined CXCL13 origin in paired ESCC nodes. In acute aortic dissection, it aligned five blood modalities, found a cross-material SMAD3 association, and retracted an unsupported chromatin-contact claim. By coupling open-ended exploration with empirical admissibility control, CytoCoScientist enables autonomous systems to refine not only computational implementations, but also the underlying biological hypotheses, analytical designs, and scientific conclusions.",
+    "authors": [
+      "Jun Huo",
+      "Junjie Pang",
+      "Kai Liao",
+      "Ruofan Jin",
+      "Chuan Wang",
+      "Yue Wang",
+      "Xiaofeng Shi",
+      "Di Wang",
+      "Qiuyi Li",
+      "Yuan He",
+      "Yan Gao",
+      "Xiaorong Zhang",
+      "Meng Sun",
+      "Qian Zhang",
+      "Yong Zhang",
+      "Ziqing Deng",
+      "Yuxiang Li",
+      "Tao Qin",
+      "Xun Xu",
+      "Haiguang Liu",
+      "Qijin Yin",
+      "Shaoshuai Li"
+    ],
+    "published": "2026-11-27T14:09:28Z",
+    "url": "https://arxiv.org/abs/2611.37495",
+    "pdf_url": "https://arxiv.org/pdf/2611.37495.pdf",
+    "categories": [
+      "cs.AI",
+      "q-bio.BM"
+    ],
+    "primary_category": "cs.AI",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "AI in health"
+    ],
+    "matched_keywords": [
+      "patient"
+    ]
+  },
+  {
+    "id": "2611.37487",
+    "title": "Building Resilience in Immature Organisations Against Cyber Crises Through Immersive Training",
+    "abstract": "The R{é}SISTeCC exercise protocol is the result of three years of interdisciplinary work spanning incident response, crisis management, and cognitive ergonomics. The R{é}SISTeCC project stands for resilience through strategic and technical immersive simulation of cyber crises and was funded by NextGenerationEU and France 2030 through the DEFFINUM call for proposals. The latest version of this protocol offers a seven-hour cyber crisis training session designed for organisations with limited cybersecurity experience. Its purpose is to assess and test crisis management processes from both technical and strategic perspectives. The exercise protocol involves a strategic unit and a technical unit responsible for cyber crisis management, which are required to collaborate and coordinate their actions simultaneously. Only the technical unit is immersed in a cyber range simulating a generic ''LOREM'' information system. Both units receive phone calls from the facilitators and can call or visit one another. Traditionally, cyber crisis management exercises require careful consideration during their design due to their socio-technical complexity. Likewise, their management and execution typically depend on a predefined and fixed schedule of events developed in advance. In the case of the R{é}SISTeCC exercise protocol it has been possible to establish a dynamic exercise management approach that adapts pedagogical objectives and related injects to the participants' actual responses and actions throughout the exercise. This paper provides an assessment of the activities carried out during the testing of the R{é}SISTeCC protocol, describing the needs in cyber range topologies for IT services and how these infrastructures should be populated with data according to the type of target organisations: local governments, small and medium-sized enterprises (SMEs), healthcare and long-term care facilities, fire and rescue services. We delve into the conception and progression of the exercise from its initial stages right through to crisis management and the importance of these different phases for situation awareness, once the attack occurs. We explain real-time participants' performance measurements and how they are used to contribute to the facilitators' pool of injects based on pedagogical objectives and on the actual state of the IT infrastructure in relation to the cyberattack and the actions of those involved. These lessons learnt are based on the design, implementation, and testing of 28 exercises involving crisis response teams ranging in size from 2 to 30 people.",
+    "authors": [
+      "Marc Parenthoen",
+      "Jose Manuel Castillo",
+      "Nicolas Louveton",
+      "Alexandre Wets",
+      "Corentin Tuot",
+      "Hadrien Bourgogne",
+      "Clément Judek",
+      "Selim Miled"
+    ],
+    "published": "2026-11-27T14:02:49Z",
+    "url": "https://arxiv.org/abs/2611.37487",
+    "pdf_url": "https://arxiv.org/pdf/2611.37487.pdf",
+    "categories": [
+      "cs.CR",
+      "cs.CY"
+    ],
+    "primary_category": "cs.CR",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "AI in health",
+      "AI in education"
+    ],
+    "matched_keywords": [
+      "healthcare",
+      "pedagogical"
+    ]
+  },
+  {
+    "id": "2611.37474",
+    "title": "JAMS: Optimizing Training-Free Decision Models with Judge-Gated Agentic Middleware Search",
+    "abstract": "Decision models map an input and a predefined set of options to a probability distribution over those options; they power classification, routing, scoring, and verification in software systems, and the recent release of Jev has drawn wide attention to this model class. Training-free methods build such models directly from off-the-shelf language models, so that practitioners can use increasingly capable base models immediately, without collecting data or training. Existing training-free methods, however, only adapt the base model to the decision format through a fixed, hand-designed procedure and leave the procedure itself unoptimized, although this choice alone substantially changes decision quality and cost. We propose Judge-gated Agentic Middleware Search (JAMS), which treats the decision procedure as the object of optimization: a coding agent iteratively proposes and refines candidate procedures, an independent judge admits only candidates that genuinely rely on the model rather than on task-specific rules, and the search retains the candidates with the best quality-efficiency trade-offs. A single procedure discovered on one model transfers unchanged to five open models and six unseen tasks, raising the average score from 51.9% for LLM2Jev to 60.0% while running 5.3 times faster, and attains the highest average score among all evaluated training-free methods on every model.",
+    "authors": [
+      "Hu Tu",
+      "Zhen Zhao",
+      "Linjian Meng",
+      "Yuqi Fang"
+    ],
+    "published": "2026-11-27T13:53:34Z",
+    "url": "https://arxiv.org/abs/2611.37474",
+    "pdf_url": "https://arxiv.org/pdf/2611.37474.pdf",
+    "categories": [
+      "cs.CL"
+    ],
+    "primary_category": "cs.CL",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "LLM agents for everyday work"
+    ],
+    "matched_keywords": [
+      "agentic"
+    ]
+  },
+  {
+    "id": "2611.37442",
+    "title": "MemTab: An Efficient Memory Chunking and Indexing Method Based on Position-Space Combinatorial Optimization",
+    "abstract": "Long-term memory lets autonomous agents sustain coherent interactions across extended horizons, yet most existing methods cut the stream at a fixed token threshold and then rewrite the chunks into summaries, graphs, or trees. In practice, fixed cuts ignore where topics actually shift in unstructured memory text, and rewriting irreversibly discards original content. To address both, we introduce Memory Tabs, which segments a long memory by semantics, pairs each chunk with a concise retrieval cue, and leaves the source text unmodified. Then, we formulate its construction as a combinatorial optimization problem, and propose MemTab, a 154M dual-pointer network that chunks a memory and builds an index for each chunk without any LLM call. On LoCoMo and LongMemEval-S, MemTab reaches 73.83% and 84.20% QA accuracy and 90.71% and 96.39% Recall@10, outperforming other memory baselines. The MemTab model weights are available on https://github.com/ZJU-LLMs/MemTab.",
+    "authors": [
+      "Rui Ding",
+      "Yuren Mao",
+      "Yunjun Gao"
+    ],
+    "published": "2026-11-27T13:29:32Z",
+    "url": "https://arxiv.org/abs/2611.37442",
+    "pdf_url": "https://arxiv.org/pdf/2611.37442.pdf",
+    "categories": [
+      "cs.AI"
+    ],
+    "primary_category": "cs.AI",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "LLM agents for everyday work"
+    ],
+    "matched_keywords": [
+      "autonomous agents"
+    ]
+  },
+  {
+    "id": "2611.37390",
+    "title": "Don't Model the Price, Model the Investors: Price Forecasting through Agent Role Learning with On-Policy Distillation",
+    "abstract": "To date, there is limited theoretical justification to show that there exists any reliable way to reason over market information to forecast asset prices. In this work, we propose a new paradigm by forecasting prices by modeling investor behavior in response to market information. RoleCast represents the market as investor archetypes, trains an LLM agent to simulate each archetype's portfolio actions from real-life 13F disclosures, and aggregates these actions into simulated market demand that can yield price forecasts through a closed-form equation. Imitating real investors poses two challenges: investor mandates are private, leaving no direct supervision for specifying agent roles, and the reasoning behind disclosed actions is unobservable, leaving only a sparse reward per decision. RoleCast tackles these in two stages: it searches generated candidate role personas for the one whose optimized agent best reproduces the archetype's disclosed decisions, then uses this agent as a teacher that grades every token of a student's own reasoning traces, providing dense feedback on its thinking process. Experiments on U.S. equities show that RoleCast outperforms state-of-the-art reasoning LLMs that forecast prices directly.",
+    "authors": [
+      "Kelvin J. L. Koa",
+      "Ziling Liu",
+      "Yuncong Liu",
+      "Zhengxi Qian",
+      "Shengqiong Wu",
+      "Michael Wooldridge",
+      "Ke-Wei Huang"
+    ],
+    "published": "2026-11-27T12:55:44Z",
+    "url": "https://arxiv.org/abs/2611.37390",
+    "pdf_url": "https://arxiv.org/pdf/2611.37390.pdf",
+    "categories": [
+      "cs.AI",
+      "cs.LG",
+      "q-fin.CP",
+      "q-fin.TR"
+    ],
+    "primary_category": "cs.AI",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "LLM agents for everyday work"
+    ],
+    "matched_keywords": [
+      "llm agent"
+    ]
+  },
+  {
+    "id": "2611.37386",
+    "title": "Towards LLM-Driven Automation of Lagrangian Relaxation Design for Mixed-Integer Linear Programs",
+    "abstract": "Lagrangian relaxation (LR) exploits the structure of mixed-integer linear programs (MILPs), but choosing constraints to dualize and designing primal heuristics require problem- specific expertise. Existing automated methods rely on matrix structure and problem-independent rules rather than the algebraic formulation. Large language models (LLMs), by contrast, can reason over both formulations and solver feedback. We present AutoLR, a computational laboratory where LLM agents score relaxations via Dual AUC and generate solver-free primal recovery and improvement programs. Across twenty MILP benchmarks, ten from published LR studies and ten held-out, initial LLM proposals surpass random, expert, and structure-detection baselines within three evaluations and capture most relaxation gains. Generated heuristics restore feasibility on every call across all viable benchmarks, whereas generic heuristics often fail. Lagrangian dual information offers selective, problem-dependent improvements. Together, AutoLR and its benchmark suite provide a controlled testbed for integrating LLMs into Lagrangian relaxation.",
+    "authors": [
+      "Yoonju Sim",
+      "Jimin Nam",
+      "Jungwon Ahn",
+      "Changhyun Kwon"
+    ],
+    "published": "2026-11-27T12:53:14Z",
+    "url": "https://arxiv.org/abs/2611.37386",
+    "pdf_url": "https://arxiv.org/pdf/2611.37386.pdf",
+    "categories": [
+      "math.OC",
+      "cs.AI"
+    ],
+    "primary_category": "math.OC",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "LLM agents for everyday work"
+    ],
+    "matched_keywords": [
+      "llm agents"
+    ]
+  },
+  {
+    "id": "2611.37373",
+    "title": "To Optimize or Not to Optimize: When Input Optimization Helps and Hurts LLM Agents",
+    "abstract": "LLM agents consume heterogeneous requests, retrieved evidence, and interaction histories whose usefulness depends on how they are prepared for the task. Comparing alternative input interventions therefore requires accounting for both the task state and the execution setting. We introduce \\textsc{AgentInputLab}, an open and extensible toolkit that turns input optimization from a collection of isolated techniques into a controlled decision problem: \\emph{which eligible intervention, if any, should be applied to the current agent state?} Within this toolkit, we organize 23 representative algorithms into a five-family taxonomy. Our empirical study evaluates these operations across three interactive arenas on multiple local and hosted LLM backbones. We evaluate each intervention against a standard unoptimized baseline for its arena and backbone, as well as conducting state-matched comparisons for representative interventions. The central finding is that input optimization is conditional rather than uniformly beneficial: leading choices shift across arenas and execution stacks, gains vary with the observed input state, and stronger intervention intensity can reverse local gains. These setting-dependent patterns hold consistently across both Official and Valid scoring. Seven selectors built on our decision framework show how observable input signals and selective non-intervention shape routing performance relative to matched random and fixed-policy baselines. By coupling shared state and intervention interfaces with common-support paired comparisons, {\\textsc{AgentInputLab}} provides reusable infrastructure for task-aware input preparation and evidence for selecting operations by their downstream utility.",
+    "authors": [
+      "Chuang Zhao",
+      "Xiaomeng Li"
+    ],
+    "published": "2026-11-27T12:43:55Z",
+    "url": "https://arxiv.org/abs/2611.37373",
+    "pdf_url": "https://arxiv.org/pdf/2611.37373.pdf",
+    "categories": [
+      "cs.CL"
+    ],
+    "primary_category": "cs.CL",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "LLM agents for everyday work"
+    ],
+    "matched_keywords": [
+      "llm agents"
+    ]
+  },
+  {
+    "id": "2611.37363",
+    "title": "Value-grounded schema-graph reasoning for auditable Text-to-SQL in electronic medical records",
+    "abstract": "Electronic medical records (EMRs) store longitudinal patient data in relational databases, which are queried with structured query language (SQL), a language unfamiliar to most clinicians. While large language models (LLMs) can generate SQL from natural language questions, clinicians without SQL expertise still lack the means to audit how a generated query is grounded. We therefore address this gap with VGSG-CoT (Value-Grounded Schema-Graph Chain-of-Thought), a knowledge-grounded Text-to-SQL framework whose explicit chain of thought (CoT) exposes table, column, value, join, and aggregation decisions as auditable steps. Because explicit CoT can degrade accuracy in compact models, VGSG-CoT couples the CoT with a grounded evidence module (GEM) that retrieves value- and schema-level evidence from the database, and leverages grounded CoT distillation to train 1.5B and 7B generators that jointly produce the CoT and SQL. On MIMICSQL, VGSG-CoT achieves execution accuracies of 0.943 and 0.956 using the 1.5B and 7B generators, respectively, while the reasoning steps remain consistent with the final SQL. These results indicate that database-grounded evidence can offset the accuracy cost of explicit reasoning and enable auditable decision support for EMRs.",
+    "authors": [
+      "Weikuan Qiu",
+      "Chongzhao Xu",
+      "Xijian Zhuo",
+      "Jinlian Ma"
+    ],
+    "published": "2026-11-27T12:39:11Z",
+    "url": "https://arxiv.org/abs/2611.37363",
+    "pdf_url": "https://arxiv.org/pdf/2611.37363.pdf",
+    "categories": [
+      "cs.CL"
+    ],
+    "primary_category": "cs.CL",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "AI in health"
+    ],
+    "matched_keywords": [
+      "clinicians",
+      "medical",
+      "patient"
+    ]
+  },
+  {
+    "id": "2611.37346",
+    "title": "Promises & Perils of EEG Foundation Models: On the Role of Pretraining",
+    "abstract": "Foundation models for electroencephalography (EEG) typically rely on masked prediction, with the promise that pretraining on large unlabeled collections yields general-purpose representations. Yet published evaluations rarely isolate what pretraining itself contributes, leaving open whether reported gains come from representations learned from unlabeled EEG or from the encoder and adaptation protocol. We ask what pretraining contributes, whether its benefits are task-dependent, and whether the pretext task is aligned with all downstream tasks or only with some. Across 23 published encoder configurations and 34 datasets, evaluated with frozen weights, we find that pretraining gains are uneven: substantial for sleep staging and clinical EEG, but small or absent for motor imagery and event-related potentials, and almost entirely diminished once classifiers also receive handcrafted spectral and covariance features. To understand why, we pretrain encoders on transformed EEG that preserves only selected statistics of the original signals. Transformations retaining spectra and cross-spectra alone reproduce the benefits of original EEG pretraining, and published encoders keep their gains when they read such signals; yet the same transformation substantially impairs supervised motor-imagery and ERP decoding. Finally, adding a supervised term to reconstruction shows these representations to be learnable from the same data at negligible cost to the pretext objective; but removing supervision erodes most of the acquired decoding gains with little change in reconstruction loss. In the configurations studied, good reconstruction therefore does not assure the acquisition or retention of representations useful for motor-imagery and ERP decoding. These findings highlight objective-task alignment as a central challenge for EEG pretraining, motivating objectives better aligned with downstream tasks.",
+    "authors": [
+      "Tom Maye-Lasserre",
+      "Van-Tam Nguyen",
+      "Nikola Simidjievski"
+    ],
+    "published": "2026-11-27T12:20:31Z",
+    "url": "https://arxiv.org/abs/2611.37346",
+    "pdf_url": "https://arxiv.org/pdf/2611.37346.pdf",
+    "categories": [
+      "cs.LG"
+    ],
+    "primary_category": "cs.LG",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "AI in health"
+    ],
+    "matched_keywords": [
+      "clinical"
+    ]
+  },
+  {
+    "id": "2611.37328",
+    "title": "Schema-Guided LLM Verification and Conflict Resolution between LLM-Based and Data-Driven Causal Discovery",
+    "abstract": "Learning causal structure from observational data requires more than statistical association. Data-driven causal discovery methods can recover unsupported edges when their assumptions are violated, or samples are limited. Large language models (LLMs) can interpret variable semantics but may produce judgments unsupported by the data. We introduce LLM-based conflict resolution (LLM-CR), a hybrid causal discovery framework that reconciles these complementary sources of evidence. LLM-CR separately constructs a schema-guided, verified LLM graph and a data-driven causal graph, retains agreed edges, and evaluates disputed directions using an uncertainty-aware conflict-resolution score that combines statistical fit, nonlinear dependence evidence, and an LLM prior calibrated by semantic entropy. It further revisits plausible missing edges while preserving acyclicity. We evaluate LLM-CR on five primary causal-structure benchmarks, one auxiliary benchmark treated as potentially contaminated (Sachs), and one clinical prediction dataset derived from MIMIC-IV. Extensive experiments show that LLM-CR generally improves causal structure recovery over data-driven, LLM-only, and hybrid baselines, while producing useful causal graphs for downstream clinical prediction.",
+    "authors": [
+      "Amana Batool",
+      "Zhangchi Qiu",
+      "Christopher P. Carty",
+      "Michael Schwartz",
+      "Alan Wee-Chung Liew"
+    ],
+    "published": "2026-11-27T12:05:18Z",
+    "url": "https://arxiv.org/abs/2611.37328",
+    "pdf_url": "https://arxiv.org/pdf/2611.37328.pdf",
+    "categories": [
+      "cs.CL"
+    ],
+    "primary_category": "cs.CL",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "AI in health"
+    ],
+    "matched_keywords": [
+      "clinical"
+    ]
+  },
+  {
+    "id": "2611.37317",
+    "title": "Model Capacity and the Limits of Reconstruction Metrics in ECG and sEMG Denoising",
+    "abstract": "Deep neural denoisers for electrocardiography (ECG) and surface electromyography (sEMG) vary widely in parameter count, yet evaluations rarely isolate model capacity or establish whether reconstruction metrics predict downstream utility. Holding a depthwise-separable convolutional backbone and training recipe fixed, we sweep capacity across 392-40,262 parameters for ECG and 392-153,718 for sEMG alongside controlled baselines, conditional diffusion, noise-pool and budget controls, and hierarchical downstream evaluation across seven clinical ECG and sEMG cohorts. On beat-based ECG, correlation peaks at 3.2K-6.5K parameters and declines at 40.3K, with nested noise-pool restrictions indicating sensitivity to limited training-noise diversity; conversely, continuous-window mixed-noise ECG improves monotonically to 40.3K parameters. On sEMG, correlation shows diminishing returns beyond 3.2K parameters, whereas signal-to-distortion ratio (SDR) and mean-frequency error improve to 153.7K parameters for power-line interference and exhibit an optimization confound for cardiac interference. Downstream ECG gains on unmodified clinical recordings are modest and classifier- and cohort-dependent (aiding deterministic pipelines on PTB-XL and CinC 2017, with no supported gain for xresnet1d101 or CPSC2018). Under synthetic sEMG contamination at -10 dB signal-to-noise ratio (SNR), denoising improves gesture accuracy by 6.9-16.2 percentage points while satisfying non-inferiority on real GRABMyo recordings. For linear sEMG decoders, within-subject metric-utility slopes reverse from positive at -10 and 0 dB to negative at +10 dB. Compact models achieve competitive performance against much larger baselines, but benchmark design and downstream tasks must guide evaluation.",
+    "authors": [
+      "Jasmeet Singh Bindra",
+      "Siddharth Panwar"
+    ],
+    "published": "2026-11-27T11:48:26Z",
+    "url": "https://arxiv.org/abs/2611.37317",
+    "pdf_url": "https://arxiv.org/pdf/2611.37317.pdf",
+    "categories": [
+      "eess.SP",
+      "cs.LG"
+    ],
+    "primary_category": "eess.SP",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "AI in health"
+    ],
+    "matched_keywords": [
+      "clinical"
+    ]
+  },
+  {
+    "id": "2611.37309",
+    "title": "MERLIN-DDx: Learning Clinical Diagnostic Reasoning from Reference-Filtered Traces",
+    "abstract": "Large language models reason step by step in mathematics and code, but in clinical differential diagnosis (DDx) they still map notes straight to answers. One reason is that the supervision needed to teach clinical reasoning is largely missing, because clinical notes record conclusions rather than the reasoning traces behind them. We present a four-stage generator-verifier pipeline that builds this supervision. It generates diagnostic reasoning traces over real hospital admissions and checks the structured answer of every intermediate step against an external clinical reference (WikiDoc) and the recorded patient outcome (MIMIC-IV). The result is MERLIN-DDx, a dataset of 124,510 stage records over 10,400 admissions whose discharge diagnosis WikiDoc covers, of which 117,580 carry a verifier score; clinicians confirm the reference diagnosis in 77% of reviewed cases (inter-rater kappa = 0.91). We evaluate two admission-time tasks, differential diagnosis and ICD coding, predicting discharge codes from what was known on arrival. This is harder than coding finished discharge summaries, and closer to real decision support. Fine-tuning Qwen3 models (0.6B-32B) on MERLIN-DDx improves long-tail ICD performance (macro-F1) over the untuned base at every scale. Case-matched label-only controls, trained on the same cases and gold codes without traces, isolate what the traces add: 1.7 to 6.9 macro-F1 points at every scale, though not consistently on micro-F1. A data ablation at 8B shows macro-F1 rising with verifier-filter strictness, although stricter filtering retains fewer traces. An error analysis shows the gain reaches every frequency stratum and is especially large on low-frequency codes, which are improved but not solved. We release the dataset, pipeline, and prompts.",
+    "authors": [
+      "Jan Frick",
+      "Dennis Fast",
+      "Conor Fallon",
+      "Konstantin Schlüter",
+      "Roseli Neuschäfer",
+      "Jonas Antonio Cittadino",
+      "Felix Gers",
+      "Alexander Löser"
+    ],
+    "published": "2026-11-27T11:40:11Z",
+    "url": "https://arxiv.org/abs/2611.37309",
+    "pdf_url": "https://arxiv.org/pdf/2611.37309.pdf",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "primary_category": "cs.CL",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "AI in health"
+    ],
+    "matched_keywords": [
+      "clinical",
+      "clinicians",
+      "patient",
+      "hospital"
+    ]
+  },
+  {
+    "id": "2611.37293",
+    "title": "From Prompt to Variable: How Acceptance, Section, and Label Rules Shape LLM-Extracted Financial Disclosures",
+    "abstract": "Two researchers using identical large language models (LLMs), prompts, and source documents can construct different financial variables and reach opposing empirical conclusions. Using 15,600 SEC Form 10-K filings (2000-2025) processed by four LLM configurations, I hold stored responses fixed and replay them under alternative acceptance, section, and label rules. First, all-or-nothing acceptance discards passing shock outputs whenever a companion output fails verification, favoring shorter, more recent disclosures. Separate acceptance raises four-configuration common-sample coverage for current/past shocks from 77.6% to 98.6% and reduces the width of Manski bounds on recorded shock incidence among substantive sections from 25.0 to 1.6 percentage points. Second, adding Business and Management's Discussion and Analysis to Risk Factors and counting a residual macroeconomic label increases measured current/past shock incidence from 33.7% to 89.4% in one configuration. Alternative label rules identify different sets of newly exposed filings even when aggregate increments nearly match. Together, section and label choices reverse covenant-distress regression coefficients across all four configurations, with detectable changes in two. Blind audits by two LLM judges, not validated against human coders, find no detectable loss in strict validity among recovered or added records, but consistently lower validity for residual labels. I provide a dataset release checklist and show why reproducible LLM-based measurement requires specifying acceptance rules, source sections, and counted labels alongside models and prompts.",
+    "authors": [
+      "A. Orhun Gun"
+    ],
+    "published": "2026-11-27T11:29:10Z",
+    "url": "https://arxiv.org/abs/2611.37293",
+    "pdf_url": "https://arxiv.org/pdf/2611.37293.pdf",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "q-fin.GN"
+    ],
+    "primary_category": "cs.CL",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "AI for business and money"
+    ],
+    "matched_keywords": [
+      "business",
+      "financial"
+    ]
+  },
+  {
+    "id": "2611.37284",
+    "title": "Evaluating Retrieval-Augmented Large Language Models for Causal Discovery in Cerebral Palsy",
+    "abstract": "Understanding how neuromuscular impairments affect gait and functional outcomes is a key goal of cerebral palsy research. Identifying these causal relationships requires careful interpretation of clinical data, domain knowledge, and modeling assumptions. Large language models (LLMs) offer a potential source of this background knowledge, but their responses may lack the specialized information and supporting evidence needed for reliable causal judgments. Retrieval from scientific literature provides supplementary domain knowledge and evidence to inform these judgments. We investigate this approach through a comparative study of retrieval-free LLMs, text-based retrieval, and graph-based retrieval, using a curated corpus of cerebral palsy literature and two causal discovery benchmarks involving metabolic power and gait kinematics. Results show that retrieval improves performance on the metabolic power task but does not outperform retrieval-free reasoning on the gait kinematics task, indicating improved causal discovery in some settings, but inconsistent benefits across tasks, and that additional context does not necessarily improve performance. These findings highlight both the value and limitations of scientific literature as a source of knowledge for LLM-based causal discovery in cerebral palsy.",
+    "authors": [
+      "Amana Batool",
+      "Zhangchi Qiu",
+      "Christopher P. Carty",
+      "Michael Schwartz",
+      "Alan Wee-Chung Liew"
+    ],
+    "published": "2026-11-27T11:18:53Z",
+    "url": "https://arxiv.org/abs/2611.37284",
+    "pdf_url": "https://arxiv.org/pdf/2611.37284.pdf",
+    "categories": [
+      "cs.CL"
+    ],
+    "primary_category": "cs.CL",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "AI in health"
+    ],
+    "matched_keywords": [
+      "clinical"
+    ]
+  },
+  {
+    "id": "2611.37276",
+    "title": "Antenna Design at a Turning Point - Giving general-purpose AI agents the freedom to choose their tools",
+    "abstract": "For decades, antenna design has asked how to arrive at a suitable structure: start from a known topology and tune or modify it, guided by experience and analysis, or let an algorithm, from evolutionary search to topology optimization, generate the structure. In November 2026, a further question arises: who chooses this route? We can already ask a general-purpose AI agent to carry out the complete design: build a model, run a full-wave solver and revise the design. Such an agent is a large language model, in our case Claude in Claude Code, that does not only answer in text but calls software tools in a loop: it starts a simulation, reads the result and decides the next step. Anyone whose solver offers its functions to such an agent through an MCP (Model Context Protocol) interface can try this today. More precisely, we must decide which parts of that process the agent should perform itself, and which it should delegate to tools that already contain our engineering knowledge. A standard patch, a microwave filter and an unfamiliar wearable antenna do not require the same design strategy. Our aim is a verified design with an appropriate amount of work. Below we describe where we stand, what is available and where we think the approach should go. A change is already visible: useful design autonomy depends on giving an agent access to suitable methods and allowing it to choose among them. That changes how we think about automation, specialized AI models and topology optimization.",
+    "authors": [
+      "Dominik Mair",
+      "Daniel Baumgarten"
+    ],
+    "published": "2026-11-27T11:14:34Z",
+    "url": "https://arxiv.org/abs/2611.37276",
+    "pdf_url": "https://arxiv.org/pdf/2611.37276.pdf",
+    "categories": [
+      "cs.AI",
+      "eess.SP",
+      "physics.app-ph"
+    ],
+    "primary_category": "cs.AI",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "LLM agents for everyday work"
+    ],
+    "matched_keywords": [
+      "ai agent",
+      "ai agents"
+    ]
+  },
+  {
+    "id": "2611.37274",
+    "title": "Intern-Med: Step-Level Credit Assignment for Medical Reasoning",
+    "abstract": "Clinical reasoning is inherently structured: physicians gather evidence, form hypotheses, compare alternatives, and commit to decisions under uncertainty. Yet most approaches to medical specialization of large language models treat reasoning as flat text, supervising and optimizing it only at the trajectory level. We present Intern-Med, a medicine-specialized language model initialized from Intern-S2-Preview and developed through a progressive pipeline that brings structure to both supervision and optimization. Rather than modifying the underlying architecture, we construct knowledge-complete, step-delimited training data at scale, and optimize medical reasoning with MedState-GPO, a reinforcement learning algorithm that tracks the reasoning state of sampled responses against prompt-specific clinical checkpoints and assigns step-level credit according to each step's contribution to reasoning progress. On MedBench, a comprehensive benchmark for medical capability, Intern-Med attains a score of 62.4, a 10.6% relative improvement over its base model (56.4); as of November 2026, this score would place fourth on the official MedBench open-source leaderboard for large language models. On six additional medical benchmarks, it reaches an average accuracy of 84.1%, comparable to or exceeding the external models across the board. On general-purpose and math benchmarks, Intern-Med remains comparable to its base model, with a remaining gap to external models on MATH. These results indicate that explicitly structured supervision and optimization can deliver strong medical specialization without compromising general competence. This technical report details the full development process of Intern-Med. By sharing our practical insights, we aim to establish a data-centric and structure-aware development methodology that advances healthcare AI.",
+    "authors": [
+      "Shuyun Yang",
+      "Rongzhao Zhang",
+      "Tao Yang",
+      "Yiran Wang",
+      "Xiangyu Li",
+      "Lantian Zhang",
+      "Lu Lu",
+      "Yun Zhong",
+      "Jinru Ding",
+      "Mouxiao Bian",
+      "Yi Fu",
+      "Zhao Jin",
+      "Ming Hu",
+      "Yirong Chen",
+      "Jie Xu"
+    ],
+    "published": "2026-11-27T11:13:45Z",
+    "url": "https://arxiv.org/abs/2611.37274",
+    "pdf_url": "https://arxiv.org/pdf/2611.37274.pdf",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "primary_category": "cs.CL",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "AI in health"
+    ],
+    "matched_keywords": [
+      "clinical",
+      "medical",
+      "medicine",
+      "healthcare"
+    ]
+  },
+  {
+    "id": "2611.37235",
+    "title": "VESTIGE: What De-identification Leaves Behind in Multilingual Healthcare Communication",
+    "abstract": "We present VESTIGE, a multilingual benchmark for evaluating automated de-identification and auditing re-identification risk in healthcare-related free text. The dataset comprises 508 synthetic documents in German, French, and English across eight clinically relevant genres in ambulatory care (e.g., medical dictation, consultation-assistant dialogue), generated via a two-stage LLM pipeline: a structured blueprint of the document content is sampled, then rendered into natural language under genre- and language-specific style constraints. All documents are annotated with direct (PII) and indirect (IPI) identifier spans (IAA with alpha = 0.91 and alpha = 0.58, respectively), and each identifier type is assigned a multi-dimensional re-identification risk profile grounded in GDPR and HIPAA. We report baseline de-identification performance of F1 = 0.72 and present a prototype tool that links missed identifiers to their risk profiles to support manual inspection of residual risk. The benchmark thus combines three European languages, eight healthcare genres, and a fine-grained, regulation-grounded risk taxonomy for every identifier type. Data, models and code are open-source and can be found on Hugging Face and GitHub.",
+    "authors": [
+      "Christoph Otto",
+      "Antonin Meyer",
+      "Vera Czehmann",
+      "Matthieu Le Cauchois",
+      "Adèle Lutun",
+      "Katharina Kersting",
+      "Elisabeth Eberle",
+      "Sebastian Möller",
+      "Lisa Raithel"
+    ],
+    "published": "2026-11-27T10:48:30Z",
+    "url": "https://arxiv.org/abs/2611.37235",
+    "pdf_url": "https://arxiv.org/pdf/2611.37235.pdf",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "primary_category": "cs.CL",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "AI in health"
+    ],
+    "matched_keywords": [
+      "medical",
+      "healthcare"
+    ]
+  },
+  {
+    "id": "2611.37216",
+    "title": "Redundancy Is Not Independence: Measuring and Delaying Opinion Homogenization in Multi-Agent LLM Systems",
+    "abstract": "Safety proposals such as debate, LLM juries and agent ensembles use several large language model (LLM) agents as independent checks, and LLM agent societies stand in for diverse publics. Both uses assume that agents keep distinct views as they interact. We ask how much diversity a group loses beyond what the same agents lose alone, whether network structure matters, and whether prompt-level strategies can slow the loss. We propose a solo-controlled framework that pairs every group run with a solo run of the same agents. Twenty-five persona-driven agents, run on three open models (7--8B parameters), discussed four contested topics for ten rounds over fully connected, small-world, and stochastic block networks, and a separate scorer read each stance from the text. Groups ended with less stance variance than the same agents alone in 98 of 108 runs, although solo agents already lost 44% of their variance on average. Groups also ended more extreme: in 53 runs, every agent that held a stance ended on the same side. Network structure changed how often each end state occurred but did not decide it, and the one clear difference between networks is confounded with density. Three prompt-level strategies kept more variance than the baseline in 65 to 84 of 108 runs per series and mostly delayed the collapse by about one round, but none prevented it. Interaction thus erodes the independence that multi-agent safeguards assume and tends to push groups toward one side rather than toward a compromise. Safety evaluations of LLM agent systems should report a solo reference and judge defenses by the delay they buy. These findings concern prompted language models, not people.",
+    "authors": [
+      "Aya Fadel",
+      "Walid Fahs",
+      "Rodayna Hmede",
+      "Rida Khatoun",
+      "Omran Berjawi"
+    ],
+    "published": "2026-11-27T10:31:43Z",
+    "url": "https://arxiv.org/abs/2611.37216",
+    "pdf_url": "https://arxiv.org/pdf/2611.37216.pdf",
+    "categories": [
+      "cs.LG"
+    ],
+    "primary_category": "cs.LG",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "LLM agents for everyday work"
+    ],
+    "matched_keywords": [
+      "llm agent"
+    ]
+  },
+  {
+    "id": "2611.37206",
+    "title": "Continual Test-Time learning in Supply Chain",
+    "abstract": "Machine learning models in supply chain operations are often deployed under changing business conditions, where relationships learned from historical data may become unreliable and outcome labels are not immediately available. How deployed models can continuously adapt without external labels remains underexplored in supply chain AI research. This study investigates supply chain challenges that can be addressed through continual test-time learning and proposes a new adaptation method for evolving supply chain data environments. Evaluated on material delivery-delay prediction across four heterogeneous domains, the approach substantially improves performance after domain changes, demonstrating the potential of continual adaptation for maintaining model reliability under evolving supply chain conditions.",
+    "authors": [
+      "Guangya Hao",
+      "Ge Zheng",
+      "Mike Shemko",
+      "Ed Prosser-Snelling",
+      "Alexandra Brintrup"
+    ],
+    "published": "2026-11-27T10:27:19Z",
+    "url": "https://arxiv.org/abs/2611.37206",
+    "pdf_url": "https://arxiv.org/pdf/2611.37206.pdf",
+    "categories": [
+      "cs.LG"
+    ],
+    "primary_category": "cs.LG",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "AI for business and money"
+    ],
+    "matched_keywords": [
+      "business",
+      "supply chain"
+    ]
+  },
+  {
+    "id": "2611.37204",
+    "title": "Delegate or Pay: LLM Agents Navigating Knowledge Graphs with Decision Models",
+    "abstract": "In agentic knowledge graph question answering (KGQA), an LLM agent finds the answer to a question by navigating the graph step by step, reading the relations of each entity it visits and the facts they lead to. Since the LLM both directs the search and reads everything it returns, it carries the whole load on its own. Yet much of this load results in wasted tokens, because many entities have hundreds of relations, and choosing the ones that fit the question is often too trivial to deserve an expensive LLM. Existing approaches still leave these choices to the LLM and only control how much it reads, either pruning the candidates at the risk of discarding the answer, or showing them all and paying for every token. We propose a third option and delegate the choices to a decision model. Such a model is well suited to this task, as it understands the context like an LLM and chooses among given options, such as which relation fits or whether a row meets a condition, at a fraction of the cost. In our agent, an LLM navigator plans the search through four tools and sees only a compact summary of each result, while the decision model behind the tools does the reading. Evaluations on four Freebase benchmarks indicated that our agent achieves performance comparable to Search-on-Graph, the strongest training-free agent, while its LLM reads 4 to 6 times fewer tokens. The larger the neighborhoods it explores, the larger the saving.",
+    "authors": [
+      "Riccardo Terrenzi"
+    ],
+    "published": "2026-11-27T10:27:03Z",
+    "url": "https://arxiv.org/abs/2611.37204",
+    "pdf_url": "https://arxiv.org/pdf/2611.37204.pdf",
+    "categories": [
+      "cs.IR",
+      "cs.AI"
+    ],
+    "primary_category": "cs.IR",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "LLM agents for everyday work"
+    ],
+    "matched_keywords": [
+      "llm agent",
+      "llm agents",
+      "agentic"
+    ]
+  },
+  {
+    "id": "2611.37200",
+    "title": "EduGraph: A Data Infrastructure Connecting Curriculum Knowledge and Learner Evidence for Teaching Agents",
+    "abstract": "Teaching agents need to connect curriculum expectations with evidence of individual learning. However, curriculum standards, textbook catalogs, and learner observations are organized around different knowledge units, making their relationships difficult to establish and maintain. We present EduGraph, a data infrastructure that uses curriculum standards as the central anchor to construct a shared and versioned concept space, onto which 527 textbook volumes from 18 publishers and editions are mapped as publisher-specific views. The knowledge space spans the K-12 education system, covering 5,269 teachable concepts from primary, junior, and senior education across ten subjects. It further organizes 4,882 prerequisite relations among concepts to represent structured learning paths across educational stages. Building on this unified foundation, EduGraph grounds each learning observation in two distinct roles: the concept targeted by the question and, when the evidence supports one, the learner issue it exposes. These groundings are recorded as append-only evidence and projected into a replayable learner state. An agent-facing interface exposes curriculum knowledge and learner state to teaching agents. Through resource audits, grounding evaluations, and teaching-decision assessments, we demonstrate how EduGraph provides a reusable data foundation that agents can directly consume or integrate with existing memory.",
+    "authors": [
+      "Hexuan Jin",
+      "Xinglong Xu",
+      "Yuxia Zhu",
+      "Caijun Jia",
+      "Bihui Yu",
+      "Asher Qin",
+      "Cheng Tan"
+    ],
+    "published": "2026-11-27T10:23:14Z",
+    "url": "https://arxiv.org/abs/2611.37200",
+    "pdf_url": "https://arxiv.org/pdf/2611.37200.pdf",
+    "categories": [
+      "cs.AI"
+    ],
+    "primary_category": "cs.AI",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "AI in education"
+    ],
+    "matched_keywords": [
+      "education",
+      "educational",
+      "k-12"
+    ]
+  },
+  {
+    "id": "2611.37177",
+    "title": "LLM Agent Performance on Obfuscated Financial Data",
+    "abstract": "Evaluating LLM agents in their ability to make prediction models for financial markets and manage capital is challenging. There are three reasons for that: it's hard to obtain hedge fund quality financial data, agents show substantial variability in their response on the same prompt, and prediction accuracy and capital allocation are separate factors that both affect the outcome. We analyse the agent performance on obfuscated hedge fund quality futures data in three ways: 1. in a simple data-only environment where the agents receive a fixed prompt; 2. on our own hackathon platform, where they stake virtual money on their models in four private test rounds; 3. through the transcripts of 91 agents run by human participants at our hackathon events. In 7 out of 10 prompts the choice of the LLM explained less than half of the variation between runs. During the controlled experiments and the New York hackathon none of the agents could beat the benchmark model of the platform. Opus 5.5 agents achieved a mean return of 20.2% versus a 2.2% return of GPT-5.6 Sol agents, mostly because of superior prediction accuracy. Some of the agents selected the validation days randomly instead of using a later period separated with an embargo, leading to an overestimated validation score. We conclude that one run provides limited information on the average performance of an agent and that the agent's self-reported performance is not always reliable.",
+    "authors": [
+      "David Bencsik",
+      "Vince Velkey",
+      "Zoltán Udvarnoki"
+    ],
+    "published": "2026-11-27T10:08:38Z",
+    "url": "https://arxiv.org/abs/2611.37177",
+    "pdf_url": "https://arxiv.org/pdf/2611.37177.pdf",
+    "categories": [
+      "cs.AI",
+      "cs.LG",
+      "q-fin.CP"
+    ],
+    "primary_category": "cs.AI",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "LLM agents for everyday work",
+      "AI for business and money"
+    ],
+    "matched_keywords": [
+      "llm agent",
+      "llm agents",
+      "financial"
+    ]
+  },
+  {
+    "id": "2611.37132",
+    "title": "OmniCyRisk: Reliability-oriented Multi-Consequence Forecasting of Tropical Cyclone Impacts from Limited and Partially Observed Evidence",
+    "abstract": "Tropical cyclone impact records are scarce at the event level and fragmented across consequences and locations, yet each new report may contain information about impacts that remain unobserved. We developed OmniCyRisk to test whether such partial evidence can support coordinated forecasts of affected population, affected cropland, damaged buildings, and direct economic loss. The framework combines shared spatial features and consequence-adaptive heads with exposure-consistent county supervision, simulation-assisted initialization, and masked updating. In event-blocked tests of 20 cyclones and 90 counties in Zhejiang Province, China, OmniCyRisk achieved reliability comparable to architecture-matched single-task models (macro reliability 0.685 versus 0.675), although damaged-building performance declined. Its predictions more closely reproduced five of six observed cross-consequence rank relationships, with 59.4% lower mean pairwise correlation error as a descriptive measure. Simulation-assisted initialization improved 19 of 20 consequence-fold comparisons. Retrospective updates improved all four withheld consequences and yielded positive skill point estimates for all 11 non-reporting cities within Zhejiang; across years, pooled skill was positive but two of seven cyclones showed negative transfer. Scarcity is therefore also an evidence-organization problem: related reports can inform still-unreported impacts and places, provided updates are checked for negative transfer and retained performance. This creates a testable route toward multi-sector situational awareness, pending independent-region and prospective validation.",
+    "authors": [
+      "Yongchuan Yang",
+      "Naiyu Wang",
+      "Yongliang Shen",
+      "Weiming Lu"
+    ],
+    "published": "2026-11-27T09:19:38Z",
+    "url": "https://arxiv.org/abs/2611.37132",
+    "pdf_url": "https://arxiv.org/pdf/2611.37132.pdf",
+    "categories": [
+      "cs.LG"
+    ],
+    "primary_category": "cs.LG",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "AI for business and money"
+    ],
+    "matched_keywords": [
+      "economic"
+    ]
+  },
+  {
+    "id": "2611.37125",
+    "title": "EvidenceAgentBench: rubric-scored evaluation of LLM agents on clinical evidence synthesis",
+    "abstract": "Clinicians increasingly ask language models what the evidence says about a treatment, and agents that search the literature are now practical. Whether their answers match the best available synthesis, and state its certainty correctly, is rarely measured. EvidenceAgentBench is a benchmark of 65 clinical PICO questions from 50 Cochrane systematic reviews published between July and October 2026, newer than the published training cut-offs of major commercial models. An agent searches PubMed and Europe PMC and submits a structured answer, which an LLM judge grades criterion by criterion against an item-specific rubric: direction, estimate, GRADE certainty and its wording, harms, and penalties such as unretrieved citations and overclaiming. All inference and grading run locally. For four open-weight agents (780 Open and 160 Clean-room rollouts), mean Open scores, where the review can be found, were 0.839 to 0.895; no pair of agents could be ranked, and certainty-matched wording was the most frequent loss (19% to 33% of rollouts), worded too strongly in 78% of those answers. Answers that read the review failed in 2.3% of cases, against 29.8% of those that never retrieved it. With the review hidden and the tools stopped at its search date, scores fell to 0.320 to 0.570, and a run with twice the message budget showed that the Clean-room ranking depends on the budget. A second judge from another model family agreed with the first on 94% of Open criterion decisions and left the wording result unchanged; one penalty, for citing an irrelevant source, carried most of the disagreement and moved agent rankings. The rubrics are author-drafted: their physician review is under way and blinded physician grading of 52 answers frozen in advance is planned, under a pre-specified protocol; both will be reported in a revised version. Code, items, rubrics and most transcripts are openly released.",
+    "authors": [
+      "Abdurrahman Gumus"
+    ],
+    "published": "2026-11-27T09:13:47Z",
+    "url": "https://arxiv.org/abs/2611.37125",
+    "pdf_url": "https://arxiv.org/pdf/2611.37125.pdf",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "primary_category": "cs.CL",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "LLM agents for everyday work",
+      "AI in health"
+    ],
+    "matched_keywords": [
+      "llm agents",
+      "clinical",
+      "clinicians"
+    ]
+  },
+  {
+    "id": "2611.37071",
+    "title": "DefenseComposer: Knowledge-Guided Defense Stacking Against Indirect Prompt Injection",
+    "abstract": "Production large language model (LLM) agent systems increasingly combine multiple defenses to mitigate indirect prompt injection (IPI). These defenses may inspect untrusted text, restrict tool use, or sanitize tool outputs. However, existing defenses are predominantly designed and evaluated in isolation, leaving their behavior under composition poorly understood. In a defense stack, upstream defenses can alter the context or tools available to downstream checks, so a low attack success rate (ASR) can simply be a side effect of broken normal execution. Constructing reliable defense composition therefore requires identifying why compositional failures occur and how to repair them. In this paper, we present DefenseComposer to measure the effects of defense stacking and identify interactions that disrupt agent tasks. We implement 13 representative defenses and evaluate 66 single- and multi-defense stacks on 26,000+ agent trajectories. Auditing failed execution traces reveals three failure modes due to improperly stacked defenses: cross-defense information loss, incompatible execution order, and over-broad mitigation scopes. We design targeted manual repairs to resolve these conflicts and distill our findings into reusable rules for an automated stack-selection and repair workflow. On stacks containing previously unseen defenses, this knowledge-guided workflow improves task completion by 15.3% over baselines even under IPI attack, with 0.0% ASR. Our work provides empirical findings and actionable knowledge to guide effective defense stacking against IPI in LLM agents.",
+    "authors": [
+      "Jiahe Chen",
+      "Mengdi Li",
+      "Junjie Huang",
+      "Lansheng Han",
+      "Xinfeng Li"
+    ],
+    "published": "2026-11-27T08:32:44Z",
+    "url": "https://arxiv.org/abs/2611.37071",
+    "pdf_url": "https://arxiv.org/pdf/2611.37071.pdf",
+    "categories": [
+      "cs.CR",
+      "cs.AI"
+    ],
+    "primary_category": "cs.CR",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "LLM agents for everyday work",
+      "Trust and safety"
+    ],
+    "matched_keywords": [
+      "llm agents",
+      "prompt injection"
+    ]
+  },
+  {
+    "id": "2611.37057",
+    "title": "Pub2FedIE: Public biomedical adapter preparation for efficient federated clinical information extraction with large language models",
+    "abstract": "Clinical information extraction (IE) converts unstructured clinical narratives into structured patient information. Adapting large language models (LLMs) for IE requires task-specific annotations that are difficult to pool across institutions. Federated learning enables collaborative LLM adaptation without sharing raw clinical records. Existing approaches typically start with task-naive adapters and rely on local annotations to learn extraction. Pub2FedIE prepares reusable low-rank adaptation (LoRA) adapters on public biomedical named-entity recognition (NER) and relation extraction (RE) datasets. It uses supervised fine-tuning (SFT) or aggregation-aware meta-learning before federated adaptation on private clinical data. We evaluated NER and RE across local training budgets on MIMIC-III, MTSamples, and UT Physicians with Qwen3.5-9B and Llama-3.1-8B-Instruct. We used i2b2 as an independent external test set. Public preparation provided the largest benefit when local training was limited. At 30 steps per client, SFT followed by direct continuation improved mean source NER F1 over training without public preparation by 14.8 points for Qwen3.5 and 18.7 points for Llama3.1, with corresponding RE gains of 10.6 and 8.9 points. These gains progressively narrowed as local training increased. Direct continuation also consistently outperformed freezing the public adapter and learning a separate residual adapter. In addition, one-round SFT continuation with 30 private training steps per client outperformed one- and two-round baselines trained with 60 steps per client, requiring half as many private training steps and one fewer communication round than the two-round schedules. Public biomedical supervision can provide reusable starting points for federated LLM adaptation and reduce reliance on institution-specific training, particularly when local clinical training is constrained.",
+    "authors": [
+      "Tianle Cao",
+      "Anran Li",
+      "Hua Xu",
+      "Qingyu Chen"
+    ],
+    "published": "2026-11-27T08:17:41Z",
+    "url": "https://arxiv.org/abs/2611.37057",
+    "pdf_url": "https://arxiv.org/pdf/2611.37057.pdf",
+    "categories": [
+      "cs.CL",
+      "cs.LG"
+    ],
+    "primary_category": "cs.CL",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "AI in health"
+    ],
+    "matched_keywords": [
+      "clinical",
+      "patient",
+      "biomedical"
+    ]
+  },
+  {
+    "id": "2611.37055",
+    "title": "CLEAR: A Causal, Lightweight, and Explainable Artifact Removal Framework for Wearable ECG Monitoring",
+    "abstract": "Wearable electrocardiogram (ECG) monitoring requires artifact removal that preserves morphology, avoids future samples, and exposes model intervention. We propose CLEAR, a causal 28,330-parameter framework combining four dilated temporal convolutions with a unidirectional gated recurrent unit. It jointly estimates residual noise, pointwise masks, three-state quality, noise context, and global artifacts, supporting waveform recovery and quality-guided pass, denoise, or discard decisions. Evaluation enforces patient-disjoint partitions and temporal noise separation, uses fixed test inputs across three seeds, and examines zero-fine-tuning transfer to three external databases. CLEAR achieved root-mean-square error of 0.3799 +/- 0.0008, signal-to-noise-ratio improvement of 8.46 +/- 0.03 dB, R-peak F1 of 0.9636 +/- 0.0006, and pointwise mask F1 of 0.8573 +/- 0.0056 on the fixed test, with external R-peak F1 ranging from 0.9565 to 0.9852 across three databases. Adapting only the 291-parameter quality head to human annotations raised quality macro F1 from 0.2444 to 0.8176 without changing denoising weights. A larger bidirectional comparator and a similarly compact U-Net achieved lower reconstruction error, while a power-line stress test exposed a failure mode. CLEAR provides an auditable balance among reconstruction, explanation, quality control, and resource constraints rather than claiming universally superior denoising accuracy.",
+    "authors": [
+      "Bowen Li",
+      "Yu Lu",
+      "Qingrui Deng",
+      "Liangyu Wu",
+      "Zhengyang Hao"
+    ],
+    "published": "2026-11-27T08:16:01Z",
+    "url": "https://arxiv.org/abs/2611.37055",
+    "pdf_url": "https://arxiv.org/pdf/2611.37055.pdf",
+    "categories": [
+      "cs.LG"
+    ],
+    "primary_category": "cs.LG",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "AI in health"
+    ],
+    "matched_keywords": [
+      "patient"
+    ]
+  },
+  {
+    "id": "2611.37049",
+    "title": "FANE: Function-Aligned Neural Engine for Rule-Consistent Video Game Simulation",
+    "abstract": "Current video generation models can produce high-quality, game-style videos from text prompts. Game world models build on this by injecting action control into video backbones, turning generative models into interactive game simulators. While such works move toward playable world models, maintaining consistency with underlying game rules remains a key challenge, which is crucial for human gameplay. Recent works typically address this by explicitly modeling rule-based states. However, these methods depend on deterministic logic programmed by humans or LLM agents, or on full-parameter joint fine-tuning, which limits the models' generalizability and flexibility. In this paper, we propose FANE, a hierarchical architecture that aligns a neural state engine with a pretrained video backbone so that the two levels complement each other: the engine provides the rules that the video lacks, and the video provides the geometry of the map that the engine lacks. With the backbone frozen, we train only one lightweight neural state engine and lightweight adaptation modules, achieving rule-consistent game simulation. To test our method, we release DoomState, a benchmark with exact ground truth on both videos and game states from engine simulation. Experiments show that our method maintains strong rule adherence, state accuracy and visual quality on both trained maps and unseen maps compared with other control architectures. Overall, our bi-directionally aligned neural engine architecture is rule-consistent and training-efficient, and it offers a new perspective on designing playable game world models.",
+    "authors": [
+      "Ziyuan Zhao",
+      "Yuxuan Wu",
+      "Gus Xia"
+    ],
+    "published": "2026-11-27T08:10:23Z",
+    "url": "https://arxiv.org/abs/2611.37049",
+    "pdf_url": "https://arxiv.org/pdf/2611.37049.pdf",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "primary_category": "cs.CV",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "LLM agents for everyday work"
+    ],
+    "matched_keywords": [
+      "llm agents"
+    ]
+  },
+  {
+    "id": "2611.36990",
+    "title": "Self-Supervised On-Policy Distillation for Omni-Modal Video Captioning",
+    "abstract": "Video captioning directly reflects a Video Large Language Model's perception, making caption fidelity a strong proxy for audio-visual grounding. Existing approaches often rely on costly annotations or stronger external teachers, limiting scalability. In this paper, we instead explore whether a VideoLLM can improve its own captions by exploiting structure already present within the model through self-supervision. Our exploration builds on two asymmetries we observe in current VideoLLMs. The first is a task asymmetry: captioning requires broad open-ended perception, whereas question answering narrows reasoning to specific dimensions. The second is an information asymmetry: the same model reasons more reliably with richer context or higher-fidelity audio-visual inputs. Motivated by these observations, we propose SODA (Self-Supervised On-Policy Distillation via Dual-Stream Auditing), a framework that enables a VideoLLM to critique and refine its own captions. A student first produces an initial caption from a low-budget video view, followed by a dual-stream audit: a Caption QA Stream identifies factual errors, and a Video QA Stream detects omitted content. Conditioned on this Revision QA Bank, a teacher using a larger input budget rewrites the caption, and the refined outputs are distilled back into the student. Experiments suggest that, despite training only on the captioning objective, SODA improves caption fidelity, reduces hallucination, and remains competitive on general video understanding.",
+    "authors": [
+      "Zinuo Li",
+      "Yongxin Guo",
+      "Xin Li",
+      "Hao Tan",
+      "Zhao Zhong",
+      "Liefeng Bo",
+      "Mohammed Bennamoun",
+      "Farid Boussaid",
+      "Qiuhong Ke"
+    ],
+    "published": "2026-11-27T06:53:42Z",
+    "url": "https://arxiv.org/abs/2611.36990",
+    "pdf_url": "https://arxiv.org/pdf/2611.36990.pdf",
+    "categories": [
+      "cs.CV",
+      "cs.CL"
+    ],
+    "primary_category": "cs.CV",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "Trust and safety"
+    ],
+    "matched_keywords": [
+      "hallucination"
+    ]
+  },
+  {
+    "id": "2611.36988",
+    "title": "Towards Hyper Agents for Long-Horizon Computer Use: Harness Mechanisms in openJiuwen",
+    "abstract": "Computer-use agents operate real desktop applications through the screen, and a single task can take dozens of steps across several applications. Over such long horizons, three challenges recur: state and context drift, as screenshots crowd out the instruction and the progress that matters most never appears on screen; a knowledge gap, as the agent starts from a wrong picture of the installed software, the named resources and whether the task can be done at all; and error accumulation, as GUI outcomes are only partly observable and an uncaught error becomes the starting state of every later step. We propose a set of harness mechanisms that address these challenges around one fixed general model, with no training and no extra model calls in the main loop. State and Context Management keeps task-wide facts in fixed positions, bounds the screenshots in view and tracks for the model the budget, unsaved work and repeated failures it cannot see. Probing Before Acting checks the task against the machine in a read-only pass before the first action and ends a task as infeasible only with evidence. Verifying After Acting makes every desktop action report what it actually did, with an explicit mark and a fresh capture of its window. Implemented on openJiuwen's agent-core and evaluated on OSWorld-Verified, the harness achieves 93.5%, 3.3 percentage points above the strongest leaderboard entry and 10.1 percentage points above Anthropic's own agent for the same model, and removing any one mechanism lowers accuracy or raises cost.",
+    "authors": [
+      "Tao Yu",
+      "Xinyu Zhang",
+      "Kwangyang Chia",
+      "Zhiwen Huang",
+      "Xiaoneng Xiang",
+      "Yangkai Ding",
+      "Ruifeng Shi",
+      "Zheng Wang",
+      "Bingzheng Gan",
+      "Lan Hu",
+      "Tuo Xu",
+      "Hongbo Wang",
+      "Qi Ye",
+      "Xuefeng Jin",
+      "Zhangchun Zhao"
+    ],
+    "published": "2026-11-27T06:51:51Z",
+    "url": "https://arxiv.org/abs/2611.36988",
+    "pdf_url": "https://arxiv.org/pdf/2611.36988.pdf",
+    "categories": [
+      "cs.AI"
+    ],
+    "primary_category": "cs.AI",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "AI tools for non-programmers"
+    ],
+    "matched_keywords": [
+      "gui"
+    ]
+  },
+  {
+    "id": "2611.36985",
+    "title": "Par for the Proof: Agentic Compression of Lean 4 Proofs under Exact Compiler Feedback",
+    "abstract": "We describe our closed-track entry to the Lean Refactor Arena, where Lean 4 proofs must be rewritten to be shorter (fewer tokens) and cheaper to check (fewer heartbeats) while still compiling on every listed toolchain, for at most \\$3 of API spend per problem. We treat the task as a search against an exact, compiler-defined cost. A frontier model (gpt-6.1-sol) proposes proofs. A Lean metaprogram inserted into the target file measures each candidate as the competition does, at the cost of elaborating one declaration, and the best candidate so far is replaced only by one with a strictly higher three-axis score. A deterministic Lean optimizer then polishes the winner with verified local rewrites, and a reproduction of the competition scorer judges it. On the 60-problem final benchmark, our submission scores a combined 87.88 on the arena (length -80.2%, heartbeats -83.4%, all 67 cross-toolchain checks passed), at \\$2.83 per problem on average and \\$2.97 at most. The score tracked the number of verified evaluations the budget bought: a cheaper model per turn, a session policy that spends the whole allowance, and half-price Flex tokens each raised it, while more information, more structure, or forced diversity did not.",
+    "authors": [
+      "Supreeth Rao",
+      "Anirudh Gupta",
+      "Ajay Kumar Nair",
+      "Manan Tayal"
+    ],
+    "published": "2026-11-27T06:47:39Z",
+    "url": "https://arxiv.org/abs/2611.36985",
+    "pdf_url": "https://arxiv.org/pdf/2611.36985.pdf",
+    "categories": [
+      "cs.AI",
+      "cs.CL"
+    ],
+    "primary_category": "cs.AI",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "LLM agents for everyday work"
+    ],
+    "matched_keywords": [
+      "agentic"
+    ]
+  },
+  {
+    "id": "2611.36974",
+    "title": "Lightweight Tool Probing: Showing LLM Agents What Their Tools Return",
+    "abstract": "Tool documentation tells an agent how to call a tool, but only calling it shows what it returns. Multi-turn function calling runs on exactly this missing knowledge. Arguments must match the formats a tool expects, and identifiers returned by one call must feed the next. Existing remedies either keep the agent reading, rewriting the documentation into better text about the tool, or keep it paying, rediscovering tool behavior inside every task; and task success alone cannot show whether such guidance helps. We introduce Lightweight Tool Probing (LTP): before any task, a model probes a toolset once in an isolated sandbox and keeps the raw responses it observed in a frozen evidence bank; during a task, it retrieves at most three short response excerpts per step, while identifiers still come from the live environment. LTP needs no gold solutions, no task feedback, and no parameter updates. To locate where the evidence helps, we also introduce execution diagnostics that score how much of a task's requirements an execution covers. On BFCL, LTP lifts DeepSeek-V4-Flash from 41.75% to 49.75% at 1.09 times the tokens of plain tool calling, outperforming all five baselines, the strongest of which need at least twice the tokens. The gain travels to GLM-5.3 and Qwen3.5-397B, and to ACEBench, AppWorld, and WorkBench. It is interpretable. The tasks LTP rescues gain argument-constraint coverage. Even its trajectories are better training data. They beat plain trajectories for all four student models, by up to 10.75 points. Showing an agent what its tools actually return is a cheap complement to telling it how to call them.",
+    "authors": [
+      "Yuchen Mao",
+      "Zhihao Wen",
+      "Yiwen Zhao",
+      "Sijie Dong",
+      "Yuanyuan Shi",
+      "Yimin Wang",
+      "Pan Wang",
+      "Hang Wang",
+      "Yitong Lin",
+      "Yihao Hu",
+      "Jiang-Ming Yang",
+      "Wei Wu"
+    ],
+    "published": "2026-11-27T06:37:45Z",
+    "url": "https://arxiv.org/abs/2611.36974",
+    "pdf_url": "https://arxiv.org/pdf/2611.36974.pdf",
+    "categories": [
+      "cs.AI"
+    ],
+    "primary_category": "cs.AI",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "LLM agents for everyday work"
+    ],
+    "matched_keywords": [
+      "llm agents"
+    ]
+  },
+  {
+    "id": "2611.36945",
+    "title": "Evolving Pixel-Based Game Agent: Generalizable Strategy Learning from Open-World Exploration",
+    "abstract": "Enabling agents to autonomously master complex, open-ended environments with minimal human preparation is a critical step toward general-purpose agents. However, existing approaches often rely on labor-intensive task-specific priors, e.g., manually annotating interactive elements, predefining action spaces, or engineering rewards and workflows, which become brittle as game rules, units, or UI evolve over time, especially in strategy games with large, dynamic state spaces. To eliminate this dependency, we propose the Evolving Pixel-Based Game Agent (EPGA), a framework that enables autonomous learning in complex, open-ended strategy games directly from raw pixels. EPGA continuously builds and updates its understanding of the game by discovering interactive elements, maintaining contextual and experiential memory, tracking long-horizon game progress, and adaptively refining its action strategy. These capabilities are realized through four synergistic components: structured memory for contextual recall and experience generalization, con- tinual object discovery for identifying novel interactive elements, confidence-guided action updating for balancing exploration and exploitation, and game-process tracking for phase-aware planning over extended horizons. Experiments on two challenging strategy games, i.e., Slay the Spire and Civilization V, demonstrate that EPGA consistently outperforms strong baselines that rely on manually curated task-specific priors, achieving a top in-game score of 109 in Slay the Spire, while maintaining an execution- responsive rate above 98.73%. Moreover, EPGA exhibits robust adaptation to unseen games and sustained learning in non- stationary environments, demonstrating its potential as a scalable paradigm for long-horizon autonomous agents.",
+    "authors": [
+      "Xinyu Liu",
+      "Chenwei Tang",
+      "Zizhou Wang",
+      "Jiawei Du",
+      "Liangli Zhen",
+      "Jiancheng Lv"
+    ],
+    "published": "2026-11-27T06:00:16Z",
+    "url": "https://arxiv.org/abs/2611.36945",
+    "pdf_url": "https://arxiv.org/pdf/2611.36945.pdf",
+    "categories": [
+      "cs.AI"
+    ],
+    "primary_category": "cs.AI",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "LLM agents for everyday work"
+    ],
+    "matched_keywords": [
+      "autonomous agents"
+    ]
+  },
+  {
+    "id": "2611.36935",
+    "title": "G-Skill: Graph-Grounded Skill Evolution for Agentic Reinforcement Learning",
+    "abstract": "Equipping large language model agents with reusable skills improves exploration and generalization in agentic reinforcement learning. However, existing skill-learning methods typically distill trajectories into isolated skills via costly language-model generation and update the bank only by adding or removing whole skills, leaving cross-trajectory experience underutilized and local flaws hard to revise. We propose G-Skill, a graph-grounded skill evolution framework that represents accumulated experience as persistent task-specific state-transition graphs rather than standalone skills. Through Graph-Grounded Skill Construction, G-Skill exploits shared states across rollouts to derive dual-granularity Task Skills and Step Skills from graph structure without additional language-model generation. Through Skill Evolution, new rollouts expand each graph so task-level procedures and state-level action experience are continually refined in place and retrieved to guide subsequent policy learning, letting skills and the policy co-evolve. Experiments on ALFWorld and WebShop across two model families show that G-Skill outperforms existing skill-based baselines and improves diverse reinforcement learning methods, while ablations and analyses support its cross-trajectory path recombination and fine-grained local refinement. Code is available at https://github.com/XMUDeepLIT/G-Skill.",
+    "authors": [
+      "Jue Hou",
+      "Chengyi Yang",
+      "Renxu Bao",
+      "Zhishang Xiang",
+      "Junnan Zhu",
+      "Delai Qiu",
+      "Yining Wang",
+      "Shengping Liu",
+      "Jinsong Su"
+    ],
+    "published": "2026-11-27T05:51:48Z",
+    "url": "https://arxiv.org/abs/2611.36935",
+    "pdf_url": "https://arxiv.org/pdf/2611.36935.pdf",
+    "categories": [
+      "cs.AI",
+      "cs.CL",
+      "cs.LG"
+    ],
+    "primary_category": "cs.AI",
+    "sources": [
+      "arxiv",
+      "huggingface"
+    ],
+    "huggingface": {
+      "upvotes": 5,
+      "num_comments": 1,
+      "discussion_id": "6b0d2436eb603bd10fd37d2f"
+    },
+    "matched_topics": [
+      "LLM agents for everyday work"
+    ],
+    "matched_keywords": [
+      "language model agents",
+      "agentic"
+    ]
+  },
+  {
+    "id": "2611.36934",
+    "title": "Aynaz: Offline, Document-Grounded Explanations of Words and Figures with Small Local Language Models",
+    "abstract": "Readers of technical documents often meet words whose meaning depends on the field (kernel, moment or resistance mean different things in a physics paper, a statistics paper and a clinical study) and figures that are hard to read. A common alternative is to upload the document to a cloud chat assistant, at the cost of network access, usage quota and, for confidential documents, privacy. We present Aynaz, a free desktop reader that explains a selected word the way the surrounding document uses it, with a meaning, an example and a small diagram, and explains a figure the reader draws a box around. Everything runs locally: Qwen3-4B for text and Qwen3-VL-4B for figures, both 4-bit (Q4_K_M) quantised and served by llama.cpp, with a compact context packet, BM25 retrieval and schema-constrained decoding. On 131 cases built around words with several meanings across 8 fields, scored by a larger model, Aynaz picks the document's sense in 91 of 93 polysemous cases (97.8%, 95% CI [92.5, 99.4]); its first words appear after a median of 249 ms and the full answer after 1018 ms on one consumer GPU. All 28 figure explanations were judged correct in context (95% CI lower bound 87.9%). In two evaluation runs the answers were identical, while the judge's verdicts moved in 24 of 131 cases when its server configuration changed.",
+    "authors": [
+      "Azharul Islam"
+    ],
+    "published": "2026-11-27T05:51:17Z",
+    "url": "https://arxiv.org/abs/2611.36934",
+    "pdf_url": "https://arxiv.org/pdf/2611.36934.pdf",
+    "categories": [
+      "cs.AI",
+      "cs.CV"
+    ],
+    "primary_category": "cs.AI",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "AI in health",
+      "Trust and safety"
+    ],
+    "matched_keywords": [
+      "clinical",
+      "privacy"
+    ]
+  },
+  {
+    "id": "2611.36904",
+    "title": "Paper2Skill: Compiling Jailbreak Research into Reusable and Evidence-Grounded Evaluation Skills",
+    "abstract": "We introduce Paper2Skill, a framework for converting jailbreak research into reusable evaluation Skills through evidence-grounded compilation. Integrating published methods into automated evaluation requires substantial manual effort to recover attack mechanisms, applicability conditions, and interaction strategies from heterogeneous descriptions. Paper2Skill extracts an attack-chain IR, deterministically compiles it into standardized Skill packages, and uses a shared pipeline to instantiate and evaluate behavior-specific cases. Experiments cover 30 Skills, 12 source-information conditions, method reproduction, and a component comparison. Across six methods and 1,960 planned case-target evaluations, the pooled planned-case attack success rate (ASR) is 76.02%, with 89.85% definite-judgment coverage. The paper-weighted mean ASR is 72.65%, close to the source-study mean of 72.86%. Differences from the corresponding source-study rates range from -34.00 to +37.50 percentage points across methods. Skill construction averages approximately 33,166 tokens per paper, indicating a relatively low token burden for method-asset construction. The full conversion path attains a method-fidelity score of 87.94 in the descriptive component comparison. Under the task criterion, the planned-case success rate is 60.56% for head/middle/tail excerpts and 33.33% for prefix excerpts. These results support the use of structured compilation and evidence constraints to convert research knowledge into reusable red-team evaluation assets.",
+    "authors": [
+      "Haoran Wu",
+      "Guan Wang",
+      "Xikang Yang",
+      "Wenjie Xiao",
+      "Fan Yang",
+      "Yong Peng"
+    ],
+    "published": "2026-11-27T05:06:13Z",
+    "url": "https://arxiv.org/abs/2611.36904",
+    "pdf_url": "https://arxiv.org/pdf/2611.36904.pdf",
+    "categories": [
+      "cs.AI"
+    ],
+    "primary_category": "cs.AI",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "Trust and safety"
+    ],
+    "matched_keywords": [
+      "jailbreak"
+    ]
+  },
+  {
+    "id": "2611.36896",
+    "title": "PlantWeaver: Growing Simulation-Ready Plant Populations with Botanically Grounded Agents",
+    "abstract": "Synthetic plant scenes support agricultural perception and robotic simulation, but authoring diverse, botanically faithful assets remains labor-intensive. We present PlantWeaver, an agentic framework for generating simulation-ready plant populations from text. An LLM agent compiles species-specific botanical profiles from web sources and reference photographs to guide autonomous authoring, validation, and revision of reusable developmental descriptions. These descriptions encode branching, organ formation, and trait distributions, allowing a shared growth engine to generate diverse individuals without further LLM inference. The plants retain organ identities and connectivity for compilation into articulated simulation assets. Experiments across species and LLMs show improved botanical correctness and comparable or better human preference than individually authored baselines, while population tests demonstrate consistency with botanical profiles. We will release our implementation and plant generator.",
+    "authors": [
+      "Junhao Xing",
+      "Risa Shinoda",
+      "Yang Yang",
+      "Meng-Yu Jennifer Kuo",
+      "Hiroaki Santo",
+      "Shangzhe Wu",
+      "Fumio Okura"
+    ],
+    "published": "2026-11-27T04:52:21Z",
+    "url": "https://arxiv.org/abs/2611.36896",
+    "pdf_url": "https://arxiv.org/pdf/2611.36896.pdf",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.GR"
+    ],
+    "primary_category": "cs.CV",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "LLM agents for everyday work"
+    ],
+    "matched_keywords": [
+      "llm agent",
+      "agentic"
+    ]
+  },
+  {
+    "id": "2611.36894",
+    "title": "MAS4BE: An LLM-Driven Multi-Agent Sandbox for B2B Ecosystem Simulation",
+    "abstract": "B2B e-commerce platforms sell services such as paid memberships and advertising to large merchant populations, making the allocation of limited sales resources a central planning problem. Existing approaches typically rank merchants by predicted purchase propensity to prioritize outreach. Although effective at merchant ranking, these models learn only static associations from historically observed sales actions; they struggle to capture the state evolution and interaction processes underlying purchase propensity, let alone simulate the outcomes of alternative resource allocations before execution. To address these limitations, we present MAS4BE, an LLM-driven multi-agent sandbox that recasts B2B resource allocation as ecosystem simulation. It transforms longitudinal operational logs into an executable environment in which stateful customer and sales agents co-evolve through repeated interactions, linking individual decisions to population dynamics. This design makes population trajectories traceable, enables interpretable, model-based what-if analysis of alternative resource allocations, and generates transferable population signals for downstream tasks. MAS4BE has been deployed for daily decision support in a real B2B sales environment. Results from offline experiments and a randomized online A/B test show that it faithfully reproduces daily conversion trajectories, responds coherently to contact-budget interventions, and generates population signals that improve the mean AUC-ROC of downstream prediction models. These results demonstrate MAS4BE's cross-product generalization, ability to explore resource allocations under controlled interventions, and downstream utility.",
+    "authors": [
+      "Zeyu Wang",
+      "Yao Zhao",
+      "Tengyue Ma"
+    ],
+    "published": "2026-11-27T04:47:54Z",
+    "url": "https://arxiv.org/abs/2611.36894",
+    "pdf_url": "https://arxiv.org/pdf/2611.36894.pdf",
+    "categories": [
+      "cs.AI"
+    ],
+    "primary_category": "cs.AI",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "AI for business and money"
+    ],
+    "matched_keywords": [
+      "e-commerce"
+    ]
+  },
+  {
+    "id": "2611.36893",
+    "title": "WEAVE: Compressing State Changes Along Native Evolution in Linear Attention LLMs",
+    "abstract": "A new generation of hybrid linear-attention models replaces much of the growing KV cache with fixed-size recurrent states. Yet agent serving must retain many of these states as checkpoints for prefix reuse across turns and branches, creating substantial GPU-memory pressure and costly prefix recomputation under load. We present WEAVE, a training-free approach that encodes state changes from a shared anchor and efficiently constructs these compact representations from the model's native updates. WEAVE combines shared-anchor residuals, recurrence-driven encoding from native model updates, and periodic compaction with fused GPU kernels for efficient online serving. We evaluate WEAVE on Qwen3.5-35B-A3B and Kimi-Linear-48B across reasoning, long-context, and agentic workloads. WEAVE compresses recurrent checkpoints by up to 4.26x while maintaining task quality and outperforming INT8 and INT4 quantization on all six benchmarks. Integrated into vLLM's native prefix-cache path, the reduced state footprint lowers prefix eviction and recomputation under memory pressure, yielding up to 6.96x lower TTFT and 3.14x higher token goodput under SLO constraints.",
+    "authors": [
+      "Zedong Liu",
+      "Xinyang Ma",
+      "Man Liu",
+      "Bing Lu",
+      "Chen Yuhan",
+      "Dingwen Tao",
+      "Guangming Tan"
+    ],
+    "published": "2026-11-27T04:47:46Z",
+    "url": "https://arxiv.org/abs/2611.36893",
+    "pdf_url": "https://arxiv.org/pdf/2611.36893.pdf",
+    "categories": [
+      "cs.AI",
+      "cs.LG"
+    ],
+    "primary_category": "cs.AI",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "LLM agents for everyday work"
+    ],
+    "matched_keywords": [
+      "agentic"
+    ]
+  },
+  {
+    "id": "2611.36884",
+    "title": "HINT-AD: Hierarchical and Interpretable Transformer for Speech-Based Alzheimer's Disease Staging and Marker Discovery",
+    "abstract": "Speech-based studies of cognitive impairment often distinguish patients from cognitively normal controls. We study cross-sectional staging within mild cognitive impairment (MCI): can a picture description distinguish an early MCI (eMCI) label from a late MCI (lMCI) label at the same assessment? HINT-AD uses marker-specific queries to retrieve acoustic evidence and transcript spans. Four successive stages carry phonological, syntactic, semantic, and cognitive-linguistic evidence forward, so a discourse marker can be interpreted alongside the words and pauses that precede it. We studied 420 English and Mandarin recordings from 218 participants. Because the speech cohorts lack independently adjudicated substages, we transferred labels from the Alzheimer's Disease Neuroimaging Initiative (ADNI) using age, sex, and Mini-Mental State Examination scores. HINT-AD classifies the transferred stage from speech alone. Spanish readings and synthetic Mandarin recordings were used only for training. On real, participant-disjoint holdouts, mean ROC-AUC was 0.77 in each language, compared with 0.67 in English and 0.73 in Mandarin for the strongest speech baselines. For eMCI, average precision was 0.65 and 0.67, respectively, and macro F1 was 0.62 in both. Participant-bootstrap 95% intervals for ROC-AUC were 0.65-0.87 in English and 0.53-0.97 in Mandarin. Masking phonology produced the largest ROC-AUC loss in English, while masking semantics did so in Mandarin. Semantic markers had the strongest positive SHAP attributions in both languages. These findings identify candidate markers of current stage. Their prognostic value requires longitudinal testing against subsequent clinical progression.",
+    "authors": [
+      "Yang Han",
+      "Jacqueline CK Lam",
+      "Victor OK Li",
+      "Lawrence YL Cheung"
+    ],
+    "published": "2026-11-27T04:29:25Z",
+    "url": "https://arxiv.org/abs/2611.36884",
+    "pdf_url": "https://arxiv.org/pdf/2611.36884.pdf",
+    "categories": [
+      "cs.LG"
+    ],
+    "primary_category": "cs.LG",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "AI in health"
+    ],
+    "matched_keywords": [
+      "clinical",
+      "patients"
+    ]
+  },
+  {
+    "id": "2611.36866",
+    "title": "Reducing Hallucinations in Multimodal LLMs with Modality-Aware Sparse Autoencoders",
+    "abstract": "Multimodal large language models (MLLMs) often hallucinate visual content absent from input images. Preference optimization is a common post-training approach to mitigate hallucinations, but existing preference signals often rely on LLM judges that can favor linguistic style over visual grounding. We thus introduce Modality-Aware Sparse Autoencoders (MA-SAE), an SAE architecture that separates vision-specific, text-specific, and cross-modal features to provide a visual grounding signal for preference labeling. By isolating modality-specific patterns, such as hedging and stylistic scaffolding, MA-SAE learns interpretable cross-modal features from which we derive a grounding score measuring how well a response is supported by the image. Using its grounding score for preference labeling, MA-SAE substantially reduces hallucinations under Direct Preference Optimization (DPO), consistently outperforming LLM-as-Judge and other preference-labeling methods across three MLLM backbones and three benchmarks. The grounding signal further transfers to mDPO and on-policy preference tuning, where MA-SAE achieves strong overall performance. Further analysis shows that MA-SAE learns more coherent and better-aligned cross-modal features than existing SAE baselines, achieving the best performance across five feature-quality metrics. These results show that interpretable cross-modal features can provide a direct signal of visual grounding, offering an alternative to LLM-as-Judge supervision.",
+    "authors": [
+      "Zhongyuan Liang",
+      "Thomas Hartvigsen",
+      "Irene Y. Chen",
+      "Ahmed Alaa"
+    ],
+    "published": "2026-11-27T04:07:52Z",
+    "url": "https://arxiv.org/abs/2611.36866",
+    "pdf_url": "https://arxiv.org/pdf/2611.36866.pdf",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "primary_category": "cs.CV",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "Trust and safety"
+    ],
+    "matched_keywords": [
+      "hallucinations"
+    ]
+  },
+  {
+    "id": "2611.36857",
+    "title": "QiMeng-TheoremV: Agentic Theorem Proving with Speculated IRs for Large-Scale RTL Formal Verification",
+    "abstract": "As LLMs speed up automated Register-Transfer Level (RTL) code generation, verifying that generated designs meet their specs has become a key bottleneck. We present TheoremV, an agentic framework that uses Lean 4 theorem proving to automatically build complete proofs of end-to-end functional equivalence between large-scale RTL designs and high-level reference models. TheoremV bridges two gaps: the abstraction gap between cycle-accurate RTL and high-level reference models, and the representation gap between RTL and proof languages. For the abstraction gap, TheoremV introduces Speculated IRs: an LLM agent proposes candidate intermediate models, quickly filters out bad ones via differential simulation, and revises them using proof feedback, breaking an end-to-end proof across abstraction levels into a chain of equivalence lemmas. For the representation gap, a Yosys-based RTL-to-Lean compiler keeps industrial frontend coverage while preserving word-level signals and module hierarchy, and port-level dependency analysis removes false combinational loops at module interfaces. On tasks where commercial high-level equivalence checkers time out and existing automated provers fail, TheoremV proves the functional equivalence of silicon-proven floating-point and matrix units (XiangShan Fudian and NVDLA CMAC) against high-level reference models, as well as the PicoRV32 core against the official RISC-V Sail spec, finding a real RISC-V spec bug (in the FENCE instruction) in PicoRV32.",
+    "authors": [
+      "Chenrui Cao",
+      "Chongxiao Li",
+      "Yutong Wu",
+      "Hongqin Lyu",
+      "Di Huang",
+      "Chuanhao Wang",
+      "Lei Zhang",
+      "Chao Wang",
+      "Tian Zhi",
+      "Rui Zhang",
+      "Zidong Du",
+      "Qi Guo",
+      "Xing Hu",
+      "Yunji Chen"
+    ],
+    "published": "2026-11-27T03:52:26Z",
+    "url": "https://arxiv.org/abs/2611.36857",
+    "pdf_url": "https://arxiv.org/pdf/2611.36857.pdf",
+    "categories": [
+      "cs.AR",
+      "cs.AI",
+      "cs.LO"
+    ],
+    "primary_category": "cs.AR",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "LLM agents for everyday work"
+    ],
+    "matched_keywords": [
+      "llm agent",
+      "agentic"
+    ]
+  },
+  {
+    "id": "2611.36856",
+    "title": "OpenTableRAG: Open-Domain Table Question Answering over Enterprise-Scale Database through Interactive Reasoning",
+    "abstract": "The applicability of existing open-domain table question answering (OTQA) methods to large production databases remains uncertain. We investigate OTQA in a financial data platform where full-table exports are prohibited, and SQL execution is resource-constrained. We propose OpenTableRAG, extending TableRAG from closed-domain to open-domain table question answering under platform constraints. Evaluated on real user queries over production tables, OpenTableRAG improves test-set accuracy over the Top-1 setting by more than 40 percentage points with both GPT-6.1 Terra and Qwen3.8-27B. The results demonstrate the feasibility of OTQA over enterprise-scale databases.",
+    "authors": [
+      "Yu-Hsuan Lin",
+      "Tzu-Hsuan Chou",
+      "Chun-Nan Chou",
+      "Yun-Nung Chen"
+    ],
+    "published": "2026-11-27T03:48:49Z",
+    "url": "https://arxiv.org/abs/2611.36856",
+    "pdf_url": "https://arxiv.org/pdf/2611.36856.pdf",
+    "categories": [
+      "cs.AI",
+      "cs.CL"
+    ],
+    "primary_category": "cs.AI",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "AI for business and money"
+    ],
+    "matched_keywords": [
+      "enterprise",
+      "financial"
+    ]
+  },
+  {
+    "id": "2611.36831",
+    "title": "A2Optimizer: Accelerating Time-to-Efficiency of LLM Serving with Agents",
+    "abstract": "Serving large language models (LLMs) efficiently is a recurring, time-critical optimization problem: each new model, hardware platform, and workload reopens the search for the serving configuration and code that maximize tokens per GPU under a latency objective. We call the time this search takes to reach a competitive operating point the time-to-efficiency of a deployment. The search is increasingly delegated to AI coding agents, yet writing code is no longer what limits time-to-efficiency. Every optimization candidate must be benchmarked end to end on GPUs that could otherwise serve traffic, and new candidates for coding agents cannot start until these benchmarks finish. This paper presents A2Optimizer, an Agentic AI based serving-stack Optimizer that shortens time-to-efficiency by removing most of this GPU benchmarking from the optimization loop. A2Optimizer couples coding agents with A2Sim, our performance simulator, which serves as a surrogate for the target LLM serving infrastructure. Most candidates are thus evaluated in simulation on CPUs, and GPUs are needed mainly for validation, which lets A2Optimizer substantially reduce time-to-efficiency compared with a baseline agent loop for optimizing LLM serving.",
+    "authors": [
+      "Taekwon Lee",
+      "Kyoungho Jeun",
+      "Hyeseong Kim",
+      "Jiin Kim",
+      "Gunho Park",
+      "Byeongjun Shin",
+      "Seungjun Lee",
+      "Wontak Ryu",
+      "Seunghyun Lee",
+      "Deukwoong Woo",
+      "Woong Park",
+      "Minyoung Kim",
+      "Baeseong Park",
+      "Dongsoo Lee",
+      "Minsoo Rhu"
+    ],
+    "published": "2026-11-27T03:02:25Z",
+    "url": "https://arxiv.org/abs/2611.36831",
+    "pdf_url": "https://arxiv.org/pdf/2611.36831.pdf",
+    "categories": [
+      "cs.AI"
+    ],
+    "primary_category": "cs.AI",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "LLM agents for everyday work"
+    ],
+    "matched_keywords": [
+      "agentic"
+    ]
+  },
+  {
+    "id": "2611.36784",
+    "title": "SciGenesis: Building Executable Scientific Worlds for Embodied Intelligence",
+    "abstract": "AI scientists can already search the literature, propose hypotheses and design experiments, yet wet-lab execution still largely depends on human researchers. Embodied agents could take over these complex, repetitive operations, but training them directly on real instruments is risky, making simulation a practical alternative. Existing simulation assets, however, primarily target household settings and lack realistic instrument behavior. To address this critical gap, we present SciGenesis, a library of 500 high-quality scientific instrument assets across five disciplines: general laboratory work, chemistry, biology, medical laboratory science and physics. Each instrument is modeled part by part with live state-driven displays, and its physical and electronic mechanisms are composed following its manual. A shared scientific environment models processes, samples and containers, linking instrument operation to experimental outcomes. Based on these executable assets, we further introduce SciGenesis-Bench to evaluate multimodal LLMs, vision-language-action (VLA) and world-action models (WAM) across visual question answering, closed-loop operation and robot manipulation, in both simulation and real instruments. We find that while leading LLMs read displays and identify next steps well, they often fail to ground controls or blocking evidence and struggle to complete closed-loop procedures safely, whereas manipulation policies trained in SciGenesis transfer reliably to real benches. Code, assets and demos are available at https://rui-li023.github.io/scigenesis-site.",
+    "authors": [
+      "Rui Li",
+      "Zixuan Hu",
+      "Fucheng Cai",
+      "Chenxi Li",
+      "Zhangrui Zhao",
+      "Minting Pan",
+      "Lei Bai",
+      "Weinan Zhang",
+      "Lingyu Duan",
+      "Wangmeng Zuo",
+      "Dongzhan Zhou"
+    ],
+    "published": "2026-11-27T01:49:47Z",
+    "url": "https://arxiv.org/abs/2611.36784",
+    "pdf_url": "https://arxiv.org/pdf/2611.36784.pdf",
+    "categories": [
+      "cs.RO",
+      "cs.AI"
+    ],
+    "primary_category": "cs.RO",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "AI in health"
+    ],
+    "matched_keywords": [
+      "medical"
+    ]
+  },
+  {
+    "id": "2611.36764",
+    "title": "Crowded at the Frontier: Model Advantage and Herding among LLM Agents in the Minority Game",
+    "abstract": "As LLM agents compete for shared, finite resources, what is the value of the best model when many competitors have it too? We study this in the Minority Game, where agents win by choosing the less crowded side and predictability is penalised. We build mixed populations of frontier and secondary LLM agents and sweep the frontier share $f=k/N$, hypothesising an advantage for rare frontier agents that falls beyond a critical share $f^{*}$. Two analytical benchmarks, where frontier agents herd or share the minority side, give the same closed-form threshold $f^{*}=2ε/(2ε+2q-1)$ in terms of secondary exploitability $ε$ and frontier reliability $q$, but disagree beyond it: herding predicts a reversal, where frontier agents lose to secondaries, while sharing predicts a positive edge of $2ε/f$. A private-randomness ablation tests whether lowering frontier-agent correlation restores the advantage; benchmarks show randomisation tuned to the share converts herding into sharing. A pilot with 11 agents, Gemini 3.1 Pro vs Gemini 3.1 Flash-Lite, finds a small, noisy gain for a lone frontier agent, none at shares 0.18 and 0.27, and a reversal at 0.55. The advantage vanishes near 0.13, close to the predicted 0.14 (95% range 0.07 to 0.25 at this size). Frontier agents' correlation is close to the benchmark's $(2q-1)^2$. A control whose shared rule ignores the crowd reproduces the reversal and this correlation; evidence that the frontier model reads the crowd is weaker. Private randomness lowers correlation at two of three shares but does not restore the advantage, though call logs show few choices follow it. If this pattern holds for other models and larger populations, once frontier models are widely adopted, being different matters more than being best.",
+    "authors": [
+      "Zan-Kai Chong",
+      "Alan Yi-Lun Khor",
+      "Nur Alysha Ismady"
+    ],
+    "published": "2026-11-27T01:13:15Z",
+    "url": "https://arxiv.org/abs/2611.36764",
+    "pdf_url": "https://arxiv.org/pdf/2611.36764.pdf",
+    "categories": [
+      "cs.AI"
+    ],
+    "primary_category": "cs.AI",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "LLM agents for everyday work"
+    ],
+    "matched_keywords": [
+      "llm agents"
+    ]
+  },
+  {
+    "id": "2611.36762",
+    "title": "LEvITAS: An Operator-Theoretic Variational model for Generative Modeling and Structured Synthesis",
+    "abstract": "We introduce LEvITAS (Latent Space Elevation and Iterative Topological Approximation System), a generalized variational lifting framework for structure preserving probabilistic evolution in generative modeling. It formulates generative systems through measurable lifting projection operators, structure preserving refinement maps, and variational objectives over probability measures and trajectories. An intermediate synthetic structure space between latent and observable representations enables explicit geometric, temporal, semantic, and topological constraints during probabilistic evolution. LEvITAS unifies operator theoretic lifting, variational dynamics, Wasserstein transport, measure valued evolution, and continuum probability flows. We establish stability and convergence of lifted trajectories and variational refinements, alongside probability preservation, weak stability, transport geometric properties, and continuum formulations encompassing continuity equations, Fokker Planck dynamics, and Wasserstein gradient flows. Major generative architectures, including GANs, VAEs, diffusion models, normalizing flows, and energy based models, emerge as constrained reductions of the LEvITAS. We evaluate LEvITAS across heterogeneous biomedical modalities, including laparoscopic imaging, ultrasound phenotyping, multiomics, genomic morphological representations, and multimodal clinical data. Empirical analyses demonstrate preservation of dominant latent organization, cross modal relationships, and distributional characteristics between observed and generated representations. These findings establish LEvITAS as a unified foundational mathematical generative model connecting latent representations, measurable operators, variational refinement, optimal transport, and continuum dynamics within a common framework for structure preserving probabilistic generation.",
+    "authors": [
+      "Lokendra S. Thakur",
+      "James Dale Berry"
+    ],
+    "published": "2026-11-27T01:03:58Z",
+    "url": "https://arxiv.org/abs/2611.36762",
+    "pdf_url": "https://arxiv.org/pdf/2611.36762.pdf",
+    "categories": [
+      "math.AT",
+      "cs.LG"
+    ],
+    "primary_category": "math.AT",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "AI in health"
+    ],
+    "matched_keywords": [
+      "clinical",
+      "biomedical"
+    ]
+  },
+  {
+    "id": "2611.36759",
+    "title": "Benchmarking EEG Foundation Models for Decoding Alzheimer's Disease-Relevant Neural Dynamics",
+    "abstract": "Early detection and measurement of Alzheimer's disease (AD) has the potential to delay disease progression, yet existing fluid-based and imaging diagnostic and monitoring approaches are often costly and typically used only after clinical symptoms appear. Electroencephalography (EEG) offers a low-cost, non-invasive and portable alternative, but substantial inter-subject variability has limited its potential as a practical screening tool. EEG foundation models (EEG-FMs), pre-trained on large-scale unlabeled datasets, offer the prospect of learning representations that generalize across individuals. However, their effectiveness on AD-related tasks remains largely unexplored. In this work, we benchmark six state-of-the-art EEG-FMs against a deep learning model trained from scratch. Using a minimal preprocessing pipeline and subject-independent cross-validation, we evaluate model performance across four levels of difficulty: basic brain states (eyes open/closed), AD detection (classification between AD and control), AD-relevant cognitive task dynamics (executive function, attention and short-term/working memory) and subtle pre-symptomatic genetic risk associated with the ApoE-ε4 allele. We consider both full fine-tuning and head-only settings. Several EEG-FMs recover brain states and working-memory load, demonstrating strong transferability. Several models also retain these representations under head-only training. In contrast, prediction of genetic risk remains at chance level across all evaluated models. These findings establish that EEG-FMs can capture AD-relevant functional and pathological signals across unseen individuals and support their further evaluation as scalable biomarkers of AD diagnosis and disease progression in early-stage AD trials.",
+    "authors": [
+      "Konstantinos Barmpas",
+      "Na Lee",
+      "Yannis Panagakis",
+      "Nikolaos Laskaris",
+      "Shibeshih Mitiku Belachew",
+      "Dimitrios A. Adamos",
+      "Stefanos Zafeiriou"
+    ],
+    "published": "2026-11-27T01:00:10Z",
+    "url": "https://arxiv.org/abs/2611.36759",
+    "pdf_url": "https://arxiv.org/pdf/2611.36759.pdf",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.HC"
+    ],
+    "primary_category": "cs.LG",
+    "sources": [
+      "arxiv"
+    ],
+    "huggingface": null,
+    "matched_topics": [
+      "AI in health"
+    ],
+    "matched_keywords": [
+      "clinical"
+    ]
+  },
+  {
+    "id": "2611.26722",
+    "title": "TOUMAII: A 4.5M-Pair Tool-Calling Preference Dataset and Its Source-Agnostic Generator",
+    "abstract": "To autonomously execute multi-step tasks, enterprise agents must reliably interact with tools, call APIs, or query databases, making tool-calling a fundamental capability of AI models. Supervised fine-tuning (SFT) optimises for producing the correct call, but never contrasts it with a plausible incorrect one. In an environment where even a minor formatting error can invalidate a call and an incorrect decision can derail the interaction, direct preference optimisation (DPO) targets exactly this contrast. DPO, therefore, requires preference pairs rather than plain demonstrations. For tool-calling, such data, especially in realistic multi-turn settings, remains extremely scarce. To address this scarcity, we introduce TOUMAII, a large-scale tool-calling preference dataset containing ~4.5M validated preference pairs, derived from Agent-Ark/Toucan-1.5M (apache-2.0) conversations. The dataset consists of multi- and single-turn interactions and includes parallel and sequential function calls. Additionally, we release TOUMAII-Gen, a synthetic data generation pipeline that consumes tool-calling SFT datasets and generates a preference dataset with naturally occurring model-generated tool-calling failure modes. To validate the effectiveness of our DPO data, we fine-tune a 3-billion-parameter model, achieving performance parity with other high-quality tool-calling preference datasets. Furthermore, we release a second small preference dataset derived from ToolACE (apache-2.0), showcasing the source-agnostic nature of our pipeline. We release the complete code and datasets: https://github.com/tum-ai/toumaii-gen and https://huggingface.co/collections/tum-ai/toumaii-generated-datasets",
+    "authors": [
+      "Moritz Pötzsch",
+      "Andrea Gentilini",
+      "Lisa Rossgoderer",
+      "Tom Osterfeld",
+      "Kesava Prasad Sanjivi Arul",
+      "Swanand Ravindra Kadhe"
+    ],
+    "published": "2026-11-19T00:00:00.000Z",
+    "url": "https://arxiv.org/abs/2611.26722",
+    "pdf_url": "https://arxiv.org/pdf/2611.26722.pdf",
+    "categories": [],
+    "primary_category": "cs.AI",
+    "sources": [
+      "huggingface"
+    ],
+    "huggingface": {
+      "upvotes": 4,
+      "num_comments": 1,
+      "discussion_id": "6b055c23e7a4376c42cc92c5"
+    },
+    "matched_topics": [
+      "AI for business and money"
+    ],
+    "matched_keywords": [
+      "enterprise"
+    ]
+  },
+  {
+    "id": "2611.36394",
+    "title": "ArtReveal: Articulated Object Generation with Progressive Updates to Newly Revealed Structure",
+    "abstract": "Generating articulated 3D assets is essential for embodied agents, real-to-sim modeling, and AR/VR content creation. Humans guess how the parts of a closed object move and what is inside, and revise the guess as interaction reveals more. An agent needs the same, a model that generates an initial articulated asset from limited visual evidence and updates its geometry, appearance, and joints as new evidence arrives. Existing generators produce an asset once, and neither 3D inpainting nor multi-state reconstruction refines it progressively. We present ArtReveal, to our knowledge the first feed-forward model for articulated object generation with progressive updates. From a single rest-state image and part masks, it generates an initial asset with part-wise flow matching. Given a later image with parts opened, it estimates how far each part was opened, starts generation from the asset's visible exterior to preserve it, and samples image features at the projections of the posed parts so that the revealed interior matches the observation. Since no benchmark evaluates this setting, we further build RevealTrain and RevealBench with an agentic modeling pipeline. ArtReveal outperforms eight baselines on single-image generation and, on RevealBench, reaches an F-score of 86.7 on the revealed geometry against 79.8 for the strongest baseline while correcting earlier joint predictions. We also show updates on real objects captured with a phone. Our project page is available at: https://learnsyslab.github.io/artreveal/",
+    "authors": [
+      "Jim Yun-Jin Li",
+      "Benjamin Bogenberger",
+      "Niklas Schlüter",
+      "Angela P. Schoellig"
+    ],
+    "published": "2026-11-26T00:00:00.000Z",
+    "url": "https://arxiv.org/abs/2611.36394",
+    "pdf_url": "https://arxiv.org/pdf/2611.36394.pdf",
+    "categories": [],
+    "primary_category": "cs.AI",
+    "sources": [
+      "huggingface"
+    ],
+    "huggingface": {
+      "upvotes": 1,
+      "num_comments": 1,
+      "discussion_id": "6b0d18c0eb603bd10fd37c7e"
+    },
+    "matched_topics": [
+      "LLM agents for everyday work"
+    ],
+    "matched_keywords": [
+      "agentic"
+    ]
+  },
+  {
+    "id": "2611.35465",
+    "title": "VideoNPC: Agentic Navigation with Multimodal Memory and Predictive Control for Long-Video Understanding",
+    "abstract": "Agentic long-video understanding requires an agent to locate sparse, temporally distributed evidence to answer complex questions. Despite advances, existing video agents commonly rely on text-centric, flat memories and select actions myopically, without evaluating whether an action can reduce uncertainty in subsequent retrieval steps before executing it. In this paper, we propose VideoNPC, an agentic Navigation framework that includes a multimodal navigational memory with Predictive Control for long-video understanding. To organize long videos for relational navigation, the memory consists of a multimodal index that encodes visual streams and text captions into a unified space and a locator-concept-evidence graph that retrieves multifaceted and grounded relations. In parallel, we introduce model predictive retrieval control (MPRC), which asks the agent to plan candidate proposals and tool-execution actions and then selects one for execution using a verifier that evaluates the expected utility gain estimated by a dynamics model. Unlike conventional direct reason-then-act pipelines, MPRC anticipates downstream information consequences through receding-horizon planning. Experiments on EgoSchema, LVBench, VideoMME, and LongVideoBench demonstrate that VideoNPC achieves relative improvements of 5.4% over agentic baselines and 7.8% over its strongest base model, highlighting the benefits of combining multimodal navigational memory with uncertainty-aware receding-horizon planning.",
+    "authors": [
+      "Wei-Yao Wang",
+      "Kazuya Tateishi",
+      "Takashi Shibuya",
+      "Shusuke Takahashi",
+      "Yuki Mitsufuji"
+    ],
+    "published": "2026-11-26T00:00:00.000Z",
+    "url": "https://arxiv.org/abs/2611.35465",
+    "pdf_url": "https://arxiv.org/pdf/2611.35465.pdf",
+    "categories": [],
+    "primary_category": "cs.AI",
+    "sources": [
+      "huggingface"
+    ],
+    "huggingface": {
+      "upvotes": 2,
+      "num_comments": 1,
+      "discussion_id": "6b0d73c7eb603bd10fd3815b"
+    },
+    "matched_topics": [
+      "LLM agents for everyday work"
+    ],
+    "matched_keywords": [
+      "agentic"
+    ]
+  },
+  {
+    "id": "2611.35786",
+    "title": "GUI-JEV: Grounded Action Selection for Fast GUI Automation",
+    "abstract": "Everyday type-free workflows, such as organizing files and adjusting settings, require interface understanding, progress tracking, and constraint-aware decisions. Strong GUI agents often rely on explicit reasoning for these decisions, adding decoding latency at each interaction. Yet type-free GUI execution uses fixed operation types and structured parameters. GUI-JEV turns this structured interface into single-pass grounded control, predicting executable action blocks without generating explicit reasoning traces. A shared visual pointer with within-patch offset refinement grounds targets directly in screenshots, while specialized heads predict operations and finite parameters. A replay-verified data flywheel provides demonstrations validated by native task evaluation and exact replay on fresh desktops. We further introduce OSWorld-JEV, a 129-task benchmark evaluating grounded action selection and constraint-aware execution across six categories of everyday type-free workflows. With a 35B-total, 3B-active backbone, GUI-JEV leads the evaluated models on ScreenSpot-v2 and ScreenSpot-Pro at 97.72 and 79.95. On OSWorld-JEV, it reaches 48.84 at 1.65\\,s per step, exceeding Qwen-CUA by 5.44 points with a 4.30times relative speedup. Composed with an on-demand writer, the same policy reaches 62.33 on OSWorld-Verified.",
+    "authors": [
+      "Shuai Dong",
+      "Ziyue Wang",
+      "Ji Zhao",
+      "Yongfu Zhu",
+      "Wenzheng Chang",
+      "Caoyuan Ma",
+      "Haiyuan Wan",
+      "Taiqiang Wu",
+      "Xuehui Wang",
+      "Kanghui Tian",
+      "Xiangnan Wu",
+      "Congcong Wang",
+      "Kaiwen Tuo",
+      "Hongrui Wu",
+      "Siyuan Wang",
+      "Wenqi Shao",
+      "Zhongyu Wei",
+      "Jiaqi Wang"
+    ],
+    "published": "2026-11-26T00:00:00.000Z",
+    "url": "https://arxiv.org/abs/2611.35786",
+    "pdf_url": "https://arxiv.org/pdf/2611.35786.pdf",
+    "categories": [],
+    "primary_category": "cs.AI",
+    "sources": [
+      "huggingface"
+    ],
+    "huggingface": {
+      "upvotes": 11,
+      "num_comments": 2,
+      "discussion_id": "6b0d37daeb603bd10fd37de3"
+    },
+    "matched_topics": [
+      "AI tools for non-programmers"
+    ],
+    "matched_keywords": [
+      "gui"
+    ]
+  }
+]

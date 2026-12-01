@@ -1,0 +1,295 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T00:47:41.999478+00:00",
+  "providers_used": [
+    "Gemini (gemini-3.5-flash-lite)",
+    "Gemini (gemini-3.5-flash-lite)"
+  ],
+  "status": "draft_unchecked",
+  "papers": [
+    {
+      "id": "2611.35786",
+      "title": "GUI-JEV: Grounded Action Selection for Fast GUI Automation",
+      "abstract": "Everyday type-free workflows, such as organizing files and adjusting settings, require interface understanding, progress tracking, and constraint-aware decisions. Strong GUI agents often rely on explicit reasoning for these decisions, adding decoding latency at each interaction. Yet type-free GUI execution uses fixed operation types and structured parameters. GUI-JEV turns this structured interface into single-pass grounded control, predicting executable action blocks without generating explicit reasoning traces. A shared visual pointer with within-patch offset refinement grounds targets directly in screenshots, while specialized heads predict operations and finite parameters. A replay-verified data flywheel provides demonstrations validated by native task evaluation and exact replay on fresh desktops. We further introduce OSWorld-JEV, a 129-task benchmark evaluating grounded action selection and constraint-aware execution across six categories of everyday type-free workflows. With a 35B-total, 3B-active backbone, GUI-JEV leads the evaluated models on ScreenSpot-v2 and ScreenSpot-Pro at 97.72 and 79.95. On OSWorld-JEV, it reaches 48.84 at 1.65\\,s per step, exceeding Qwen-CUA by 5.44 points with a 4.30times relative speedup. Composed with an on-demand writer, the same policy reaches 62.33 on OSWorld-Verified.",
+      "authors": [
+        "Shuai Dong",
+        "Ziyue Wang",
+        "Ji Zhao",
+        "Yongfu Zhu",
+        "Wenzheng Chang",
+        "Caoyuan Ma",
+        "Haiyuan Wan",
+        "Taiqiang Wu",
+        "Xuehui Wang",
+        "Kanghui Tian",
+        "Xiangnan Wu",
+        "Congcong Wang",
+        "Kaiwen Tuo",
+        "Hongrui Wu",
+        "Siyuan Wang",
+        "Wenqi Shao",
+        "Zhongyu Wei",
+        "Jiaqi Wang"
+      ],
+      "published": "2026-11-26T00:00:00.000Z",
+      "url": "https://arxiv.org/abs/2611.35786",
+      "pdf_url": "https://arxiv.org/pdf/2611.35786.pdf",
+      "categories": [],
+      "primary_category": "cs.AI",
+      "sources": [
+        "huggingface"
+      ],
+      "huggingface": {
+        "upvotes": 11,
+        "num_comments": 2,
+        "discussion_id": "6b0d37daeb603bd10fd37de3"
+      },
+      "matched_topics": [
+        "AI tools for non-programmers"
+      ],
+      "matched_keywords": [
+        "gui"
+      ],
+      "ranking_reason": "This paper shows how AI can control graphical user interfaces [software screens with buttons and menus] directly to automate workflows without writing code.",
+      "explanation": "This paper builds an AI agent that looks at computer screens and performs tasks by clicking buttons and typing directly. It predicts the correct action instantly without needing slow step-by-step reasoning.",
+      "why_it_matters": "It shows you how modern visual AI can interact with software interfaces just like a human user. This helps you understand how to build assistants that can control desktop apps.",
+      "project_idea": {
+        "title": "Simple Screen Clicker",
+        "description": "Write a Python script using OpenCV to find a specific button on your desktop screenshot and move the mouse to click it. Test it by automating a simple calculator or notepad task.",
+        "difficulty": "Medium",
+        "time_estimate": "3-4 hours",
+        "no_code_version": "Use an enterprise automation tool like Zapier or Make to trigger desktop actions and click buttons through pre-built app integrations without writing any Python code."
+      }
+    },
+    {
+      "id": "2611.37906",
+      "title": "A Proactive Longitudinal Clinical Agent for ICU Monitoring",
+      "abstract": "Intensive care unit (ICU) monitoring requires continuous integration of evolving patient records, yet conventional alarm systems lack comprehensive contextual explanations and patient-specific adaptability, generating redundant alerts and still burdening clinicians with repeated review. We developed ICUGuardian, a longitudinal clinical agentic assistant powered by large-language models. It is a multi-agent system with chronological clinical memory that coordinates ICU-specific tools and draws on clinical guidelines to support proactive monitoring and free-text interaction with clinicians. In time-gated replay evaluation with 317.5 patient-days (7,742 hourly decision points) from MIMIC-IV, eICU-CRD and NWICU, ICUGuardian achieved the highest F1 for intervention anticipation and deterioration detection among rule-based, machine-learning and five single-agent LLM baselines. Compared with the GPT-5.5 single-agent baseline with basic memory support, Qwen3.5-based ICUGuardian increased intervention recall from 54.1% to 78.7% with 43.9% fewer alerts and reduced question-answering hard failures from 16.9% to 7.6%, alongside consistent improvements over the same-backbone Qwen3.5 baseline. In source-blinded manual review, ICU physicians judged 82.6% of alert times appropriate, typically hours before treatment, and in interactive use rated 93.7% of answers usable and 97.6% free of safety concerns. These results support language-model agents with persistent memory as clinician-supervised assistants for ICU monitoring.",
+      "authors": [
+        "Qian Yang",
+        "Pengcheng Qiu",
+        "Qiaoyu Zheng",
+        "Kai Wang",
+        "Shanhua Tang",
+        "Yue Qiu",
+        "Weidi Xie",
+        "Ya Zhang",
+        "Chaoyi Wu"
+      ],
+      "published": "2026-11-27T18:48:28Z",
+      "url": "https://arxiv.org/abs/2611.37906",
+      "pdf_url": "https://arxiv.org/pdf/2611.37906.pdf",
+      "categories": [
+        "cs.AI"
+      ],
+      "primary_category": "cs.AI",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "LLM agents for everyday work",
+        "AI in health"
+      ],
+      "matched_keywords": [
+        "agentic",
+        "clinical",
+        "clinician",
+        "clinicians",
+        "patient"
+      ],
+      "ranking_reason": "This paper presents an AI agent assistant that monitors intensive care unit patient records to help doctors handle alerts.",
+      "explanation": "This paper introduces an AI assistant that watches patient data in hospital intensive care units. It remembers past events and helps doctors spot health dangers early with fewer false alarms.",
+      "why_it_matters": "It teaches you how to build long-term memory systems for AI agents. This is important for real-world apps that need to track changing data over many hours.",
+      "project_idea": {
+        "title": "Patient helpful Log Analyzer",
+        "description": "Build a Python script that reads a CSV file of simulated patient heart rates over time. Use an LLM API to check if the vitals trend downward and output a warning alert.",
+        "difficulty": "Easy",
+        "time_estimate": "2-3 hours",
+        "no_code_version": "Connect a Google Sheets file containing patient logs to an automated email sender using Make so you get email alerts when vitals go past a set limit."
+      }
+    },
+    {
+      "id": "2611.37200",
+      "title": "EduGraph: A Data Infrastructure Connecting Curriculum Knowledge and Learner Evidence for Teaching Agents",
+      "abstract": "Teaching agents need to connect curriculum expectations with evidence of individual learning. However, curriculum standards, textbook catalogs, and learner observations are organized around different knowledge units, making their relationships difficult to establish and maintain. We present EduGraph, a data infrastructure that uses curriculum standards as the central anchor to construct a shared and versioned concept space, onto which 527 textbook volumes from 18 publishers and editions are mapped as publisher-specific views. The knowledge space spans the K-12 education system, covering 5,269 teachable concepts from primary, junior, and senior education across ten subjects. It further organizes 4,882 prerequisite relations among concepts to represent structured learning paths across educational stages. Building on this unified foundation, EduGraph grounds each learning observation in two distinct roles: the concept targeted by the question and, when the evidence supports one, the learner issue it exposes. These groundings are recorded as append-only evidence and projected into a replayable learner state. An agent-facing interface exposes curriculum knowledge and learner state to teaching agents. Through resource audits, grounding evaluations, and teaching-decision assessments, we demonstrate how EduGraph provides a reusable data foundation that agents can directly consume or integrate with existing memory.",
+      "authors": [
+        "Hexuan Jin",
+        "Xinglong Xu",
+        "Yuxia Zhu",
+        "Caijun Jia",
+        "Bihui Yu",
+        "Asher Qin",
+        "Cheng Tan"
+      ],
+      "published": "2026-11-27T10:23:14Z",
+      "url": "https://arxiv.org/abs/2611.37200",
+      "pdf_url": "https://arxiv.org/pdf/2611.37200.pdf",
+      "categories": [
+        "cs.AI"
+      ],
+      "primary_category": "cs.AI",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "AI in education"
+      ],
+      "matched_keywords": [
+        "education",
+        "educational",
+        "k-12"
+      ],
+      "ranking_reason": "This paper builds a data infrastructure that connects curriculum standards with textbook data to help teaching agents guide students.",
+      "explanation": "This paper creates a large database that links school curriculum standards to textbook topics and student mistakes. It helps teaching AI agents understand what a student needs to learn next.",
+      "why_it_matters": "It demonstrates how to structure educational data so an AI can act as a personal tutor. You will see how knowledge graphs connect different learning concepts.",
+      "project_idea": {
+        "title": "Topic Prerequisite Checker",
+        "description": "Create a JSON file mapping out three math topics and their prerequisites. Write a Python function that checks if a student has learned the required prior topics before starting a new one.",
+        "difficulty": "Easy",
+        "time_estimate": "2 hours",
+        "no_code_version": "Set up a relational database table in Airtable to link textbook chapters to prerequisite topics and use views to show what a student should study next."
+      }
+    },
+    {
+      "id": "2611.37857",
+      "title": "Monitoring Activations for Real-Time Detection of Cyber Misuse",
+      "abstract": "A large language model (LLM) that helps a defender secure a system can also assist a user attempting to compromise it. To prevent harmful misuse of LLMs, monitors can be used to recognize when a user starts misusing it and when the LLM starts to provide harmful assistance. However, using a second LLM to check each step of an agentic interaction adds significant inference cost and latency often making this impractical. We introduce Iris Cyber Probe (ICP), a small recurrent classifier that reads the deployed model's activations at every token. We train ICP on top of Beam-501B-A23B using over a million labeled chunks of agentic traces sourced from automated red teaming and vendors where labels identify harmful user requests and model assistance. ICP detects 93.1% of harmful test chunks compared with 72.7% from a Kimi K3 text monitor, when calibrated to flag at most 5% of benign validation traces. For practical real-time use, we integrate ICP into vLLM and SGLang. With SGLang, we measure only a 0.6% reduction in output throughput at 64 concurrent users when the probe runs on one additional GPU.",
+      "authors": [
+        "Carlo Alfano",
+        "Adam Stein",
+        "Neil Gollapudi",
+        "David Renardy",
+        "Nick Fram"
+      ],
+      "published": "2026-11-27T18:12:13Z",
+      "url": "https://arxiv.org/abs/2611.37857",
+      "pdf_url": "https://arxiv.org/pdf/2611.37857.pdf",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "primary_category": "cs.CR",
+      "sources": [
+        "arxiv",
+        "huggingface"
+      ],
+      "huggingface": {
+        "upvotes": 5,
+        "num_comments": 1,
+        "discussion_id": "6b0d8dada1241fb37f007ba2"
+      },
+      "matched_topics": [
+        "LLM agents for everyday work",
+        "Trust and safety"
+      ],
+      "matched_keywords": [
+        "agentic",
+        "red teaming"
+      ],
+      "ranking_reason": "This paper introduces a small classifier that monitors AI model activity in real time to catch cyber misuse and security breaches.",
+      "explanation": "This paper creates a small classifier model that watches an AI's internal token activity in real time. It catches harmful user requests and stops security breaches without slowing down the system.",
+      "why_it_matters": "It introduces you to AI safety and model monitoring. Learning how to check model behavior on the fly is key to deploying secure applications.",
+      "project_idea": {
+        "title": "Simple Text Safety Filter",
+        "description": "Write a Python script with a regex or keyword list to scan user inputs before sending them to an LLM API. Block messages that contain restricted cyber security terms.",
+        "difficulty": "Easy",
+        "time_estimate": "2 hours",
+        "no_code_version": "Use built-in content filtering rules in an LLM playground like OpenAI or Anthropic to automatically block unsafe prompts without writing code."
+      }
+    },
+    {
+      "id": "2611.26722",
+      "title": "TOUMAII: A 4.5M-Pair Tool-Calling Preference Dataset and Its Source-Agnostic Generator",
+      "abstract": "To autonomously execute multi-step tasks, enterprise agents must reliably interact with tools, call APIs, or query databases, making tool-calling a fundamental capability of AI models. Supervised fine-tuning (SFT) optimises for producing the correct call, but never contrasts it with a plausible incorrect one. In an environment where even a minor formatting error can invalidate a call and an incorrect decision can derail the interaction, direct preference optimisation (DPO) targets exactly this contrast. DPO, therefore, requires preference pairs rather than plain demonstrations. For tool-calling, such data, especially in realistic multi-turn settings, remains extremely scarce. To address this scarcity, we introduce TOUMAII, a large-scale tool-calling preference dataset containing ~4.5M validated preference pairs, derived from Agent-Ark/Toucan-1.5M (apache-2.0) conversations. The dataset consists of multi- and single-turn interactions and includes parallel and sequential function calls. Additionally, we release TOUMAII-Gen, a synthetic data generation pipeline that consumes tool-calling SFT datasets and generates a preference dataset with naturally occurring model-generated tool-calling failure modes. To validate the effectiveness of our DPO data, we fine-tune a 3-billion-parameter model, achieving performance parity with other high-quality tool-calling preference datasets. Furthermore, we release a second small preference dataset derived from ToolACE (apache-2.0), showcasing the source-agnostic nature of our pipeline. We release the complete code and datasets: https://github.com/tum-ai/toumaii-gen and https://huggingface.co/collections/tum-ai/toumaii-generated-datasets",
+      "authors": [
+        "Moritz Pötzsch",
+        "Andrea Gentilini",
+        "Lisa Rossgoderer",
+        "Tom Osterfeld",
+        "Kesava Prasad Sanjivi Arul",
+        "Swanand Ravindra Kadhe"
+      ],
+      "published": "2026-11-19T00:00:00.000Z",
+      "url": "https://arxiv.org/abs/2611.26722",
+      "pdf_url": "https://arxiv.org/pdf/2611.26722.pdf",
+      "categories": [],
+      "primary_category": "cs.AI",
+      "sources": [
+        "huggingface"
+      ],
+      "huggingface": {
+        "upvotes": 4,
+        "num_comments": 1,
+        "discussion_id": "6b055c23e7a4376c42cc92c5"
+      },
+      "matched_topics": [
+        "AI for business and money"
+      ],
+      "matched_keywords": [
+        "enterprise"
+      ],
+      "ranking_reason": "This paper provides a large dataset and training method to help enterprise AI agents reliably call tools and query databases for business tasks.",
+      "explanation": "This paper creates a massive dataset of tool-calling examples and bad choices to help train AI agents. It uses preference optimization so the AI learns how to avoid small errors when calling APIs.",
+      "why_it_matters": "It teaches you how to prepare preference data for fine-tuning models. This is helpful when building reliable AI assistants that must interact with databases and tools.",
+      "project_idea": {
+        "title": "API Call Validator",
+        "description": "Write a Python script that takes a user query, simulates an LLM generating a JSON function call, and validates it against a strict schema using Pydantic.",
+        "difficulty": "Easy",
+        "time_estimate": "2-3 hours",
+        "no_code_version": "Build a workflow in n8n that catches invalid JSON payloads from incoming webhooks and routes them to an error handler automatically."
+      }
+    },
+    {
+      "id": "2611.36988",
+      "title": "Towards Hyper Agents for Long-Horizon Computer Use: Harness Mechanisms in openJiuwen",
+      "abstract": "Computer-use agents operate real desktop applications through the screen, and a single task can take dozens of steps across several applications. Over such long horizons, three challenges recur: state and context drift, as screenshots crowd out the instruction and the progress that matters most never appears on screen; a knowledge gap, as the agent starts from a wrong picture of the installed software, the named resources and whether the task can be done at all; and error accumulation, as GUI outcomes are only partly observable and an uncaught error becomes the starting state of every later step. We propose a set of harness mechanisms that address these challenges around one fixed general model, with no training and no extra model calls in the main loop. State and Context Management keeps task-wide facts in fixed positions, bounds the screenshots in view and tracks for the model the budget, unsaved work and repeated failures it cannot see. Probing Before Acting checks the task against the machine in a read-only pass before the first action and ends a task as infeasible only with evidence. Verifying After Acting makes every desktop action report what it actually did, with an explicit mark and a fresh capture of its window. Implemented on openJiuwen's agent-core and evaluated on OSWorld-Verified, the harness achieves 93.5%, 3.3 percentage points above the strongest leaderboard entry and 10.1 percentage points above Anthropic's own agent for the same model, and removing any one mechanism lowers accuracy or raises cost.",
+      "authors": [
+        "Tao Yu",
+        "Xinyu Zhang",
+        "Kwangyang Chia",
+        "Zhiwen Huang",
+        "Xiaoneng Xiang",
+        "Yangkai Ding",
+        "Ruifeng Shi",
+        "Zheng Wang",
+        "Bingzheng Gan",
+        "Lan Hu",
+        "Tuo Xu",
+        "Hongbo Wang",
+        "Qi Ye",
+        "Xuefeng Jin",
+        "Zhangchun Zhao"
+      ],
+      "published": "2026-11-27T06:51:51Z",
+      "url": "https://arxiv.org/abs/2611.36988",
+      "pdf_url": "https://arxiv.org/pdf/2611.36988.pdf",
+      "categories": [
+        "cs.AI"
+      ],
+      "primary_category": "cs.AI",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "AI tools for non-programmers"
+      ],
+      "matched_keywords": [
+        "gui"
+      ],
+      "ranking_reason": "This paper looks at how computer-use agents handle long tasks across desktop applications while avoiding errors and state drift.",
+      "explanation": "This paper finds solutions to help computer-use agents complete long tasks across multiple desktop apps without getting confused. It uses fixed strategies to track progress, check the screen, and prevent error build-up.",
+      "why_it_matters": "It gives you practical ideas on how to manage context windows and memory limits when an AI has to work on multi-step tasks. This helps prevent your AI agent from getting stuck in loops.",
+      "project_idea": {
+        "title": "Step Counter and State Logger",
+        "description": "Write a Python script that runs a mock multi-step task loop, logs every action to a text file, and stops the loop if the same error repeats three times.",
+        "difficulty": "Easy",
+        "time_estimate": "2-3 hours",
+        "no_code_version": "Build a multi-step workflow in Make with an error-handling path that stops the process and logs the failure state to Google Sheets if a step fails."
+      }
+    }
+  ]
+}
