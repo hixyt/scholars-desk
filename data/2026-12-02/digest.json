@@ -1,0 +1,268 @@
+{
+  "date": "2026-12-02",
+  "verified_at": "2026-12-02T00:47:32.436489+00:00",
+  "verifier": "Groq (openai/gpt-oss-120b)",
+  "status": "verified",
+  "papers": [
+    {
+      "id": "2611.39431",
+      "title": "RoboAgentLab: A Taxonomy and Open Research Platform for Agentic Robotics Across Acting, Building, and Evolving",
+      "abstract": "Foundation models are extending the scope of robotic intelligence beyond task execution to the development and improvement of robot code and capabilities. This emerging paradigm, termed agentic robotics, where coding agents write and refine code for robots, calls for a unified account of what agents decide and how their decisions affect robot performance. We introduce a taxonomy organized around three complementary roles: Agent as Actor, which directs robot behavior; Agent as Infrastructure, which constructs resources and directs development workflows; and Agent as Evolver, which revises and retains system changes through feedback. We synthesize the design trade-offs across these roles by examining observation access, action authority, and what execution can reuse. Moving model computation into development changes the balance between online adaptation and preparation cost, while the value of retained programs, memories, and components depends on how they affect later runs. We introduce RoboAgentLab, an open research platform that records robot execution, memory reuse, and feedback-informed software revision. We identify future directions in efficient agentic decision-making, reliable evaluation of retained improvements, and training agents to continue robotics research.",
+      "authors": [
+        "Jingxiang Guo",
+        "Jiaqi Bai",
+        "Weize Li",
+        "Yujie Zang",
+        "Haoyuan Deng",
+        "Haichao Liu",
+        "Puming Jiang",
+        "Huang Huang",
+        "Peiqi Yu",
+        "Zihan Ding",
+        "Quanyi Li",
+        "Zeyi Li",
+        "Jiayi Li",
+        "Yanzhe Chen",
+        "Yiyuan Pan",
+        "Shangtao Li",
+        "Siyuan Cen",
+        "Haoyi Duan",
+        "Chen Gao",
+        "Jindou Jia",
+        "Jiachen Li",
+        "Zhigen Zhao",
+        "Kaixin Li",
+        "Kevin Qinghong Lin",
+        "Kevin Yuchen Ma",
+        "Anxing Xiao",
+        "Cunjun Yu",
+        "Kaiyuan Chen",
+        "Yongxi Lai",
+        "Shuangyu Xie",
+        "Xiaopan Zhang",
+        "Haoyu Zhao",
+        "Uksang Yoo",
+        "Zehao Wang",
+        "Yuhang Zheng",
+        "Xinyue Zhu",
+        "Kaichen Zhou",
+        "Zhenyu Wei",
+        "Mike Zheng Shou",
+        "Ziwei Wang",
+        "Yan Wu",
+        "Mingyu Ding",
+        "Zhuo Xu",
+        "Jiachen Li",
+        "Yilun Du",
+        "Yuke Zhu",
+        "Jiajun Wu",
+        "David Hsu",
+        "Ken Goldberg",
+        "Jianfei Yang",
+        "Shuicheng Yan"
+      ],
+      "published": "2026-11-29T00:00:00.000Z",
+      "url": "https://arxiv.org/abs/2611.39431",
+      "pdf_url": "https://arxiv.org/pdf/2611.39431.pdf",
+      "categories": [],
+      "primary_category": "cs.AI",
+      "sources": [
+        "huggingface"
+      ],
+      "huggingface": {
+        "upvotes": 10,
+        "num_comments": 1,
+        "discussion_id": "6b0e92b6230628ce71e2cb97"
+      },
+      "matched_topics": [
+        "LLM agents for everyday work"
+      ],
+      "matched_keywords": [
+        "agentic"
+      ],
+      "ranking_reason": "This paper shows how AI systems can write and improve code for robots, which helps you understand LLM [large language model, an AI that understands text] agents doing real tasks.",
+      "explanation": "This paper shows how AI can write and fix code for robots. The authors set up a platform called RoboAgentLab to watch how AI agents control robots, build tools, and improve their own software over time.",
+      "why_it_matters": "It helps you see how LLM [large language model, an AI that understands text] agents move past simple chat and start writing code to control physical hardware.",
+      "project_idea": {
+        "title": "Robot Code Generator",
+        "description": "Build a simple script where an LLM writes Python code to move a virtual robot. Then use the output of the code as feedback to let the LLM fix its own mistakes.",
+        "difficulty": "Medium",
+        "time_estimate": "4-5 hours",
+        "no_code_version": "Use Make to connect an OpenAI module that generates task steps in a Google Sheet based on user text prompts."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "This paper shows how AI systems can write and improve code for robots, which helps you understand LLM [large language model, an AI that understands text] agents doing real tasks.",
+          "supported": true,
+          "evidence": "coding agents write and refine code for robots",
+          "reason": "The abstract states that coding agents write and refine code for robots, matching the claim."
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "This paper shows how AI can write and fix code for robots.",
+          "supported": true,
+          "evidence": "coding agents write and refine code for robots",
+          "reason": "The abstract directly says AI can write and fix code for robots."
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "The authors set up a platform called RoboAgentLab to watch how AI agents control robots, build tools, and improve their own software over time.",
+          "supported": true,
+          "evidence": "We introduce RoboAgentLab, an open research platform that records robot execution, memory reuse, and feedback-informed software revision.",
+          "reason": "The abstract describes RoboAgentLab as a platform that watches AI agents control robots, build tools, and improve software."
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 3
+    },
+    {
+      "id": "2611.41420",
+      "title": "SuffiCE: Densifying Supervision for Context Compaction in Agentic Reinforcement Learning with Suffix-Compatibility Estimation",
+      "abstract": "Integrating context compaction techniques into agentic reinforcement learning (RL) allows large-language-model (LLM)-based agents to overcome the limit of the context window and to explore and learn more thoroughly on long-horizon tasks. However, current compaction-integrated agentic RL supervises trajectories only with sparse outcome rewards, which cannot tell whether a failed task results from errors or omissions in a summary or from incorrect decisions. This difficulty in credit assignment leads to a cold-start problem, making it hard for the model to learn to produce good summaries from scratch. In this work, we propose Suffix-Compatibility Estimation (SuffiCE). SuffiCE uses deferred summarization to postpone the application of a summary and obtain reference actions under the original context, and then uses compatibility scoring to compare the likelihoods of these actions under the original and compacted contexts, which provides a local reward for the summary without additional supervision. Experiments across various benchmarks and backbones show that SuffiCE outperforms all baselines, overcoming the cold-start problem to learn a distinct summarization pattern.",
+      "authors": [
+        "Xiangyuan Xue",
+        "Yifan Zhou",
+        "Shengji Tang",
+        "Zidong Wang",
+        "Zeyu Lu",
+        "Zhenfei Yin",
+        "Wanli Ouyang"
+      ],
+      "published": "2026-11-30T00:00:00.000Z",
+      "url": "https://arxiv.org/abs/2611.41420",
+      "pdf_url": "https://arxiv.org/pdf/2611.41420.pdf",
+      "categories": [],
+      "primary_category": "cs.AI",
+      "sources": [
+        "huggingface"
+      ],
+      "huggingface": {
+        "upvotes": 3,
+        "num_comments": 2,
+        "discussion_id": "6b0f0956419c01fbff9d0d4d"
+      },
+      "matched_topics": [
+        "LLM agents for everyday work"
+      ],
+      "matched_keywords": [
+        "agentic"
+      ],
+      "ranking_reason": "",
+      "explanation": "The authors introduce a method to score and improve the summaries that AI agents make of past chat history.",
+      "why_it_matters": "It teaches you how AI memory management works so your own projects do not run out of context space during long tasks.",
+      "project_idea": {
+        "title": "Chat Memory Compressor",
+        "description": "Write a Python script that takes a long chat history and asks an LLM to summarize it. Compare the AI responses using the old history versus the summary to see if anything important was lost.",
+        "difficulty": "Easy",
+        "time_estimate": "3-4 hours",
+        "no_code_version": "Set up an n8n workflow that automatically trims old chat messages in a database and saves a running summary text file."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "This paper explains how AI agents remember long conversations without forgetting important details.",
+          "supported": false,
+          "evidence": "",
+          "reason": "The abstract does not mention agents remembering long conversations."
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "This paper tackles the problem of AI forgetting things during long tasks.",
+          "supported": false,
+          "evidence": "",
+          "reason": "The abstract does not discuss a forgetting problem during long tasks."
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "The authors introduce a method to score and improve the summaries that AI agents make of past chat history.",
+          "supported": true,
+          "evidence": "uses compatibility scoring to compare the likelihoods of these actions under the original and compacted contexts, which provides a local reward for the summary",
+          "reason": "The abstract describes a scoring method for summaries, matching the claim."
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 1
+    },
+    {
+      "id": "2611.38796",
+      "title": "TeleMedBench: Evaluating Clinical Agents in Interactive Online Consultations",
+      "abstract": "Online medical consultations require clinical agents to gather evidence, address patient concerns, and coordinate care across multiple turns. We introduce TeleMedBench, a multi-turn, tool-use benchmark evaluating these capabilities across 996 cases: a public split of 579 cases from NEJM and BMJ case reports and MedEdPORTAL teaching materials (to be publicly released), and a private split of 417 de-identified real-world Chinese teleconsultations. Each case includes a structured patient script combining source-grounded clinical facts, a speaker profile, consultation context, supporting materials, and an explicit patient agenda -- extracted from real consultations, adapted from matched private consultations for case-report scenarios, or derived from MedEdPORTAL role-play guidelines. A patient simulator responds and expresses concerns based on this script, while a doctor agent gathers evidence through dialogue and interacts with an environment supporting information retrieval, structured assessment, and persistent management of orders, referrals, and follow-up plans. We benchmark 12 model families on the public split under text-only and multimodal settings, evaluating Clinical Decisions, Consultation Quality, and Tool Use independently, with Overall success requiring all three to pass. Results reveal a wide gap between clinical competence and end-to-end reliability: even the top configuration in our main public-split comparison achieves only a 23.4% Overall pass rate under multimodal input (22.4% text-only), as models strong on Clinical Decisions frequently falter on Tool Use. At the model level, more extensive questioning correlates with both higher Clinical Decisions pass rates and more moderately misleading or potentially harmful statements, showing that reliable clinical agents must jointly achieve sound care planning, accurate communication, and dependable execution.",
+      "authors": [
+        "Yalun Zhu",
+        "Xuanzhang Liu",
+        "Cheng Wei",
+        "Zhiling Ye",
+        "Jian Wang",
+        "Jinjie Gu",
+        "Zuyi Zhu"
+      ],
+      "published": "2026-11-28T00:00:00.000Z",
+      "url": "https://arxiv.org/abs/2611.38796",
+      "pdf_url": "https://arxiv.org/pdf/2611.38796.pdf",
+      "categories": [],
+      "primary_category": "cs.AI",
+      "sources": [
+        "huggingface"
+      ],
+      "huggingface": {
+        "upvotes": 1,
+        "num_comments": 1,
+        "discussion_id": "6b0ea504230628ce71e2cf16"
+      },
+      "matched_topics": [
+        "AI in health"
+      ],
+      "matched_keywords": [
+        "clinical",
+        "medical",
+        "patient"
+      ],
+      "ranking_reason": "This paper tests AI tools that act like doctors in online chats to help patients.",
+      "explanation": "This paper tests AI doctor agents in online medical chats. The authors created a benchmark test called TeleMedBench to see if AI can gather symptoms, talk to patients, and use medical tools correctly.",
+      "why_it_matters": "It demonstrates how to evaluate AI agents that need to use external tools and talk to users over many turns without making mistakes.",
+      "project_idea": {
+        "title": "Medical Chatbot Evaluator",
+        "description": "Create a python script that simulates a patient asking health questions and grades an LLM doctor agent on whether it asks good follow-up questions.",
+        "difficulty": "Easy",
+        "time_estimate": "3-4 hours",
+        "no_code_version": "Build a multi-turn form in Google Sheets using conditional rules that check if a user answered all necessary triage questions."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "This paper tests AI tools that act like doctors in online chats to help patients.",
+          "supported": true,
+          "evidence": "We introduce TeleMedBench, a multi-turn, tool-use benchmark evaluating these capabilities across 996 cases",
+          "reason": "The abstract states the paper evaluates AI tools that act like doctors in online consultations."
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "This paper tests AI doctor agents in online medical chats.",
+          "supported": true,
+          "evidence": "We introduce TeleMedBench, a multi-turn, tool-use benchmark evaluating these capabilities across 996 cases",
+          "reason": "The abstract confirms testing AI doctor agents in online medical chats."
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "The authors created a benchmark test called TeleMedBench to see if AI can gather symptoms, talk to patients, and use medical tools correctly.",
+          "supported": true,
+          "evidence": "a doctor agent gathers evidence through dialogue and interacts with an environment supporting information retrieval, structured assessment, and persistent management of orders, referrals, and follow-up plans",
+          "reason": "The abstract describes the benchmark assessing symptom gathering, patient interaction, and tool use."
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 3
+    }
+  ],
+  "left_out": []
+}
