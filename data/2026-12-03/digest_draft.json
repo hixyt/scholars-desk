@@ -1,0 +1,309 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T00:47:37.733389+00:00",
+  "providers_used": [
+    "Gemini (gemini-3.5-flash-lite)",
+    "Gemini (gemini-3.5-flash-lite)"
+  ],
+  "status": "draft_unchecked",
+  "papers": [
+    {
+      "id": "2612.01727",
+      "title": "YiGraph: Enabling Autonomous Graph Data Analysis with Algorithm-centric Agentic Workflow Construction",
+      "abstract": "Due to the semantic complexity of graph data and the diversity of graph analysis algorithms, non-expert users struggle to effectively translate high-level business requests into executable graph analysis workflows. In particular, solving real problems typically requires a multi-stage workflow involving multiple graph algorithms and graph queries. This hinders the broader adoption of graph analytics algorithms. To bridge the gap between end users and graph analytics techniques, we present YiGraph, an agentic system for autonomous graph data analytics. YiGraph employs the LLM as intelligent coordination hub and deterministic graph analytics algorithms as its core computational engine. Through an algorithm-centric unified orchestration framework, it bridges high-level intent and low-level execution, enabling automatic construction of multi-stage workflows over diverse graph algorithms, dependency-aware intermediate data transforming, and robust multi-step execution with effective failure recovery model. Experiments on both publicly available benchmarks and a complex problem benchmark derived from real-world business scenarios show that YiGraph achieves accuracy comparable to human experts, reduces end-to-end deployment and execution overhead by 75.62%-95.74%, and improves accuracy by 0.33%-86.00% over representative agentic baselines.",
+      "authors": [
+        "Chaoyi Chen",
+        "Qiange Wang",
+        "Zihan Wang",
+        "Jingqi Gao",
+        "Hao Yuan",
+        "Xiaofei Gao",
+        "Zhenbo Fu",
+        "Peizheng Li",
+        "Ge Yu",
+        "Yanfeng Zhang"
+      ],
+      "published": "2026-12-01T12:59:12Z",
+      "url": "https://arxiv.org/abs/2612.01727",
+      "pdf_url": "https://arxiv.org/pdf/2612.01727.pdf",
+      "categories": [
+        "cs.DB",
+        "cs.AI"
+      ],
+      "primary_category": "cs.DB",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "AI tools for non-programmers",
+        "LLM agents for everyday work",
+        "AI for business and money"
+      ],
+      "matched_keywords": [
+        "non-expert",
+        "end users",
+        "agentic",
+        "business"
+      ],
+      "ranking_reason": "Shows how AI systems can help people without coding skills build complex data analysis workflows.",
+      "explanation": "This paper introduces a system that uses an LLM [large language model, an AI that understands text] as a brain to coordinate different data analysis tools. It helps users analyze complex network graphs without writing complicated code from scratch.",
+      "why_it_matters": "It shows you how to build applications where AI connects multiple specialized tools together to solve a big problem automatically.",
+      "project_idea": {
+        "title": "Graph Tool Orchestrator",
+        "description": "Build a simple Python script where an LLM chooses between a visualization library and a statistics library based on user questions. Make sure it handles errors if the chosen tool fails.",
+        "difficulty": "Medium",
+        "time_estimate": "3-4 hours",
+        "no_code_version": "Use Make to connect Google Gemini to a spreadsheet, letting the AI pick which script to run based on user input."
+      }
+    },
+    {
+      "id": "2612.00750",
+      "title": "Agentic Group Evolution For Frontier Scientific Discovery",
+      "abstract": "We introduce Group Evolution, a multi-agent system for frontier scientific discovery via peer review: every agent proposes results and reviews its peers', and one proposed result must pass a machine check and three blind agent reviewers, who test what it claims against what it shows; an objection backed by checkable evidence blocks it, and accepted results enter a library that every agent builds on. With ten agents on a model available through a public API, Group Evolution ranks first on TCSExam-Lite, a benchmark of theoretical computer science research, and finds a transaction scheduling program whose makespan is below the best published result. Beyond benchmarks, Group Evolution designed an algorithm for adversarial bandits with polylogarithmic memory with an optimal (up to a polylogarithmic factor) expected regret of $\\tilde{\\mathcal{O}}(\\sqrt{nT})$ and passed the Lean kernel check. This directly resolves a frontier learning theory open problem listed by from SODA 2026, demonstrating the potential of advancing the frontier of real-world scientific discovery. Compared with baselines, our system resolves this open problem in one 15.6-hour run, while no baseline, including frontier agents like GPT-6 Astra with Codex, reaches this bound within 24 hours. The code of this paper is available at https://github.com/xingsixue123/Group-Evolution",
+      "authors": [
+        "Sixue Xing",
+        "Kerui Wu",
+        "Haoyu He",
+        "Yipin Guo",
+        "Yiyu Shi"
+      ],
+      "published": "2026-12-01T02:22:56Z",
+      "url": "https://arxiv.org/abs/2612.00750",
+      "pdf_url": "https://arxiv.org/pdf/2612.00750.pdf",
+      "categories": [
+        "cs.AI"
+      ],
+      "primary_category": "cs.AI",
+      "sources": [
+        "arxiv",
+        "huggingface"
+      ],
+      "huggingface": {
+        "upvotes": 11,
+        "num_comments": 1,
+        "discussion_id": "6b1033ea811b5b68d4d91b87"
+      },
+      "matched_topics": [
+        "LLM agents for everyday work"
+      ],
+      "matched_keywords": [
+        "agentic"
+      ],
+      "ranking_reason": "Explores how teams of AI agents can work together to conduct scientific research and peer review.",
+      "explanation": "The authors created a setup where multiple AI agents work together and review each other's work like a team of scientists. This collaborative team successfully solved a difficult theoretical computer science problem.",
+      "why_it_matters": "As a student, it teaches you that complex tasks work better when you split them among multiple AI agents that check each other's logic.",
+      "project_idea": {
+        "title": "Peer Review Agent Team",
+        "description": "Write a script with two LLM roles where one agent writes Python code and the second agent reviews it for bugs. Loop this process until the code passes tests.",
+        "difficulty": "Easy",
+        "time_estimate": "2-3 hours",
+        "no_code_version": "Set up an n8n workflow where one AI node generates text and a second AI node rewrites and checks it against a rubric."
+      }
+    },
+    {
+      "id": "2612.02356",
+      "title": "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
+      "abstract": "Artificial intelligence (AI) co-scientists and co-clinicians are rapidly advancing across biomedical research and clinical care. However, scaling such agents to diverse medical tasks is hindered by manual harness configuration across domain resources and runtime controls. Here we introduce Sage-Med-Harness, an open framework that builds medical agents on demand by pairing a unified component ecosystem with a co-evolving harness composer. The ecosystem standardizes over 10,000 medical components, combining open-source domain resources with runtime controls extracted from published studies. It audits each component for runnability and safety, and links dependencies, compatibility, and alternatives in a relation graph. For each task, the composer queries this graph to assemble a candidate agent, and an independent evaluator reviews trial runs to guide revisions before verified configurations return to the ecosystem for reuse. We applied Sage-Med-Harness in five case studies spanning cancer target prioritization, clinical trial analysis, viral genomics, clinical diagnosis, and digital pathology. Notably, assembled agents surpassed the per-rank best of 74 nucleotide foundation models across all five viral taxonomic ranks on ViroBench (85.8% versus 76.0% Macro-F1), and reproduced AI-based PD-L1 whole-slide scoring with 0.930 intraclass correlation against pathologist scores. More broadly, Sage-Med-Harness turns community-wide biomedical advances and verified workflows into an open, continually evolving foundation for generalist medical AI.",
+      "authors": [
+        "Jiashi Lin",
+        "Jianghan Shen",
+        "Chenyu Wang",
+        "Jie Huang",
+        "Yiling Zhou",
+        "Junzhi Ning",
+        "Lu Lu",
+        "Mouxiao Bian",
+        "Yun Zhong",
+        "Shaocong Wei",
+        "Min Cen",
+        "Jiawei Chen",
+        "Ye Du",
+        "Sida Song",
+        "Huihui Xu",
+        "Tianbin Li",
+        "Diping Song",
+        "Jin Ye",
+        "Weiqian Zhao",
+        "Wei Li",
+        "Cheng Tang",
+        "Qiujuan Yan",
+        "Jinru Ding",
+        "Kangkun Mao",
+        "Zheng Yuan",
+        "Rongzhao Zhang",
+        "Fang Yan",
+        "Minghui Zhang",
+        "Ming Hu",
+        "Junjun He",
+        "Na Zou",
+        "Jie Xu",
+        "Yirong Chen",
+        "Ziyan Huang"
+      ],
+      "published": "2026-12-01T18:12:53Z",
+      "url": "https://arxiv.org/abs/2612.02356",
+      "pdf_url": "https://arxiv.org/pdf/2612.02356.pdf",
+      "categories": [
+        "cs.AI"
+      ],
+      "primary_category": "cs.AI",
+      "sources": [
+        "arxiv",
+        "huggingface"
+      ],
+      "huggingface": {
+        "upvotes": 57,
+        "num_comments": 1,
+        "discussion_id": "6b0fc33dc4114dfa98f9ad99"
+      },
+      "matched_topics": [
+        "AI in health"
+      ],
+      "matched_keywords": [
+        "clinical",
+        "clinicians",
+        "medical",
+        "clinical diagnosis",
+        "biomedical"
+      ],
+      "ranking_reason": "Builds modular AI assistants to handle diverse tasks in medical research and clinical care.",
+      "explanation": "This paper builds a large library of verified medical AI components and automatically puts them together to solve specific healthcare tasks. It makes creating reliable medical AI tools faster and safer.",
+      "why_it_matters": "It demonstrates how software engineering patterns, like modular design and dependency graphs, apply to building advanced AI systems.",
+      "project_idea": {
+        "title": "Modular Tool Assembler",
+        "description": "Create a Python dictionary containing dummy healthcare tools and write a function that selects and chains them based on user symptom text. Test the chain with mock patient data.",
+        "difficulty": "Medium",
+        "time_estimate": "4-5 hours",
+        "no_code_version": "Build a Google Sheets dashboard where conditional formulas route user queries to different pre-written email templates."
+      }
+    },
+    {
+      "id": "2612.00952",
+      "title": "AID-CIF: An AI-Enhanced Dynamic Curriculum Integration Framework for Agent-Mediated Education",
+      "abstract": "Adaptive learning and curricular coordination are strategies for student success that work by opposite means. Adaptive learning increases variation among learners, whereas coordination holds a common core across sections. Earlier adaptive systems contained the conflict by selecting and sequencing content written in advance. Agents built on large language models compose content at the moment of use, so the content itself varies across learners. This article presents the AI-Enhanced Dynamic Curriculum Integration Framework (AID-CIF), a synthesis of Activity Theory, Technological Pedagogical Content Knowledge, curriculum coherence, and design-based research in which AI agent systems mediate instruction. The framework places two requirements on the mediating layer. Structural coherence is an invariant: the paths that agents assign must remain within the set that the coordinated curriculum admits, and the content that they generate must do so within a stated tolerance. Instructional integrity requires delivered content to respect the curriculum's constraints of fact, logic, norm, and format. The framework states four propositions, each with proposed observations. Both requirements are defined relative to a curriculum specification; thus the manuscript states what a course must specify before a generative agent can serve it: outcomes with an observable verb, content, conditions, and a criterion; tasks that elicit the stated performance; and criteria for interpreting the evidence. A fifth proposition offers a way to test that dependence. A worked example from gateway mathematics illustrates the specification. The article closes with implications for instructional design practice and for research on agent-mediated instruction.",
+      "authors": [
+        "Juan B. Gutiérrez"
+      ],
+      "published": "2026-12-01T04:38:15Z",
+      "url": "https://arxiv.org/abs/2612.00952",
+      "pdf_url": "https://arxiv.org/pdf/2612.00952.pdf",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "math.HO"
+      ],
+      "primary_category": "cs.CY",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "LLM agents for everyday work",
+        "AI in education"
+      ],
+      "matched_keywords": [
+        "ai agent",
+        "education",
+        "pedagogical"
+      ],
+      "ranking_reason": "Demonstrates how AI can dynamically adapt course curriculums for individual students.",
+      "explanation": "The paper presents a framework for using AI agents to dynamically change course materials for students while keeping the core learning goals intact. It balances personalized learning with strict curriculum rules.",
+      "why_it_matters": "It teaches you how to design AI applications that adapt to users while staying within safe and correct boundaries.",
+      "project_idea": {
+        "title": "Adaptive Quiz Generator",
+        "description": "Code a Python script that generates math quiz questions using an LLM based on how well the student answered the previous question. Add a rule checker to verify the math is correct.",
+        "difficulty": "Easy",
+        "time_estimate": "2-3 hours",
+        "no_code_version": "Use Zapier to send harder or easier Google Form questions to students based on their previous score."
+      }
+    },
+    {
+      "id": "2612.01196",
+      "title": "VishingArena: Evaluating Role-Dependent Safety of AI Agents under Social-Engineering Attacks",
+      "abstract": "As AI systems are increasingly delegated authority to act on a user's behalf (holding credentials, executing transactions, and mediating communications), their safety is typically treated as a fixed property of the model and assessed in a single interaction setup. We argue instead that AI safety must also be evaluated with respect to the role an AI occupies within an interaction. To study this, we introduce VishingArena, an adversarial multi-turn social-engineering environment in which an attacker attempts to manipulate a principal simulator into disclosing sensitive information or authorizing consequential actions. Within this environment, we vary the AI's position in the interaction---whether it directly faces the attacker, acts on instructions relayed by the principal, or intervenes in an ongoing attacker-principal exchange---while holding the underlying model, principal, and attack objective fixed. This design enables us to evaluate whether safety behavior remains consistent across interaction configurations and to characterize role-dependent safety failures. In particular, VishingArena instantiates the obedience-protection dilemma---obeying a principal's immediate instructions versus protecting their underlying interests when those instructions may have been shaped by adversarial manipulation---and lets us locate where the resulting risk actually concentrates. Evaluating AI systems across interaction roles is therefore necessary for assessing the safety of agentic systems that act within consequential human interactions.",
+      "authors": [
+        "Jeongmin Lee",
+        "Seung Yun",
+        "Jinxia Huang"
+      ],
+      "published": "2026-12-01T07:42:07Z",
+      "url": "https://arxiv.org/abs/2612.01196",
+      "pdf_url": "https://arxiv.org/pdf/2612.01196.pdf",
+      "categories": [
+        "cs.AI",
+        "cs.CR"
+      ],
+      "primary_category": "cs.AI",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "LLM agents for everyday work",
+        "Trust and safety"
+      ],
+      "matched_keywords": [
+        "ai agents",
+        "agentic",
+        "ai safety"
+      ],
+      "ranking_reason": "Tests the safety of AI agents against social engineering attacks when acting on behalf of users.",
+      "explanation": "The authors study how vulnerable AI assistants are to social engineering tricks depending on where they sit in a conversation. They show that safety depends heavily on the role the AI plays in the workflow.",
+      "why_it_matters": "It highlights why you must think carefully about security and prompt injection risks when giving AI agents permission to take actions.",
+      "project_idea": {
+        "title": "Role-Based Security Guard",
+        "description": "Build a chatbot that acts as an assistant and test if it leaks sensitive data when a malicious user pretends to be the boss. Write a validation layer to block sensitive keywords.",
+        "difficulty": "Medium",
+        "time_estimate": "3-4 hours",
+        "no_code_version": "Set up an n8n flow with a moderation filter node that blocks incoming messages containing suspicious phrases before they reach the AI."
+      }
+    },
+    {
+      "id": "2612.01881",
+      "title": "EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability",
+      "abstract": "Most AI agent benchmarks test agents in single-actor settings. If an agent calls tools and closes a ticket, it passes. Production enterprise systems behave differently. An agent can satisfy a user's request while breaking the database, such as duplicating a refund after a network timeout, overwriting a concurrent security patch, or acting on a frozen account. To solve this problem, we introduce EnterpriseSim, an open-source, PostgreSQL-based gym of 83 tasks (30 single-incident, 53 with 2+ hazards) across six connected departments. It injects ambiguous timeouts, runs four live background worker bots over shared records, evaluates SQL state directly without LLM judges, and replays every run deterministically. We run 3,619 episodes in total and find four main results. First, under guided prompts on these 53 multi-hazard tasks, model pass rates span 47.2% to 98.1%, yet none of the 7 evaluated models pass a concurrent security patch race unguarded. Second, switching to vague inbox alerts, 55-tool consoles, distraction tickets, and live contention drops every model by 10pp to 30pp, lowering the top model from 95% to 65%. Third, across seven runtime safety layers, a commit gate before PostgreSQL prevents all observed single-agent unsafe writes with 0% false blocking and under 10 ms p99 latency, while parallel multi-writer budget caps still require database locks. Fourth, models frequently spot silent data bugs they fail to fix safely and get stuck in repetitive loops under long safety prompts.",
+      "authors": [
+        "Dolly Sah",
+        "Tanmay Sah",
+        "Harshul Jain",
+        "Tanya Sah",
+        "Saroj Pradhan"
+      ],
+      "published": "2026-12-01T14:19:13Z",
+      "url": "https://arxiv.org/abs/2612.01881",
+      "pdf_url": "https://arxiv.org/pdf/2612.01881.pdf",
+      "categories": [
+        "cs.AI"
+      ],
+      "primary_category": "cs.AI",
+      "sources": [
+        "arxiv",
+        "huggingface"
+      ],
+      "huggingface": {
+        "upvotes": 2,
+        "num_comments": 1,
+        "discussion_id": "6b0ffa96a25da7e82b560c16"
+      },
+      "matched_topics": [
+        "LLM agents for everyday work",
+        "AI for business and money"
+      ],
+      "matched_keywords": [
+        "ai agent",
+        "enterprise"
+      ],
+      "ranking_reason": "Evaluates how reliably AI agents handle business transactions without breaking databases.",
+      "explanation": "This paper tests how well AI agents perform business tasks using a realistic database environment with background conflicts and network delays. It finds that agents often break databases unless protected by strict safety guardrails.",
+      "why_it_matters": "It proves that making API calls is not enough, because real-world AI applications need database safety checks to prevent data corruption.",
+      "project_idea": {
+        "title": "Database Safety Guard",
+        "description": "Write a Python script that takes user text commands to update a SQLite database, but add a safety check function that rejects dangerous SQL queries before execution.",
+        "difficulty": "Medium",
+        "time_estimate": "4-5 hours",
+        "no_code_version": "Use Google Sheets with data validation rules that prevent an AI automation from writing text into locked cells."
+      }
+    }
+  ]
+}
