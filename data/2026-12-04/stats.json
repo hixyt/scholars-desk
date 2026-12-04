@@ -1,0 +1,15 @@
+{
+  "fetched": 50,
+  "arxiv": 0,
+  "huggingface": 50,
+  "already_seen": 2,
+  "matched": 6,
+  "per_topic": {
+    "no-code": 0,
+    "agents": 4,
+    "health": 0,
+    "education": 0,
+    "trust": 1,
+    "business": 1
+  }
+}
