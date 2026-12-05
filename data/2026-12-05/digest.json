@@ -1,0 +1,461 @@
+{
+  "date": "2026-12-05",
+  "verified_at": "2026-12-05T00:47:55.586977+00:00",
+  "verifier": "Groq (openai/gpt-oss-120b)",
+  "status": "verified",
+  "papers": [
+    {
+      "id": "2612.02762",
+      "title": "SparseGUI: Accelerating Long-Horizon GUI Agents with Learned Sparse Attention",
+      "abstract": "Graphical user interface (GUI) agents often need precise visual details from screenshots observed many steps earlier. Retaining the full screenshot history preserves this evidence but increases attention costs, while truncating or downsampling history risks losing important visual information. We introduce SparseGUI, a learned query-aware sparse attention framework that accelerates GUI agents while retaining the full screenshot history at its original resolution. A lightweight indexer learns from a frozen agent's dense attention and selects context tokens for each decoding query and layer. We also construct a long-range visual-dependency benchmark containing 264 actions that require evidence from distant screenshots. On this benchmark, SparseGUI achieves 48.9% strict accuracy, matching full-history dense attention, compared with 9.8% for short history. It also achieves comparable accuracy on a general evaluation set and comparable mean task scores on OSWorld-Verified. Across five 100-step replays with EvoCUA-8B, SparseGUI achieves a $1.28\\times$ overall model-time speedup over shared steps and a $1.48\\times$ per-step model-time speedup at 160-196k context tokens, with a $1.84\\times$ decoding speedup. With optional KV offloading, SparseGUI completes 100-step replays at 24.3 GiB peak GPU memory, compared with 46.6 GiB for the GPU-resident dense baseline, which runs out of memory before completing all steps.",
+      "authors": [
+        "Qianran Ma",
+        "Xiao Liang",
+        "Lu Lu",
+        "Lyle Ungar"
+      ],
+      "published": "2026-12-01T21:00:08Z",
+      "url": "https://arxiv.org/abs/2612.02762",
+      "pdf_url": "https://arxiv.org/pdf/2612.02762.pdf",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "primary_category": "cs.CV",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "AI tools for non-programmers"
+      ],
+      "matched_keywords": [
+        "gui",
+        "user interface"
+      ],
+      "ranking_reason": "This paper speeds up GUI [graphical user interface, like phone apps and buttons] agents by keeping full screen histories without losing details.",
+      "explanation": "This paper speeds up graphical user interface [visual interface on computer screens with icons and buttons] agents by keeping full screen histories without losing important details. It uses a smart indexer to select only the necessary context tokens for each step instead of processing everything at once.",
+      "why_it_matters": "As a student, you will learn how to optimize memory and processing speed when building AI models that need to remember long sequences of visual data.",
+      "project_idea": {
+        "title": "Smart History Trim",
+        "description": "Write a Python script that takes a long list of chat messages and selects only the most relevant past messages using keyword overlap. Test your function by checking if it successfully reduces the token count while keeping the context intact.",
+        "difficulty": "Easy",
+        "time_estimate": "3-4 hours",
+        "no_code_version": "Build an automated workflow in Make that filters incoming support tickets using keyword matching before sending them to an LLM [large language model, an AI that understands text]."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "This paper speeds up GUI [graphical user interface, like phone apps and buttons] agents by keeping full screen histories without losing details.",
+          "supported": true,
+          "evidence": "SparseGUI ... accelerates GUI agents while retaining the full screenshot history at its original resolution.",
+          "reason": "The abstract states the method speeds up GUI agents and keeps the full screen history without loss of detail."
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "This paper speeds up graphical user interface [visual interface on computer screens with icons and buttons] agents by keeping full screen histories without losing important details.",
+          "supported": true,
+          "evidence": "SparseGUI ... accelerates GUI agents while retaining the full screenshot history at its original resolution.",
+          "reason": "The abstract confirms speeding up GUI agents by preserving full-resolution history."
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "It uses a smart indexer to select only the necessary context tokens for each step instead of processing everything at once.",
+          "supported": true,
+          "evidence": "A lightweight indexer learns from a frozen agent's dense attention and selects context tokens for each decoding query and layer.",
+          "reason": "The abstract describes a learned indexer that selects only necessary context tokens per query."
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 3
+    },
+    {
+      "id": "2612.06322",
+      "title": "Agentic Geometric Perception",
+      "abstract": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies. Existing methods, whether feed-forward, optimization-based, or their combination, follow inference procedures designed in advance, limiting their ability to handle unexpected inputs and to correct errors. We introduce Agentic Geometric Perception, a formulation in which an agent uses test-time computation to search over the inference procedure itself. We instantiate this formulation with an off-the-shelf coding agent that, given images or video, a natural language task description, and existing methods as tools, writes and executes a program tailored to each sample without task-specific training. Across 12 tasks spanning camera and object pose estimation, point tracking, and view synthesis, this minimal instantiation outperforms the strongest existing method in 15 of 16 benchmark settings, with accuracy improvements of up to 5.8x. Beyond improving accuracy, the programs constructed by the agent reveal useful combinations of information and geometric reasoning, suggesting directions for future geometric perception methods.",
+      "authors": [
+        "Seokju Cho",
+        "Chan Hee Song",
+        "Abhishek Badki",
+        "Hang Su",
+        "Bowen Wen",
+        "Ryo Hachiuma",
+        "Byung-Kwan Lee",
+        "Siyi Chen",
+        "Valts Blukis",
+        "Chiao-An Yang",
+        "Sifei Liu",
+        "Stan Birchfield",
+        "Jan Kautz",
+        "Seungryong Kim",
+        "Yu-Chiang Frank Wang",
+        "Min-Hung Chen"
+      ],
+      "published": "2026-12-03T18:59:57Z",
+      "url": "https://arxiv.org/abs/2612.06322",
+      "pdf_url": "https://arxiv.org/pdf/2612.06322.pdf",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "primary_category": "cs.CV",
+      "sources": [
+        "arxiv",
+        "huggingface"
+      ],
+      "huggingface": {
+        "upvotes": 68,
+        "num_comments": 2,
+        "discussion_id": "6b1258657e1cedfd32db7084"
+      },
+      "matched_topics": [
+        "LLM agents for everyday work"
+      ],
+      "matched_keywords": [
+        "ai agents",
+        "agentic"
+      ],
+      "ranking_reason": "This paper shows how AI agents dynamically combine tools to recover 3D structures from images instead of following fixed steps.",
+      "explanation": "This paper shows how AI agents dynamically combine different tools to recover 3D structures from images instead of following a single fixed procedure. The agent writes and executes custom code on the fly to solve unique geometric problems.",
+      "why_it_matters": "It teaches you how modern AI systems can write code to solve problems dynamically, moving beyond simple prompt-and-response tasks.",
+      "project_idea": {
+        "title": "Dynamic Tool Chooser",
+        "description": "Build a Python script where an LLM decides which math function or image filter to run based on user input, and then executes that function safely. Make sure your script handles errors gracefully if the LLM picks an invalid tool.",
+        "difficulty": "Medium",
+        "time_estimate": "4-5 hours",
+        "no_code_version": "Use an n8n workflow that routes user requests to different APIs based on AI classification, such as sending images to a vision API and text to a translation API."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "This paper shows how AI agents dynamically combine tools to recover 3D structures from images instead of following fixed steps.",
+          "supported": true,
+          "evidence": "AI agents enable a new paradigm ... they dynamically compose tools ... We introduce Agentic Geometric Perception ... an off-the-shelf coding agent ... writes and executes a program tailored to each sample.",
+          "reason": "The abstract says agents dynamically combine tools to recover 3D structure and write custom programs."
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "This paper shows how AI agents dynamically combine different tools to recover 3D structures from images instead of following a single fixed procedure.",
+          "supported": true,
+          "evidence": "AI agents enable a new paradigm ... they dynamically compose tools ... We introduce Agentic Geometric Perception ... an off-the-shelf coding agent ... writes and executes a program tailored to each sample.",
+          "reason": "Same claim as s1 is directly supported by the abstract."
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "The agent writes and executes custom code on the fly to solve unique geometric problems.",
+          "supported": true,
+          "evidence": "an off-the-shelf coding agent ... writes and executes a program tailored to each sample without task-specific training.",
+          "reason": "The abstract explicitly states the agent writes and runs custom code on the fly."
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 3
+    },
+    {
+      "id": "2612.05130",
+      "title": "Normative Anatomical Modelling for Fair Glaucoma Diagnosis in Vision-Language Models",
+      "abstract": "In ophthalmology, a normal cup-to-disc ratio (CDR) is inherently relative: it depends on optic disc size, which varies systematically across human populations. Consequently, vision-language models (VLMs) trained against a single population-averaged norm frequently misinterpret a physiologically large cup within a large disc as a sign of glaucoma, an error we formalise as anatomical conflation. Existing fairness paradigms mitigate bias by suppressing demographic-correlated features, thereby discarding the anatomical signals clinicians rely on to calibrate normative baselines. To resolve this, we reframe algorithmic fairness as normative modelling: predicting pathology conditioned explicitly on a patient's anatomical phenotype, mirroring clinical benchmarks such as Moorfields Regression Analysis. We propose Physio-MoE (Physiological Mixture of Experts), which infers a disc-size phenotype directly from the fundus image to soft-gate phenotype-specific LoRA experts over a frozen backbone, requiring no explicit demographic labels at inference. We first validate the clinical premise on Harvard-FairVLMed: healthy vertical CDR (vCDR) rises monotonically with disc size (Kendall $τ= 0.41$), 84\\% of healthy large-disc eyes fall inside the vCDR range of glaucomatous small-disc eyes, and phenotype-conditioned norms remove 94\\% of the resulting false-positive-rate (FPR) disparity. Across three cohorts (Harvard-FairVLMed, Harvard-GF, and the Brazilian BRSET; nearly 30,000 images) and three contrastive and generative backbones, Physio-MoE improves both performance (AUC) and fairness (demographic-parity difference, DPD) over matched baselines in all nine configurations. It also significantly compresses the true-positive-rate (TPR) gap across eight Race $\\times$ Gender $\\times$ Age subgroups from 40.9\\% to 21.0\\%, demonstrating a robust path toward clinically aligned, equitable ophthalmic AI.",
+      "authors": [
+        "Yupeng Zhang",
+        "Usman Naseem",
+        "Jinman Kim"
+      ],
+      "published": "2026-12-03T07:14:03Z",
+      "url": "https://arxiv.org/abs/2612.05130",
+      "pdf_url": "https://arxiv.org/pdf/2612.05130.pdf",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "primary_category": "cs.CV",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "AI in health",
+        "Trust and safety"
+      ],
+      "matched_keywords": [
+        "clinical",
+        "clinicians",
+        "patient",
+        "fairness"
+      ],
+      "ranking_reason": "This paper fixes demographic bias in vision-language models when diagnosing glaucoma from eye scans.",
+      "explanation": "This paper fixes demographic bias in vision-language models [AI models that understand both images and text] when diagnosing eye diseases from scans. It adjusts the diagnosis based on the patient's specific anatomical size rather than applying a single global rule.",
+      "why_it_matters": "It highlights fairness in AI, showing you how to prevent models from giving biased outputs for different groups of people.",
+      "project_idea": {
+        "title": "Size-Aware Classifier",
+        "description": "Create a Python script that normalizes numerical input data based on a category average before passing it to a simple decision tree. Verify that this preprocessing step reduces error rates for smaller data groups.",
+        "difficulty": "Easy",
+        "time_estimate": "3-4 hours",
+        "no_code_version": "Set up a Google Sheets formula that adjusts customer scores based on regional averages before sending an automated alert."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "This paper fixes demographic bias in vision-language models when diagnosing glaucoma from eye scans.",
+          "supported": true,
+          "evidence": "Existing fairness paradigms mitigate bias ... To resolve this, we reframe algorithmic fairness as normative modelling ... Physio-MoE ... improves both performance and fairness over matched baselines.",
+          "reason": "The abstract describes fixing demographic bias in VLMs for glaucoma diagnosis."
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "This paper fixes demographic bias in vision-language models [AI models that understand both images and text] when diagnosing eye diseases from scans.",
+          "supported": true,
+          "evidence": "Existing fairness paradigms mitigate bias ... To resolve this, we reframe algorithmic fairness as normative modelling ... Physio-MoE ... improves both performance and fairness over matched baselines.",
+          "reason": "Same claim as s1 is directly supported."
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "It adjusts the diagnosis based on the patient's specific anatomical size rather than applying a single global rule.",
+          "supported": true,
+          "evidence": "reframe algorithmic fairness as normative modelling: predicting pathology conditioned explicitly on a patient's anatomical phenotype ... infers a disc-size phenotype directly from the fundus image to soft-gate phenotype-specific LoRA experts.",
+          "reason": "The abstract states diagnosis is conditioned on patient-specific anatomical phenotype rather than a global rule."
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 3
+    },
+    {
+      "id": "2612.03603",
+      "title": "Specification-Driven AI Integration for the Educational Component Lifecycle: Mapping Spec-Driven Development to AI-Agent Skills for Teachers",
+      "abstract": "Teachers increasingly use AI agents to prepare syllabi, lectures, assignments, and assessment instruments, yet a general-purpose agent has no notion of the normative context of a course, treats heterogeneous artifacts alike, and regards a created file as finished work. Specification-driven development (SDD) gives software agents such discipline, but its concepts presuppose a software product. This paper maps SDD onto the life cycle of an educational component and presents edu-spec, a tool that equips a teacher's AI agent with a matching set of skills. The mapping replaces the user story, functional requirements, and acceptance criteria by the educational need, implementation requirements, and conformance criteria; treats a coherent body of work as an edition; distinguishes inherited programme learning outcomes from detailed component outcomes defined in a specification; and introduces a semester-sensitive Educational Component Profile as mandatory context. The skills model separates infrastructure-level Core Skills from methodological (\"how to teach\") and subject-area (\"what to teach\") skills and specializes artifact development by pedagogical function into six skills with distinct readiness criteria. Governance rests on normative primacy, academic freedom, proportional human oversight, and provenance. The reference implementation is a plugin of 15 skills for terminal AI agents. The approach was used on three college courses (six editions, August-November 2026). The evidence is retrospective and comes from the author's own courses; time savings were not measured, and no effect on learning outcomes is claimed.",
+      "authors": [
+        "Dmytro Nochevnov"
+      ],
+      "published": "2026-12-02T10:58:05Z",
+      "url": "https://arxiv.org/abs/2612.03603",
+      "pdf_url": "https://arxiv.org/pdf/2612.03603.pdf",
+      "categories": [
+        "cs.AI",
+        "cs.SE"
+      ],
+      "primary_category": "cs.AI",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "LLM agents for everyday work",
+        "AI in education"
+      ],
+      "matched_keywords": [
+        "ai agent",
+        "ai agents",
+        "educational",
+        "learning outcomes",
+        "pedagogical"
+      ],
+      "ranking_reason": "This paper helps teachers use AI agents by organizing the creation of syllabi and lectures through specification-driven development.",
+      "explanation": "This paper helps teachers use AI agents by organizing the creation of course materials through strict software development rules. It maps out educational needs and requirements so the AI agent produces more reliable syllabi and lectures.",
+      "why_it_matters": "It introduces you to specification-driven development, teaching you how to write clear rules so AI tools generate structured and useful outputs.",
+      "project_idea": {
+        "title": "Syllabus Validator",
+        "description": "Write a Python script that checks if an uploaded text file contains mandatory syllabus headers like grading policy and schedule. Print out a detailed report showing which sections are missing.",
+        "difficulty": "Easy",
+        "time_estimate": "2-3 hours",
+        "no_code_version": "Use Google Sheets and a conditional formatting rule to verify that all project proposals contain required fields before approval."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "This paper helps teachers use AI agents by organizing the creation of syllabi and lectures through specification-driven development.",
+          "supported": true,
+          "evidence": "This paper maps SDD onto the life cycle of an educational component and presents edu-spec, a tool that equips a teacher's AI agent with a matching set of skills.",
+          "reason": "The abstract says the work helps teachers use AI agents by applying specification‑driven development to syllabus and lecture creation."
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "This paper helps teachers use AI agents by organizing the creation of course materials through strict software development rules.",
+          "supported": true,
+          "evidence": "This paper maps SDD onto the life cycle of an educational component and presents edu-spec, a tool that equips a teacher's AI agent with a matching set of skills.",
+          "reason": "The abstract confirms organizing course‑material creation via SDD‑style rules."
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "It maps out educational needs and requirements so the AI agent produces more reliable syllabi and lectures.",
+          "supported": true,
+          "evidence": "The mapping replaces the user story, functional requirements, and acceptance criteria by the educational need, implementation requirements, and conformance criteria; ... introduces a semester‑sensitive Educational Component Profile as mandatory context.",
+          "reason": "The abstract details mapping educational needs and requirements to guide the AI agent."
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 3
+    },
+    {
+      "id": "2612.06137",
+      "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
+      "abstract": "Tool-using agents run multi-step workflows under varying risk tolerances, yet existing monitors couple context handling with verdict generation: growing or truncated transcripts drop early constraints and raise false alarms, while slow autoregressive decoding hardcodes one blocking policy. We present PrismGuard, a runtime protection framework built around structured risk signals rather than monolithic verdicts. A State Tracker incrementally summarizes confirmed history into two isolated, verdict-free fields: Task Intent (user goals and restrictions) and Execution Environment (action progress and source-tagged observations), keeping pending tool arguments literal. A question-conditioned Signal Guard reads this state, the pending call, and typed safety questions in one forward pass, scoring all legal answer options in parallel with zero decoded tokens. Deterministic rules combine these signals, letting operators tune blocking strictness or append questions for unseen domains without retraining. Across four offline action-safety benchmarks, PrismGuard reaches up to 91.02% F1 and outperforms baselines by up to 10.60 F1 points on multi-step STAC attacks, while generative state compression cuts false-positive rates (FPR) on every benchmark by up to 22.95 percentage points over fixed truncation. On unseen contextual privacy risks (PrivacyLens), appending three questions to the frozen TS-Bench Guard yields 75.13% F1 at 10.73% FPR, outperforming prompt-adapted baselines by 3.89 to 49.75 F1 points with 57.63 points lower FPR than persistent security memory. In closed-loop deployments with host replanning, the same frozen Guard cuts Qwen3.6 attack success from 36.58% to 8.26% on AgentDojo and 36.36% to 15.19% on AgentDyn, retaining 89.41% AgentDojo benign utility at 138.7 ms mean Guard wait time, 5.2x to 115x faster than baselines.",
+      "authors": [
+        "Tiancheng Zhu",
+        "Mingjie Chen",
+        "Mingxue Zhang",
+        "Tian Gao",
+        "Rui Yang",
+        "Yuxuan Xi",
+        "Chaohui Xu",
+        "Shifeng Peng",
+        "Shuang Huang",
+        "Junhua Liu",
+        "Cong Liu",
+        "Guoping Hu",
+        "Kui Ren"
+      ],
+      "published": "2026-12-03T17:38:23Z",
+      "url": "https://arxiv.org/abs/2612.06137",
+      "pdf_url": "https://arxiv.org/pdf/2612.06137.pdf",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "primary_category": "cs.CR",
+      "sources": [
+        "arxiv",
+        "huggingface"
+      ],
+      "huggingface": {
+        "upvotes": 28,
+        "num_comments": 1,
+        "discussion_id": "6b1264147e1cedfd32db71a2"
+      },
+      "matched_topics": [
+        "Trust and safety"
+      ],
+      "matched_keywords": [
+        "privacy"
+      ],
+      "ranking_reason": "This paper introduces a runtime protection framework that monitors tool-using agents using structured risk signals instead of blocking rules.",
+      "explanation": "This paper introduces a runtime protection framework that monitors tool-using AI agents using structured risk signals instead of blocking rules. It evaluates safety questions in parallel without slowing down the main model.",
+      "why_it_matters": "You will learn how to build safety guardrails around autonomous AI agents to prevent them from executing harmful actions.",
+      "project_idea": {
+        "title": "Action Guard",
+        "description": "Build a Python function that inspects a list of pending tool commands and blocks any command containing restricted keywords like delete or drop. Test your function with a set of safe and unsafe test commands.",
+        "difficulty": "Easy",
+        "time_estimate": "3-4 hours",
+        "no_code_version": "Create an n8n filter node that stops any incoming webhook request containing prohibited words from triggering downstream actions."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "This paper introduces a runtime protection framework that monitors tool-using agents using structured risk signals instead of blocking rules.",
+          "supported": true,
+          "evidence": "We present PrismGuard, a runtime protection framework built around structured risk signals rather than monolithic verdicts.",
+          "reason": "The abstract explicitly states the framework uses structured risk signals instead of blocking rules."
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "This paper introduces a runtime protection framework that monitors tool-using AI agents using structured risk signals instead of blocking rules.",
+          "supported": true,
+          "evidence": "We present PrismGuard, a runtime protection framework built around structured risk signals rather than monolithic verdicts.",
+          "reason": "Same claim as s1 is directly supported."
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "It evaluates safety questions in parallel without slowing down the main model.",
+          "supported": true,
+          "evidence": "A question‑conditioned Signal Guard ... scoring all legal answer options in parallel with zero decoded tokens.",
+          "reason": "The abstract indicates safety questions are evaluated in parallel without decoding overhead."
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 3
+    },
+    {
+      "id": "2612.04464",
+      "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+      "abstract": "Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize ongoing work as conditions change, and coordinate with colleagues under time constraints. Existing agent benchmarks provide limited evidence of whether agents can reliably fulfill organizational responsibilities under these combined demands. We introduce ORGWorld, a benchmark of 56 simulated company environments, each a full nine-hour workday built around nine business systems, a company handbook, and 15 simulated colleagues. Each workday combines routine operational responsibilities with a cross-department project whose subtasks only colleagues can complete, requiring agents to carry company procedures through dependent steps and maintain progress across responsibilities as new events arrive. We combine expert review and solvability checks with programmatic verification of business outcomes, prohibited actions, and temporal constraints. A workday is solved only when all required responsibilities are completed and no prohibited action occurs. Across 18 frontier models, Claude Fable 5.2 solves 69.6% of workdays and Gemini 4 Carbon solves 55.4%, while 13 models remain below 20%. These results reveal a substantial gap between current frontier agents and the reliability required to carry out organizational work autonomously.",
+      "authors": [
+        "Yingpeng Ma",
+        "Yifei Leng",
+        "Yixin Huang",
+        "Yurun Chen",
+        "Chiyu Song",
+        "Shudong Liu",
+        "Jianing Zhao",
+        "Pu Shi",
+        "Xinyi Yang",
+        "Yafu Li",
+        "Jianhao Yan",
+        "Yun Luo",
+        "Dehan Kong",
+        "Derek F. Wong"
+      ],
+      "published": "2026-12-02T17:29:39Z",
+      "url": "https://arxiv.org/abs/2612.04464",
+      "pdf_url": "https://arxiv.org/pdf/2612.04464.pdf",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "primary_category": "cs.AI",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "LLM agents for everyday work",
+        "AI for business and money"
+      ],
+      "matched_keywords": [
+        "ai agents",
+        "business"
+      ],
+      "ranking_reason": "",
+      "explanation": "It tests whether an agent can manage routine duties and collaborative projects over nine hours without human supervision.",
+      "why_it_matters": "It gives you a realistic view of multi-agent collaboration and the current limitations of AI in handling complex, long-running workplace workflows.",
+      "project_idea": {
+        "title": "Task Queue Manager",
+        "description": "Write a Python script that simulates a simple task queue where three worker functions take turns completing dependent subtasks over multiple steps. Track and display the final completion status of each task.",
+        "difficulty": "Medium",
+        "time_estimate": "4-5 hours",
+        "no_code_version": "Build a multi-step project management board in Google Sheets that automatically assigns follow-up tasks when a preceding task is marked complete."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "This paper benchmarks how AI agents handle a full workday of organizational tasks and coordinate with colleagues.",
+          "supported": false,
+          "evidence": "We introduce ORGWorld, a benchmark of 56 simulated company environments, each a full nine‑hour workday ... coordinate with colleagues under time constraints.",
+          "reason": "Its proof quote is not in the abstract."
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "This paper benchmarks how AI agents handle a full workday of organizational tasks and coordinate with simulated colleagues.",
+          "supported": false,
+          "evidence": "We introduce ORGWorld, a benchmark of 56 simulated company environments, each a full nine‑hour workday ... coordinate with colleagues under time constraints.",
+          "reason": "Its proof quote is not in the abstract."
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "It tests whether an agent can manage routine duties and collaborative projects over nine hours without human supervision.",
+          "supported": true,
+          "evidence": "A workday is solved only when all required responsibilities are completed and no prohibited action occurs.",
+          "reason": "The abstract indicates the test checks management of routine duties and collaborative projects over nine hours without supervision."
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 1
+    }
+  ],
+  "left_out": []
+}
