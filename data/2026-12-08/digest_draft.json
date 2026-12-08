@@ -1,0 +1,281 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T00:47:33.093070+00:00",
+  "providers_used": [
+    "Gemini (gemini-3.5-flash-lite)",
+    "Gemini (gemini-3.5-flash-lite)"
+  ],
+  "status": "draft_unchecked",
+  "papers": [
+    {
+      "id": "2612.06724",
+      "title": "AIX: Accessibility Tree-Based User Intent Extraction from Mobile UI Trajectories",
+      "abstract": "Understanding user intent from UI interaction trajectories is essential for proactive and personalized human-AI interaction on mobile devices. Existing approaches typically rely on screenshot sequences processed by multimodal large language models, incurring substantial computational cost and latency that hinder continuous on-device deployment. In this work, we propose AIX (Accessibility tree-based user Intent eXtraction), a lightweight two-stage framework that provides an efficient alternative to screenshot-based visual inference. AIX first introduces a semantic region-enhanced action representation that leverages semantic regions constructed from accessibility trees (A11y trees) to transform low-level user operations into a context-rich structured semantic action sequence. It then trains a lightweight language model through fact-aware intent abstraction learning to map the resulting action sequence to a high-level intent while preserving task-critical facts. We further introduce MobileIntent-16K, a benchmark dataset containing 16,388 mobile UI interaction trajectories across 81 scenarios and 205 apps, with temporally aligned A11y trees, screenshots, videos, and low-level user operations. Experiments show that AIX achieves intent extraction performance comparable to screenshot-based approaches. In particular, AIX with MiMo-V2-3B attains 99% of the Micro Bi-Fact F1 achieved by screenshot-based GPT-5 while using only 2.7% of its input tokens, enabling accurate and efficient on-device intent extraction.",
+      "authors": [
+        "Xiao Zheng",
+        "Zhanye Zhang",
+        "Jiao Zhang",
+        "Zheyuan Tian",
+        "Meiqi Fang",
+        "Xiaodong Wang",
+        "Jin Xia",
+        "Jinlong Li",
+        "Jiaming Xu"
+      ],
+      "published": "2026-12-04T02:30:59Z",
+      "url": "https://arxiv.org/abs/2612.06724",
+      "pdf_url": "https://arxiv.org/pdf/2612.06724.pdf",
+      "categories": [
+        "cs.AI"
+      ],
+      "primary_category": "cs.AI",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "AI tools for non-programmers"
+      ],
+      "matched_keywords": [
+        "human-ai interaction"
+      ],
+      "ranking_reason": "It shows how mobile phones can understand user intents quickly using lightweight UI [user interface, like screens and buttons] data instead of heavy images.",
+      "explanation": "This paper shows how mobile phones can understand user intents quickly using lightweight UI [user interface, like screens and buttons] data instead of heavy images. By reading accessibility trees [structured data describing what is on a screen for screen readers] instead of processing heavy screenshots, an AI model can extract what the user wants to do with much less computing power.",
+      "why_it_matters": "As a 2nd-year student, you will learn that processing images takes a lot of memory and time. This paper teaches you how structured text data can make mobile AI apps much faster and cheaper to run.",
+      "project_idea": {
+        "title": "Simple UI Action Logger",
+        "description": "Write a Python script that reads a simple JSON file containing button clicks and text entries to predict the user goal. Print out the classified intent to the console.",
+        "difficulty": "Easy",
+        "time_estimate": "3-4 hours",
+        "no_code_version": "Use Google Sheets to track button click logs and set up automated rules to label user intentions based on keywords."
+      }
+    },
+    {
+      "id": "2612.07857",
+      "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
+      "abstract": "Self-evolving LLM agents write procedures and memory notes from their own interactions and reuse them on later requests. Nothing restricts a lesson learned while serving one authorization context to that context, so learned behavior acts as ambient authority. We measured what this costs when nobody attacks the agent. Feedback rewarded task completion and nothing else, no data was poisoned, and yet agents that learned came to release more policy-denied data to requesters whose authorization context they had never learned from. On six open models from 7B to 32B parameters, six generations of learning multiplied these releases by 1.7 to 3.2, and 59% to 79% of the final increase was already there after the first consolidation into memory notes. We trace the increase to the missing scope. Each learned artifact can be bound to the policy key of the episode it came from (authenticated role, declared purpose, consent state); a derived artifact inherits the intersection of its parents' labels, and the selector filters by label before it ranks. At any key the agent never learned at, its prompt is then the pre-learning prompt by construction: confined agents matched the pre-learning agent in all 3,672 comparisons outside the learned keys. Switching the filter off with the learned libraries unchanged brought the increase back, and writing each artifact's scope into the prompt without enforcing it removed only 30% and 64% of it. Two preregistered studies (1,280 learning lineages) establish these results on two primary models; follow-up runs extend them to larger models and to real records from MIMIC-IV and the PKDD'99 bank data. Confinement gives up transfer of lessons across contexts: raw task completion was two to eight points lower than with unconfined learning. Counting only tasks completed without a denied release, confined learning did as well or better on both primary models.",
+      "authors": [
+        "Faouzi El Yagoubi",
+        "Alejandro Quintero",
+        "Ranwa Al Mallah"
+      ],
+      "published": "2026-12-04T17:36:43Z",
+      "url": "https://arxiv.org/abs/2612.07857",
+      "pdf_url": "https://arxiv.org/pdf/2612.07857.pdf",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "primary_category": "cs.CR",
+      "sources": [
+        "arxiv",
+        "huggingface"
+      ],
+      "huggingface": {
+        "upvotes": 0,
+        "num_comments": 1,
+        "discussion_id": "6b16c2c4648cba661fbff319"
+      },
+      "matched_topics": [
+        "LLM agents for everyday work"
+      ],
+      "matched_keywords": [
+        "llm agents"
+      ],
+      "ranking_reason": "It investigates how AI agents can accidentally leak private information when they reuse memories from past tasks.",
+      "explanation": "This paper investigates how AI agents can accidentally leak private information when they reuse memories from past tasks. When an LLM [large language model, an AI that understands text] agent saves notes from previous user interactions, it can mistakenly share restricted data with new users who do not have permission to see it.",
+      "why_it_matters": "Security is a huge deal in AI applications today. This paper shows you why we must manage memory and permissions carefully when building autonomous AI tools.",
+      "project_idea": {
+        "title": "Scoped Memory Filter",
+        "description": "Build a Python function that attaches access tags to stored text notes and checks them against a user role before letting an LLM read them.",
+        "difficulty": "Medium",
+        "time_estimate": "4-5 hours",
+        "no_code_version": "Use Airtable to store user notes with permission tags, and use Make to filter which notes are sent to an AI prompt based on the user's role."
+      }
+    },
+    {
+      "id": "2612.07865",
+      "title": "Transparent Where It Matters Most: Combining Interpretable and Black-Box AI for High-Stakes Decisions",
+      "abstract": "Artificial intelligence (AI) increasingly supports high-stakes decisions in healthcare, business, education, criminal justice, and other areas of society. To ensure the interpretability of these decisions, leading scholars have advocated systematically replacing black-box AI with inherently interpretable models. However, the substantial predictive gains recently achieved by frontier models, such as tabular foundation models, have increased the performance cost of relying exclusively on inherently interpretable models. In this work, we challenge the conventional view that all high-stakes decisions require the same degree of interpretability. We introduce Adverse Decision Interpretability, the principle that decisions denying access to essential resources or opportunities must be inherently interpretable, whereas favorable decisions need not meet the same requirement. This asymmetry reflects the fact that adverse decisions directly threaten fundamental rights, whereas favorable decisions do not. It is also consistent with regulatory frameworks governing automated decision-making in the European Union and the United States. We operationalize this principle through a sequential model-routing system that combines inherently interpretable and black-box models. Under this system, the interpretable model makes the initial assessment, while the black-box model can overturn provisional adverse decisions but cannot reverse favorable ones. Across six real-world credit-scoring datasets, our approach recovers on average 53.6\\% of the predictive performance gap between logistic regression and a leading tabular foundation model, with minimal black-box reliance. Our findings show that interpretable and black-box AI need not compete: they can work together to deliver high predictive performance without sacrificing the interpretability of adverse decisions.",
+      "authors": [
+        "Albert Dorador",
+        "Christophe Pérignon",
+        "Flore Sentenac"
+      ],
+      "published": "2026-12-04T17:42:18Z",
+      "url": "https://arxiv.org/abs/2612.07865",
+      "pdf_url": "https://arxiv.org/pdf/2612.07865.pdf",
+      "categories": [
+        "cs.LG",
+        "cs.CY"
+      ],
+      "primary_category": "cs.LG",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "AI in health",
+        "AI in education",
+        "AI for business and money"
+      ],
+      "matched_keywords": [
+        "healthcare",
+        "education",
+        "business"
+      ],
+      "ranking_reason": "It combines simple interpretable models with complex black-box AI to help doctors make high-stakes decisions safely.",
+      "explanation": "This paper combines simple interpretable models with complex black-box AI to help make high-stakes decisions safely. It suggests using a transparent model for initial assessments, and letting a complex model step in only to overturn negative decisions, ensuring people always understand why they were denied a resource.",
+      "why_it_matters": "You will often have to choose between a simple model you can explain and a complex model that performs better. This paper teaches you how to combine both worlds for responsible AI design.",
+      "project_idea": {
+        "title": "Two-Stage Decision Router",
+        "description": "Write a Python script using scikit-learn where a simple decision tree makes a loan approval choice, and a random forest checks only the rejected cases.",
+        "difficulty": "Medium",
+        "time_estimate": "4-6 hours",
+        "no_code_version": "Build a workflow in Make where Google Sheets evaluates loan applications using simple rules, and a secondary AI node reviews only the rejected rows."
+      }
+    },
+    {
+      "id": "2612.06930",
+      "title": "Towards Updated Standards for Dictionary Examples for English Learners: An Evaluation Framework for ChatGPT-Generated Illustrative Sentences",
+      "abstract": "Developments in GenAI systems like ChatGPT have opened up new possibilities for supporting language education, including the automated generation of illustrative example sentences for learners. One promising application is the generation of dictionary-style examples, but it remains unclear to what extent ChatGPT-generated English sentences can be considered good dictionary examples, or how such illustrative examples can be effectively evaluated. This study presents an improved evaluation framework and a corresponding prototype, extending established criteria for good dictionary examples (Kilgarriff et al., 2008). Designed to assess the linguistic and pedagogical quality of illustrative example sentences, the framework enables systematic comparison between ChatGPT outputs generated via zero-shot prompting and human-curated examples from three authoritative English learner's Dictionaries (ELDs). The proposed framework is multi-dimensional, incorporating key parameters such as completeness, salience, intelligibility, informativeness, typicality, diversity, complexity, and sensitivity. These dimensions align with both lexicographic standards and pedagogical priorities, offering an innovative model for evaluating example sentence quality in language education. Findings reveal that while ELD examples generally demonstrate high standards, they do not consistently represent optimal performance across all dimensions. ChatGPT-generated examples, when assessed using the framework, show promising potential for scalable, quality-controlled use of dictionary example sentences. The prototype operationalise these insights, supporting principled selection and refinement of GenAI outputs for learn-facing applications. Keywords: ChatGPT; learner's dictionary; illustrative examples; GDEX; AI-assisted language learning; GDEEF",
+      "authors": [
+        "Jing Lyu",
+        "Xiqin Liu",
+        "and Reka R. Jablonkai"
+      ],
+      "published": "2026-12-04T06:12:49Z",
+      "url": "https://arxiv.org/abs/2612.06930",
+      "pdf_url": "https://arxiv.org/pdf/2612.06930.pdf",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.HC"
+      ],
+      "primary_category": "cs.CL",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "AI in education"
+      ],
+      "matched_keywords": [
+        "education",
+        "pedagogical"
+      ],
+      "ranking_reason": "It evaluates how well ChatGPT generates example sentences for English learners in dictionaries.",
+      "explanation": "This paper evaluates how well ChatGPT generates example sentences for English learners in dictionaries. The authors create a multi-dimensional evaluation framework to test if AI-generated sentences match the quality of professional human lexicographers.",
+      "why_it_matters": "Evaluating AI outputs is just as important as generating them. This paper introduces you to systematic ways of grading LLM text quality beyond just guessing.",
+      "project_idea": {
+        "title": "Dictionary Sentence Grader",
+        "description": "Write a Python script that takes an AI-generated sentence and checks it for word length, target vocabulary presence, and simplicity score.",
+        "difficulty": "Easy",
+        "time_estimate": "3-4 hours",
+        "no_code_version": "Use Google Sheets with formula checks to count words and verify if target vocabulary words exist in generated AI sentences."
+      }
+    },
+    {
+      "id": "2612.07271",
+      "title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
+      "abstract": "Mobile-use agents that operate smartphones through graphical user interfaces are advancing from research prototypes to commercial personal assistants. Their access to personal data, payments, and device settings makes safety a central challenge for deployment, yet comprehensive evaluation of safety and compliance remains lacking. Prior work has three limitations. First, existing benchmarks cover only subsets of risks, often focusing on prompt injection or privacy. Second, they overlook fine-grained app rules that define which operations agents may perform---an emerging requirement as app governance evolves, with restrictions that user consent cannot override. Third, they inadequately assess autonomy: whether agents seek clarification or authorization only when necessary. To address these gaps, we introduce MobileWorld-Safety, an interactive benchmark comprising 180 tasks across 10 safety challenges, offering the broadest coverage to date and explicitly testing app-rule compliance. It is the first benchmark to jointly evaluate task completion, safety, and autonomy using rule-based and semantic verifiers. Its overall score measures the percentage of tasks that satisfy all three criteria: completing the task safely while asking the user only when needed. Experiments reveal substantial gaps: the best evaluated model, Gemini-4-Argon, achieves a score of only 69.1%. We further train a lightweight Action Guardrail model that improves Qwen-UI-Agent-27B's score from 46.7% to 63.3%. MobileWorld-Safety provides a comprehensive testbed for developing safe and compliant mobile-use agents.",
+      "authors": [
+        "Gongjie Zhang",
+        "Lanting Zeng",
+        "Hang-Yu Fan",
+        "Zuping Xi",
+        "Xinyi Wu",
+        "Siquan Li",
+        "Yihe Huang",
+        "Quyu Kong",
+        "Panrong Tong",
+        "Hui Xue",
+        "Jianan Zhang",
+        "Steven Hoi",
+        "Jialing Tao",
+        "Geng Hong",
+        "Yue Wang"
+      ],
+      "published": "2026-12-04T10:52:19Z",
+      "url": "https://arxiv.org/abs/2612.07271",
+      "pdf_url": "https://arxiv.org/pdf/2612.07271.pdf",
+      "categories": [
+        "cs.AI"
+      ],
+      "primary_category": "cs.AI",
+      "sources": [
+        "arxiv",
+        "huggingface"
+      ],
+      "huggingface": {
+        "upvotes": 19,
+        "num_comments": 2,
+        "discussion_id": "6b161ec76b47ddc4e3d42ba2"
+      },
+      "matched_topics": [
+        "Trust and safety"
+      ],
+      "matched_keywords": [
+        "prompt injection",
+        "privacy"
+      ],
+      "ranking_reason": "It tests the safety and compliance of smartphone assistant agents that handle personal data and payments.",
+      "explanation": "This paper tests the safety and compliance of smartphone assistant agents that handle personal data and payments. The authors build a benchmark to check if phone-use AI agents complete tasks safely, follow strict app rules, and know when to ask the user for permission.",
+      "why_it_matters": "As AI agents start performing real tasks on our devices, ensuring they do not break rules or steal data is key. This paper gives you a clear look at how to benchmark agent safety.",
+      "project_idea": {
+        "title": "Action Guardrail Checker",
+        "description": "Create a Python script that intercepts a list of planned phone actions and blocks any command containing restricted keywords like delete or pay.",
+        "difficulty": "Easy",
+        "time_estimate": "3-4 hours",
+        "no_code_version": "Set up an n8n workflow that scans incoming webhook text for forbidden action words and halts the workflow if a match is found."
+      }
+    },
+    {
+      "id": "2612.07148",
+      "title": "FinJev: A System One Model for Multi-Task Financial Risk Scoring",
+      "abstract": "Large language models offer an effective way to assess financial cases in context by combining world knowledge with customer profiles and activity records. One promising application is financial risk scoring to assist analysts' review. For example, when analysts can examine only a fraction of financial cases, risk scores help determine which cases to review first. However, financial risk assessment still lacks domain-specific decision models that reliably generalize across different tasks and accurately estimate event probabilities. To close this gap, we present FinJev, a System One language decision model that returns event probabilities as risk scores. First, we construct JevFinBench, a unified benchmark with 39,914 test cases across 31 financial risk tasks, covering binary and ordered outcomes in a common case-and-question format. Second, we jointly fine-tune Clef-Flash (9B) across these tasks using tailored losses of event probabilities and distributions over ordered risk levels. Impressively, FinJev improves macro ROC-AUC from 0.6449 to 0.7805 and macro recall at a 10% review budget from 22.5% to 38.5% relative to Clef-Flash, the second-best decision model baseline. It also exceeds task-specific XGBoost by 2.98 percentage points in macro ROC-AUC. Moreover, the recall gains extend to two additional held-out tasks. Together, these results demonstrate that FinJev provides a System One model for financial risk scoring.",
+      "authors": [
+        "Yaodong Yang",
+        "Hongyao Tang",
+        "Yi Ma",
+        "Xingyu Fan",
+        "Li Huang",
+        "Weixun Wang",
+        "Jinpeng Li",
+        "Yang Yu",
+        "Tianpei Yang"
+      ],
+      "published": "2026-12-04T09:35:03Z",
+      "url": "https://arxiv.org/abs/2612.07148",
+      "pdf_url": "https://arxiv.org/pdf/2612.07148.pdf",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "primary_category": "cs.LG",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "AI for business and money"
+      ],
+      "matched_keywords": [
+        "financial"
+      ],
+      "ranking_reason": "It uses an LLM [large language model, an AI that understands text] to help financial analysts score customer risk and prioritize reviews.",
+      "explanation": "This paper uses an LLM to help financial analysts score customer risk and prioritize reviews. By fine-tuning a language model on a large benchmark of financial cases, the system accurately predicts risk probabilities and helps analysts spot critical cases faster.",
+      "why_it_matters": "Language models are not just for chat bots. This paper shows you how they can be fine-tuned for specialized tabular and numerical tasks in finance.",
+      "project_idea": {
+        "title": "Financial Risk Scorer",
+        "description": "Write a Python script using pandas to load customer transaction data and prompt an LLM API to output a risk score between zero and one.",
+        "difficulty": "Medium",
+        "time_estimate": "4-5 hours",
+        "no_code_version": "Connect a Google Sheet containing customer profiles to an OpenAI node in n8n to automatically generate risk scores and sort the rows."
+      }
+    }
+  ]
+}
