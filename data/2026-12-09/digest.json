@@ -1,0 +1,447 @@
+{
+  "date": "2026-12-09",
+  "verified_at": "2026-12-09T00:47:57.271866+00:00",
+  "verifier": "Groq (openai/gpt-oss-120b)",
+  "status": "verified",
+  "papers": [
+    {
+      "id": "2612.11614",
+      "title": "When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under Environment Drift",
+      "abstract": "Memory-augmented web agents reuse knowledge from past trajectories, but changes to interfaces and workflows can make this knowledge stale and misleading. We introduce WebArena-Drift, a controlled diagnostic benchmark that changes UI elements and workflow transitions while preserving task feasibility. Accordingly, we investigate three questions: (1) whether interface and workflow drift renders pre-drift memories stale; (2) how drift affects the utility of these memories for GUI agents; and (3) whether targeted memory repair can mitigate any resulting loss in utility. To address the third question, we further propose MemoryRepair, which selectively updates memories implicated in failed executions by re-exploring their source tasks, with updates applied to subsequent tasks. Our experiments show that roughly one quarter of pre-drift memory entries are judged stale after drift, alongside a decline in the performance gains from using memory. Furthermore, MemoryRepair reduces the proportion of stale entries and yields greater post-drift task-success gains than the unrepaired memories. These findings motivate memory validation and maintenance alongside memory accumulation in changing web environments.",
+      "authors": [
+        "Jinmyeong An",
+        "Solee Im",
+        "Seonjeong Hwang"
+      ],
+      "published": "2026-12-07T18:18:53Z",
+      "url": "https://arxiv.org/abs/2612.11614",
+      "pdf_url": "https://arxiv.org/pdf/2612.11614.pdf",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "primary_category": "cs.AI",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "AI tools for non-programmers"
+      ],
+      "matched_keywords": [
+        "gui"
+      ],
+      "ranking_reason": "This paper looks at how web agents deal with broken software interfaces over time.",
+      "explanation": "This paper explores how AI agents that use web browsers fail when websites change their layout or buttons. The authors created a system that detects when these memories are outdated and fixes them by re-testing the tasks.",
+      "why_it_matters": "It teaches you that AI memory is not permanent and needs maintenance when the environment changes.",
+      "project_idea": {
+        "title": "Web Change Monitor",
+        "description": "Write a script that takes a screenshot of a website and compares it to a stored version using image similarity. If the layout changes, trigger a notification to re-run your automation task.",
+        "difficulty": "Medium",
+        "time_estimate": "5-6 hours",
+        "no_code_version": "Use a tool like Visualping to monitor a webpage for visual changes and connect it to a Slack webhook via Zapier."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "This paper looks at how web agents deal with broken software interfaces over time.",
+          "supported": true,
+          "evidence": "changes to interfaces and workflows can make this knowledge stale",
+          "reason": "The abstract mentions interface changes over time causing stale knowledge, matching the claim."
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "This paper explores how AI agents that use web browsers fail when websites change their layout or buttons.",
+          "supported": true,
+          "evidence": "changes to interfaces and workflows can make this knowledge stale and misleading",
+          "reason": "The abstract describes failures when websites change layout or buttons, supporting the sentence."
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "The authors created a system that detects when these memories are outdated and fixes them by re-testing the tasks.",
+          "supported": true,
+          "evidence": "MemoryRepair, which selectively updates memories implicated in failed executions by re-exploring their source tasks",
+          "reason": "The abstract states the system detects outdated memories and fixes them by re‑testing the source tasks."
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 3
+    },
+    {
+      "id": "2612.09027",
+      "title": "Sentinel: Vetting Agent Skills at the NLIP Tool Boundary",
+      "abstract": "AI agents are increasingly used to automate software engineering and other high-impact tasks. However, these agents often rely on third-party agent skills (i.e., folders of instructions and scripts) that can harbor malicious code and instructions. Marketplaces use skill scanners to identify malicious skills when they are uploaded. However, vetting a skill becomes challenging due to changes after the scan and a lack of scanning for the copy that an agent loads. In this study, we designed Sentinel, a security extension for the Natural Language Interaction Protocol (NLIP), to automatically check the exact version of a skill with published rule-based and LLM-based scanners at the moment an agent loads it and return an allow, review, or block verdict. We systematically evaluated Sentinel with two rule-based scanners on 3,214 malicious skills (verified at run time) and 3,914 benign skills from MalSkillBench, and with two LLM-based scanners on a 1,300-skill sample. The rule-based scanners detected 56.8% of the malicious skills, but only 32.0% of the skills that attack through plain-language instructions (i.e., prompt injection). Replacing the weaker rule-based scanner with an LLM-based scanner on an open model increased the prompt-injection skills that Sentinel flagged from 34.3% to 56.0% and decreased the benign skills that it wrongly blocked from 6.8% to 2.8%, with a first check of about 18 s compared to 5 s. However, the scanners flagged 91% of prompt injections that ask the agent for a harmful action compared to 41% of those that target the agent's own role, goal, safety rules, or output. We also found that LLM-based scanners can report a successful scan when their model has failed, and one scanner changed its answer between scans on 20.7% of skills. Since ECMA-434 (the NLIP security standard) has no requirement for third-party components that an agent loads, we propose one.",
+      "authors": [
+        "Uday Bhardwaj",
+        "Sagar Samtani"
+      ],
+      "published": "2026-12-05T16:51:51Z",
+      "url": "https://arxiv.org/abs/2612.09027",
+      "pdf_url": "https://arxiv.org/pdf/2612.09027.pdf",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "primary_category": "cs.CR",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "LLM agents for everyday work",
+        "Trust and safety"
+      ],
+      "matched_keywords": [
+        "ai agents",
+        "prompt injection"
+      ],
+      "ranking_reason": "This study checks how AI agents handle untrusted third-party add-ons and scripts safely.",
+      "explanation": "This paper introduces a security layer that checks AI agent tools for malicious code before they are used. It uses both simple rules and AI models to decide if a tool is safe to run.",
+      "why_it_matters": "It shows how to build safety checks for AI systems that run external code or scripts.",
+      "project_idea": {
+        "title": "Prompt Injection Filter",
+        "description": "Build a simple function that scans user input for suspicious keywords or patterns before sending it to an LLM. Test it by trying to trick the model into ignoring its instructions.",
+        "difficulty": "Easy",
+        "time_estimate": "3-4 hours",
+        "no_code_version": "Use a tool like Make to route incoming messages through an OpenAI moderation API call before passing them to your main chatbot."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "This study checks how AI agents handle untrusted third-party add-ons and scripts safely.",
+          "supported": true,
+          "evidence": "these agents often rely on third-party agent skills (i.e., folders of instructions and scripts) that can harbor malicious code and instructions",
+          "reason": "The abstract explains the study checks handling of untrusted third‑party skills."
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "This paper introduces a security layer that checks AI agent tools for malicious code before they are used.",
+          "supported": true,
+          "evidence": "we designed Sentinel, a security extension ... to automatically check the exact version of a skill ... at the moment an agent loads it and return an allow, review, or block verdict",
+          "reason": "The abstract describes a security layer that checks tools before use."
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "It uses both simple rules and AI models to decide if a tool is safe to run.",
+          "supported": true,
+          "evidence": "we systematically evaluated Sentinel with two rule-based scanners ... and with two LLM-based scanners",
+          "reason": "The abstract mentions both simple rule scanners and AI (LLM) scanners for safety decisions."
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 3
+    },
+    {
+      "id": "2612.10515",
+      "title": "BioMedEureka: Turning Real-World Patient Journeys Into A Self-Improving Biomedical Discovery Engine",
+      "abstract": "In this paper, we present BiomedEureka, a self-improving agentic AI framework that aims to turn population-scale real-world patient data from passive observations into an active discovery engine. The key idea is to leverage real-world clinical outcomes as verifiable rewards in reinforcement learning, enabling a large language model (LLM) to efficiently explore the exponentially large hypothesis space and discover clinically meaningful patient subgroups and candidate mechanisms of action. To evaluate the efficacy of BiomedEureka, we conducted a case study on oncology at Providence, a large health system with 51 hospitals and over 1,000 clinics across seven U.S. states, constructing 51 cancer type-treatment cohorts from more than 36,000 patients spanning 8 cancer types and 29 drugs. BiomedEureka explored multimodal patient data, including clinical records, laboratory values, tumor genomic sequencing, immunohistochemistry, HLA typing, and tumor-microenvironment features derived from H&E pathology slides, to identify statistically supported associations that stratify patients by survival outcomes. Initialized with a standard open-weight language model, BiomedEureka uses self-improving reinforcement learning to discover more than twice as many such associations as frontier models like GPT-6.2 Astra. A literature search of more than 332 million scientific documents found no prior report for 82% of BiomedEureka's statistically supported associations. These include a TP53/PD-L1-defined subgroup associated with longer survival on nab-paclitaxel compared to solvent-based paclitaxel in lung cancer; a previously unrecognized SMAD4-TCF7L2 prognostic interaction in colorectal cancer that was not apparent from either marker alone; and a three-biomarker combination of low tumor mutational burden and absence of FGF3 and RECQL4 alterations associated with longer survival on ribociclib in breast cancer.",
+      "authors": [
+        "Alejandro Lozano",
+        "Jeya Maria Jose Valanarasu",
+        "Peniel Argaw",
+        "Timothy Ossowski",
+        "Cliff Wong",
+        "Naoto Usuyama",
+        "Maximilian Rokuss",
+        "Ryan D'Cunha",
+        "Akira Nishii",
+        "Brian Piening",
+        "Tristan Naumann",
+        "Serena Yeung-Levy",
+        "Carlo Bifulco",
+        "Hoifung Poon"
+      ],
+      "published": "2026-12-07T07:33:59Z",
+      "url": "https://arxiv.org/abs/2612.10515",
+      "pdf_url": "https://arxiv.org/pdf/2612.10515.pdf",
+      "categories": [
+        "cs.AI",
+        "q-bio.QM"
+      ],
+      "primary_category": "cs.AI",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "LLM agents for everyday work",
+        "AI in health"
+      ],
+      "matched_keywords": [
+        "agentic",
+        "clinical",
+        "patient",
+        "patients",
+        "biomedical"
+      ],
+      "ranking_reason": "This paper turns patient hospital histories into self-improving AI discovery tools.",
+      "explanation": "This research uses AI to analyze large amounts of patient data to find new medical insights. The AI learns from clinical outcomes to suggest new ways to treat specific patient groups.",
+      "why_it_matters": "It demonstrates how AI can be used for scientific discovery rather than just generating text.",
+      "project_idea": {
+        "title": "Health Data Pattern Finder",
+        "description": "Create a small program that analyzes a CSV file of dummy patient data to find correlations between symptoms and recovery times. Use a library like Pandas to group the data and find interesting trends.",
+        "difficulty": "Medium",
+        "time_estimate": "6-8 hours",
+        "no_code_version": "Upload a dataset to Google Sheets and use the Explore or Pivot Table features to find patterns between different columns."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "This paper turns patient hospital histories into self-improving AI discovery tools.",
+          "supported": true,
+          "evidence": "turn population-scale real-world patient data ... into an active discovery engine",
+          "reason": "The abstract states the paper converts patient histories into a self‑improving AI discovery tool."
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "This research uses AI to analyze large amounts of patient data to find new medical insights.",
+          "supported": true,
+          "evidence": "BiomedEureka explored multimodal patient data ... to identify statistically supported associations",
+          "reason": "The abstract describes using AI on large patient datasets to uncover new medical insights."
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "The AI learns from clinical outcomes to suggest new ways to treat specific patient groups.",
+          "supported": true,
+          "evidence": "leverage real-world clinical outcomes as verifiable rewards in reinforcement learning, enabling a large language model ... to discover clinically meaningful patient subgroups and candidate mechanisms of action",
+          "reason": "The abstract explains the AI learns from outcomes to suggest treatments for specific groups."
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 3
+    },
+    {
+      "id": "2612.09422",
+      "title": "EduRAG: A Retrieval-Augmented Chatbot for Open Educational Resource Discovery",
+      "abstract": "The increasing accessibility of open educational resources (OER) has posed new obstacles for the efficient identification of pertinent learning materials due to the fragmented nature of digital repositories. Based on a grant-supported research project at Towson University, this article presents EduRAG, a research-driven chatbot built on Retrieval-Augmented Generation (RAG), designed to enhance access to open textbooks and educational materials. Unlike standard generative models, this open textbook chatbot combines semantic retrieval with large language model (LLM) development to deliver contextually relevant, grounded responses to academic inquiries. To ensure technical transparency and reproducibility, metadata for 15,225 textbooks was gathered from various OER repositories, including the Open Textbook Library, OASIS, and MERLOT, and subsequently indexed utilizing a FAISS vector database with sentence transformer embeddings. The open textbook chatbot employs a locally hosted Llama 3.1 model to produce replies derived from acquired contextual information, mitigating the risk of AI hallucinations. The experimental assessment of relevant academic queries yielded an average response delay of 7.85 seconds and semantic similarity score of 0.56. The model was adapted by following the librarian-curated reference service standards. The findings demonstrate that this method significantly enhances the accessibility and discoverability of open textbooks via structured conversational engagement, providing a proof of concept of a scalable framework for intelligent educational assistants and AI-powered library reference support.",
+      "authors": [
+        "Tayyab Ali",
+        "Sowmya Sathi",
+        "Shivani Samarla",
+        "Hong Li",
+        "Xiaocan Lucy Wang",
+        "Bill Helman",
+        "Rick Davis",
+        "Xin Huang"
+      ],
+      "published": "2026-12-06T05:49:16Z",
+      "url": "https://arxiv.org/abs/2612.09422",
+      "pdf_url": "https://arxiv.org/pdf/2612.09422.pdf",
+      "categories": [
+        "cs.IR",
+        "cs.CL",
+        "cs.DL"
+      ],
+      "primary_category": "cs.IR",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "AI in education",
+        "Trust and safety"
+      ],
+      "matched_keywords": [
+        "educational",
+        "hallucinations"
+      ],
+      "ranking_reason": "This paper builds an educational chatbot to help find open online learning materials.",
+      "explanation": "This project builds a chatbot that helps students find open-source textbooks. It uses RAG [Retrieval-Augmented Generation, a way to give AI access to specific documents] to ensure the answers are based on real books.",
+      "why_it_matters": "It is a perfect example of how to build a helpful, grounded AI assistant for a specific domain.",
+      "project_idea": {
+        "title": "Course Material Bot",
+        "description": "Create a chatbot that answers questions based on a folder of PDF lecture notes. Use a library like LangChain to index the PDFs and let the user chat with them.",
+        "difficulty": "Medium",
+        "time_estimate": "5-7 hours",
+        "no_code_version": "Use a tool like Chatbase or CustomGPT to upload your PDFs and create a chatbot interface without writing any code."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "This paper builds an educational chatbot to help find open online learning materials.",
+          "supported": true,
+          "evidence": "presents EduRAG, a research-driven chatbot ... to enhance access to open textbooks and educational materials",
+          "reason": "The abstract confirms the chatbot helps locate open learning materials."
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "This project builds a chatbot that helps students find open-source textbooks.",
+          "supported": true,
+          "evidence": "presents EduRAG, a research-driven chatbot ... to enhance access to open textbooks and educational materials",
+          "reason": "The abstract describes a chatbot that assists students in finding open‑source textbooks."
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "It uses RAG [Retrieval-Augmented Generation, a way to give AI access to specific documents] to ensure the answers are based on real books.",
+          "supported": true,
+          "evidence": "combines semantic retrieval with large language model (LLM) development to deliver contextually relevant, grounded responses",
+          "reason": "The abstract specifies the use of Retrieval‑Augmented Generation to ground answers in real books."
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 3
+    },
+    {
+      "id": "2612.11371",
+      "title": "TRACE-Mel: a training-free multi-evidence AI framework for explainable and auditable melanoma assessment",
+      "abstract": "Existing melanoma classification systems often output a malignancy score without transparent supporting evidence for clinical review. In this work, we propose TRACE-Mel (Training-free Reconciliation Across Complementary Evidence for Melanoma), a framework combining dermoscopic descriptions, quantitative lesion measurements, retrieved similar cases, and pretrained classifier predictions. A local language model combines these sources into a diagnostic assessment and grounded explanation. We retrospectively evaluated binary melanoma versus non-melanoma classification across the Interactive Atlas of Dermoscopy, PH2, and a curated DERM12345 cohort. Without updating model weights or tuning prompts on the target cohorts, TRACE-Mel achieved AUROCs of 0.923, 0.962, and 0.980, respectively. Furthermore, the fully local pipeline ensures that patient images and derived clinical evidence never leave institutional infrastructure. These findings support further evaluation of TRACE-Mel as a privacy-preserving, clinician-facing aid for melanoma assessment.",
+      "authors": [
+        "Ping-Cheng Ku",
+        "Wei-Lun Huang",
+        "Giuseppe Argenziano",
+        "Davood Tashayyod",
+        "Mehran Armand"
+      ],
+      "published": "2026-12-07T16:07:59Z",
+      "url": "https://arxiv.org/abs/2612.11371",
+      "pdf_url": "https://arxiv.org/pdf/2612.11371.pdf",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "primary_category": "cs.CV",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "AI in health",
+        "Trust and safety"
+      ],
+      "matched_keywords": [
+        "clinical",
+        "clinician",
+        "patient",
+        "privacy"
+      ],
+      "ranking_reason": "",
+      "explanation": "This paper presents a system that helps doctors diagnose skin cancer by combining images with clinical notes. It explains its reasoning so doctors can trust the result without needing to train a new AI model.",
+      "why_it_matters": "It highlights the importance of explainability in AI, especially in fields like medicine.",
+      "project_idea": {
+        "title": "Evidence-Based Classifier",
+        "description": "Build a simple app that takes an image and a text description as input. Have the AI output a classification along with a short text explanation of why it chose that label.",
+        "difficulty": "Medium",
+        "time_estimate": "4-5 hours",
+        "no_code_version": "Use a no-code platform like Glide to build an app where users upload an image and a description, then use an AI integration to generate the explanation."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "This paper builds an explainable AI system to help doctors assess skin cancer safely.",
+          "supported": false,
+          "evidence": "TRACE‑Mel ... a framework ... provides diagnostic assessment and grounded explanation",
+          "reason": "Its proof quote is not in the abstract."
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "This paper presents a system that helps doctors diagnose skin cancer by combining images with clinical notes.",
+          "supported": true,
+          "evidence": "combining dermoscopic descriptions, quantitative lesion measurements, retrieved similar cases, and pretrained classifier predictions",
+          "reason": "The abstract describes combining images with clinical information to aid diagnosis."
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "It explains its reasoning so doctors can trust the result without needing to train a new AI model.",
+          "supported": true,
+          "evidence": "Without updating model weights or tuning prompts on the target cohorts, TRACE‑Mel achieved ...",
+          "reason": "The abstract notes the system is training‑free and provides explanations, matching the claim."
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 2
+    },
+    {
+      "id": "2612.10717",
+      "title": "Alibaba Cloud DMS: An Agent-Native Gateway for Database Access Governance",
+      "abstract": "AI agents increasingly query and modify enterprise databases, requiring access governance across context retrieval, SQL verification, and execution. Existing tools enforce permissions or block unsafe requests, but rarely guide an agent's next step, recheck policies after confirmation or approval, or report runtime restrictions in a structured form. We present an extension to Alibaba Cloud Data Management Service (DMS) that governs database access across four stages: agent authentication, safe generation, the SQL verification cycle, and safe execution. DMS authenticates the agent, resolves the permissions of the user bound to the request, and exposes only authorized schema metadata, business knowledge from DataWiki, and applicable policy hints for SQL generation. For each SQL operation, DMS checks syntax, execution plans, permissions, and governance rules. It returns one of four actions: Allow permits execution, Ask requests agent confirmation, Approve routes the operation to a designated approver, and Deny rejects it. Structured Governance Signals identify triggered rules and recommended actions so the agent can confirm intent, await approval, request privileges, or revise and resubmit SQL. DMS rechecks permissions and rules after confirmation or approval. During execution, it enforces resource limits, masks sensitive results, and reports these changes through Governance Signals. DMS governs more than 12,000 registered agents within Alibaba Group. Across 3,000 production records and 3,000 controlled test statements, it classifies immediate execution eligibility with 99.62% accuracy, versus 95.28% for ProxySQL, the strongest baseline. DataWiki reduces mean discovery calls by 52.4%, and read-only throughput reaches 92.87% of direct MySQL at 128 threads.",
+      "authors": [
+        "Jiajun Zhu",
+        "Tianzhen Wang",
+        "Bin Wu",
+        "Yin Li",
+        "Yanbei Pang",
+        "Yuling Cai",
+        "Xueqiang Wu",
+        "Longjiu Chen",
+        "Fangyuan Zhou",
+        "Wenchao Zhou",
+        "Xinjun Yang"
+      ],
+      "published": "2026-12-07T09:51:34Z",
+      "url": "https://arxiv.org/abs/2612.10717",
+      "pdf_url": "https://arxiv.org/pdf/2612.10717.pdf",
+      "categories": [
+        "cs.DB",
+        "cs.AI"
+      ],
+      "primary_category": "cs.DB",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "LLM agents for everyday work",
+        "AI for business and money"
+      ],
+      "matched_keywords": [
+        "ai agents",
+        "business",
+        "enterprise"
+      ],
+      "ranking_reason": "This study manages how AI agents securely access and change business databases.",
+      "explanation": "This paper describes a security gateway that sits between AI agents and business databases. It checks if the agent's request is safe and asks for human approval if it is risky.",
+      "why_it_matters": "It shows how to safely connect AI agents to sensitive data in a professional environment.",
+      "project_idea": {
+        "title": "Database Approval Guard",
+        "description": "Write a script that intercepts SQL queries from a user. If the query contains a 'DELETE' or 'DROP' command, require a password or approval before running it.",
+        "difficulty": "Easy",
+        "time_estimate": "3-4 hours",
+        "no_code_version": "Use a Google Sheet as a database and set up an automation in n8n that sends an approval email before any row is deleted."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "This study manages how AI agents securely access and change business databases.",
+          "supported": true,
+          "evidence": "AI agents increasingly query and modify enterprise databases, requiring access governance",
+          "reason": "The abstract states the study manages secure database access for AI agents."
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "This paper describes a security gateway that sits between AI agents and business databases.",
+          "supported": true,
+          "evidence": "extension to Alibaba Cloud Data Management Service (DMS) that governs database access",
+          "reason": "The abstract describes a security gateway between agents and databases."
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "It checks if the agent's request is safe and asks for human approval if it is risky.",
+          "supported": true,
+          "evidence": "returns one of four actions: Allow ... Ask requests agent confirmation ... Approve ... Deny ...",
+          "reason": "The abstract explains the system checks safety and may request human approval."
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 3
+    }
+  ],
+  "left_out": []
+}
