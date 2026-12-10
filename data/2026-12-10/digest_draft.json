@@ -1,0 +1,276 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T00:47:38.773649+00:00",
+  "providers_used": [
+    "Gemini (gemini-3.5-flash-lite)",
+    "Gemini (gemini-3.5-flash-lite)"
+  ],
+  "status": "draft_unchecked",
+  "papers": [
+    {
+      "id": "2612.13160",
+      "title": "IntentSum: User Intent Summarization from GUI Trajectories with Lightweight Text Models",
+      "abstract": "Summarizing user intent from historical GUI interactions is a key capability for building personalized user memory, enabling applications such as proactive recommendation and personalized assistance. But existing approaches often rely on computationally expensive multimodal models. Yet, many GUI trajectories contain useful intent cues in textual UI elements, while user actions help identify the most relevant information. Thus we introduce \\textbf{IntentSum}, which combines local optical character recognition (OCR) with a small text encoder--decoder to infer the goal fully offline. Its action-guided OCR differencing records newly visible or updated text after an interaction on the same page. With only 247M parameters, FLAN-T5-base (247M) achieves an average relative BiFact F1 improvement of 4.1\\% over larger baselines. End-to-end inference takes 1.014 seconds per trajectory on a single RTX A6000, making IntentSum 2.5$\\times$ faster than the 7B baseline. The source code is available at: https://github.com/marlcplhra/IntentSum.",
+      "authors": [
+        "Yirui Zhan",
+        "Ji Deng",
+        "Jun Gao"
+      ],
+      "published": "2026-12-08T13:24:55Z",
+      "url": "https://arxiv.org/abs/2612.13160",
+      "pdf_url": "https://arxiv.org/pdf/2612.13160.pdf",
+      "categories": [
+        "cs.AI"
+      ],
+      "primary_category": "cs.AI",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "AI tools for non-programmers"
+      ],
+      "matched_keywords": [
+        "gui"
+      ],
+      "ranking_reason": "It summarizes user intent directly from GUI [graphical user interface, like phone apps and buttons] trajectories using lightweight text models.",
+      "explanation": "This paper introduces a small AI model called IntentSum. It looks at screenshots and text from a phone or computer app to figure out what the user is trying to do. Instead of using massive AI models, it uses a lightweight text model to save time and computer power.",
+      "why_it_matters": "As a student, you will learn how to build smart mobile helpers without needing expensive cloud servers. It shows how small models can beat large ones when given the right inputs.",
+      "project_idea": {
+        "title": "App Goal Summarizer",
+        "description": "Write a Python script that reads a text log of your button clicks and screen text. Use a small open-source model to output a one-sentence summary of your goal.",
+        "difficulty": "Easy",
+        "time_estimate": "3-4 hours",
+        "no_code_version": "Use Zapier to capture form inputs and page steps, then pass them to an LLM block in Make to generate a summary email."
+      }
+    },
+    {
+      "id": "2612.13684",
+      "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+      "abstract": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation and tool calls while letting users hear progress, interrupt, or steer ongoing tasks. Our data and models handle interleaved speech and typed or pasted text, including code, exact identifiers, and mid-call corrections. EmiliaDuplex provides 55.8k generated hours of multilingual two-channel dialogue. To our knowledge, it is the first public corpus for interaction models with asynchronous delegation. Our AmphionLive-1.0 suite (1.7B, 4B, and 9B) adapts public text LLMs via lightweight single-node LoRA training into a Thinker-Talker frontend that makes turn-taking and barge-in decisions every 80 ms, letting speaking, tool calling, and listening run concurrently in real time. Across Full-Duplex-Bench v1.0, v1.5, and v3, $τ$-Voice, VoiceBench, and OpenAudioBench, AmphionLive-1.0-9B delivers low latency with natural turn-taking and leads evaluated open full-duplex models on tool use. We open-source the dataset, models, and the AmphionLive agent harness, which integrates directly into DeepSeek Harness, Pi, Claude Code, and Codex CLI. The release is at https://github.com/AmphionTeam/AmphionLive and the live demo page is at https://amphionlive.github.io",
+      "authors": [
+        "Jiaqi Li",
+        "Yutong Bian",
+        "Yanglin Zhang",
+        "Zihao Wang",
+        "Wancheng Niu",
+        "Luoyuan Zhang",
+        "Junjie Ma",
+        "Yingda Shen",
+        "Yuxiang Wang",
+        "Zhizheng Wu"
+      ],
+      "published": "2026-12-08T18:56:50Z",
+      "url": "https://arxiv.org/abs/2612.13684",
+      "pdf_url": "https://arxiv.org/pdf/2612.13684.pdf",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.SD"
+      ],
+      "primary_category": "cs.CL",
+      "sources": [
+        "arxiv",
+        "huggingface"
+      ],
+      "huggingface": {
+        "upvotes": 14,
+        "num_comments": 3,
+        "discussion_id": "6b18d94ae7297d64182fa0c6"
+      },
+      "matched_topics": [
+        "LLM agents for everyday work"
+      ],
+      "matched_keywords": [
+        "llm agent"
+      ],
+      "ranking_reason": "It builds a voice interaction agent that handles speech and tool calls while letting users interrupt tasks.",
+      "explanation": "This paper builds an open-source voice assistant that can talk and listen at the same time. It lets users interrupt the assistant mid-sentence or ask it to run tools while it speaks. It uses a smart split where one part talks fast and another part thinks in the background.",
+      "why_it_matters": "It teaches you how modern real-time voice apps handle interruptions and multitasking. You will understand the architecture behind live AI agents like ChatGPT voice mode.",
+      "project_idea": {
+        "title": "Interruptible Voice Echo",
+        "description": "Build a simple web app using Web Speech APIs where a user can speak into a microphone. Make the app respond with text-to-speech while allowing a stop button to cut off the audio immediately.",
+        "difficulty": "Medium",
+        "time_estimate": "4-6 hours",
+        "no_code_version": "Connect an OpenAI voice node in an n8n workflow to a Telegram bot that sends voice notes back and forth."
+      }
+    },
+    {
+      "id": "2612.12434",
+      "title": "RiboLoop: A parameter-efficient and interpretable RNA foundation Model",
+      "abstract": "RNA language models learn from unlabeled sequences to predict RNA structure, interactions, and function. However, how these different types of biological information emerge during computation remains unclear. Here, we introduce RiboLoop, a family of RNA foundation models that repeatedly apply shared Transformer layers, enabling greater computational depth without additional parameters while allowing representations traceable across successive loops. Across 31 non-coding RNA assays, RiboLoop models ranked first and second overall in zero-shot prediction of mutation effects on RNA activity. The top-ranked RiboLoop model outperformed Evo 2 (40B) using approximately 1/260 as many parameters while maintaining high inference throughput. With identical small predictors trained on each model's frozen representations, RiboLoop predicted secondary structure best on three of four standard test sets, and led in protein-binding prediction (22 data sets), non-coding RNA classification, and splicing-event prediction. Beyond performance, sparse autoencoder analyses identified features associated with RNA function, structure, and molecular interactions. Tracing representations across loops further revealed distinct computational trajectories: RNA function predictions approached final performance within the first few loops, whereas secondary structure predictions improved more gradually. Results establish that RiboLoop is parameter-efficient for RNA property prediction and for investigating how functional and structural information emerges through iterative computation, with potential in drug discovery and therapeutic design.",
+      "authors": [
+        "Jiahao Zhang",
+        "Shiyu Jiang",
+        "Xinyue Xu",
+        "Jiayuan Ding",
+        "Hao Wang",
+        "Mohsen Guizani",
+        "Fakhreddine",
+        "Karray",
+        "Le Song",
+        "Chenglong Li",
+        "Adrian Weller",
+        "Yanjun Li",
+        "Lijie Hu"
+      ],
+      "published": "2026-12-08T03:55:40Z",
+      "url": "https://arxiv.org/abs/2612.12434",
+      "pdf_url": "https://arxiv.org/pdf/2612.12434.pdf",
+      "categories": [
+        "q-bio.BM",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "primary_category": "q-bio.BM",
+      "sources": [
+        "arxiv",
+        "huggingface"
+      ],
+      "huggingface": {
+        "upvotes": 19,
+        "num_comments": 1,
+        "discussion_id": "6b18c198e7297d64182f9ee9"
+      },
+      "matched_topics": [
+        "AI in health"
+      ],
+      "matched_keywords": [
+        "drug discovery"
+      ],
+      "ranking_reason": "It introduces foundation models that predict RNA structure and function using shared Transformer layers.",
+      "explanation": "This paper presents RiboLoop, a small and efficient AI model for studying RNA sequences. It reuses the same internal Transformer layers multiple times to understand complex biology without needing billions of parameters.",
+      "why_it_matters": "It shows you how to design efficient deep learning architectures that save memory. You will see how reusing layers can match the performance of giant models.",
+      "project_idea": {
+        "title": "Recursive Text Loop",
+        "description": "Code a tiny Transformer model in PyTorch that passes a text embedding through the exact same linear layer five times. Measure how the hidden states change at each step.",
+        "difficulty": "Medium",
+        "time_estimate": "4-5 hours",
+        "no_code_version": "Set up a Google Sheets loop using Apps Script to pass a cell value through an AI prompt translation multiple times iteratively."
+      }
+    },
+    {
+      "id": "2612.12287",
+      "title": "DGTune: Dynamic Hierarchical Gradient Aggregation for Multi-Dimensional Tutor Model Optimization",
+      "abstract": "Large language models are increasingly adapted to serve as tutor models that provide guidance to students. Existing tutor model training methods often optimize a single pedagogical objective or provide optimization signals for only a limited subset of pedagogical dimensions, which may enhance the targeted capabilities at the expense of others. To address this problem, we propose DGTune, a tutor model training method that jointly optimizes tutoring ability across multiple pedagogical dimensions. Building on an existing pedagogical taxonomy, DGTune models tutor response quality along multiple interrelated pedagogical dimensions and constructs a separate optimization objective for each dimension. To capture the heterogeneous gradient relationships among these objectives, DGTune further incorporates Dynamic Hierarchical Conflict-Averse Aggregation (DHCA), which dynamically groups gradients according to their similarity and performs intra- and inter-group conflict-aware aggregation. Experiments across multiple datasets demonstrate that DGTune outperforms competing methods on most evaluated pedagogical dimensions.",
+      "authors": [
+        "Zhiwei Zhang",
+        "Jianrong Wang",
+        "Kequan Chen",
+        "Dengcheng Hu",
+        "Jianling Li"
+      ],
+      "published": "2026-12-08T01:23:34Z",
+      "url": "https://arxiv.org/abs/2612.12287",
+      "pdf_url": "https://arxiv.org/pdf/2612.12287.pdf",
+      "categories": [
+        "cs.CL"
+      ],
+      "primary_category": "cs.CL",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "AI in education"
+      ],
+      "matched_keywords": [
+        "tutor",
+        "tutoring",
+        "pedagogical"
+      ],
+      "ranking_reason": "It optimizes tutor models to provide better guidance to students across multiple pedagogical dimensions.",
+      "explanation": "This paper improves AI tutor models by optimizing how they handle multiple teaching goals at once. It fixes the problem where training an AI to be more encouraging might accidentally make it worse at explaining facts.",
+      "why_it_matters": "It introduces you to multi-task optimization and loss balancing in machine learning. You learn how to train models that balance competing objectives.",
+      "project_idea": {
+        "title": "Multi-Goal Prompt Evaluator",
+        "description": "Create a Python script that evaluates a tutor chatbot response against three rules using regular expressions. Combine the scores into a single balanced grade.",
+        "difficulty": "Easy",
+        "time_estimate": "2-3 hours",
+        "no_code_version": "Build a Google Sheet with formulas that grade student answers based on length, keywords, and tone, then average the scores."
+      }
+    },
+    {
+      "id": "2612.13614",
+      "title": "Heimdal: A PII Masking Model That Outperforms OpenAI's Privacy Filter and GLiNER2",
+      "abstract": "We present Bineric Heimdal, a model that masks personal data (PII) in text before it reaches any LLM, and puts the real values back in the answer, in 25 European languages. On REDACT, a third-party benchmark, in its 13 European languages, Heimdal leaves 7.9% of personal-data characters visible, against 12.9% for GLiNER2 and 16.0% for OpenAI privacy-filter, and it is the lowest of all six models we tested in every one of the 13 languages. On every benchmark we used, it leaks less than GLiNER2 and at most half as much as OpenAI privacy-filter, including on Gretel multilingual and on nor-check, a new Norwegian benchmark. It is not best everywhere: bardsai v3 wins on Gretel English, its own training distribution, and all benchmarks are synthetic. We describe a fair evaluation protocol, report paired confidence intervals, and show where Heimdal still loses.",
+      "authors": [
+        "Umair Mehmood Imam"
+      ],
+      "published": "2026-12-08T18:04:59Z",
+      "url": "https://arxiv.org/abs/2612.13614",
+      "pdf_url": "https://arxiv.org/pdf/2612.13614.pdf",
+      "categories": [
+        "cs.CL",
+        "cs.CR"
+      ],
+      "primary_category": "cs.CL",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "Trust and safety"
+      ],
+      "matched_keywords": [
+        "privacy"
+      ],
+      "ranking_reason": "It presents a model that masks personal data in text before it reaches any LLM [large language model, an AI that understands text].",
+      "explanation": "This paper introduces Heimdal, a model that hides personal data like names and phone numbers before sending text to an LLM. After the LLM replies, it puts the real private details safely back into the final answer.",
+      "why_it_matters": "Privacy is a major concern when building real-world AI applications for companies. This teaches you how to protect user data before it touches third-party APIs.",
+      "project_idea": {
+        "title": "Local PII Redactor",
+        "description": "Write a Python script using regex or a small Named Entity Recognition model to find and replace email addresses with tags like [EMAIL]. Send the safe text to an API and restore the emails in the output.",
+        "difficulty": "Easy",
+        "time_estimate": "3-4 hours",
+        "no_code_version": "Use an n8n regex node to scrub phone numbers from incoming form submissions before forwarding the text to OpenAI."
+      }
+    },
+    {
+      "id": "2612.12320",
+      "title": "EconSecBench: Benchmarking the Economic Security of LLM Agents",
+      "abstract": "Agents entrusted with managing business operations are expected to act in the best interests of their companies. Even simple uses of agent capabilities, such as making a purchase, issuing a refund, or making changes to a contract, may have monetary consequences in case of mistakes or manipulation. We introduce EconSecBench, a benchmark of 48 scenarios to test the ability of LLM-based agents to complete economically consequential business requests, both benign and adversarial. We conduct an extensive empirical study evaluating 10 different language models across all scenarios and settings (for a total of 2,880 agent-environment episodes). We find that all ten models incur losses when subject to adversarial business interactions, with loss rates ranging from 5.6% to 74.3%, while nine models incur economic loss even in genuine settings. Together, our results highlight the importance of studying the economic security of business agents as a distinct challenge, involving both failure to successfully accomplish business tasks and falling victim to adversarial business interactions.",
+      "authors": [
+        "Samuele Marro",
+        "Vittorio Rivabella",
+        "Marcello Politi",
+        "Samir Salman",
+        "Davide Crapis",
+        "Federico Bianchi",
+        "Philip Torr"
+      ],
+      "published": "2026-12-08T02:02:54Z",
+      "url": "https://arxiv.org/abs/2612.12320",
+      "pdf_url": "https://arxiv.org/pdf/2612.12320.pdf",
+      "categories": [
+        "cs.AI",
+        "cs.CR",
+        "cs.LG"
+      ],
+      "primary_category": "cs.AI",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "LLM agents for everyday work",
+        "AI for business and money"
+      ],
+      "matched_keywords": [
+        "llm agents",
+        "business",
+        "economic"
+      ],
+      "ranking_reason": "It benchmarks the security and economic consequences of LLM agents managing business operations.",
+      "explanation": "This paper tests how secure business AI agents are when they manage money and contracts. It shows that even smart models make costly mistakes or fall victim to trickery during routine financial tasks.",
+      "why_it_matters": "It highlights the real financial risks of giving AI agents write access to databases or wallets. You will learn why security benchmarks are necessary before deploying enterprise automation.",
+      "project_idea": {
+        "title": "Guardrail Check for Agent Actions",
+        "description": "Write a Python script that acts as a safety filter for a shopping bot. If an agent tries to issue a refund higher than fifty dollars, the script blocks the action and logs a warning.",
+        "difficulty": "Easy",
+        "time_estimate": "2-3 hours",
+        "no_code_version": "Set up an approval workflow in Make where any transaction request over a specific amount triggers a manual approval email instead of running automatically."
+      }
+    }
+  ]
+}
