@@ -1,0 +1,453 @@
+{
+  "date": "2026-12-11",
+  "verified_at": "2026-12-11T00:47:43.456894+00:00",
+  "verifier": "Groq (openai/gpt-oss-120b)",
+  "status": "verified",
+  "papers": [
+    {
+      "id": "2612.15411",
+      "title": "From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail",
+      "abstract": "Large language model (LLM) agents are increasingly used as natural-language interfaces to business data, but the analytics they call are usually predictive rather than interventional. Business questions such as \"which lever should I pull, and by how much?\" cannot be answered reliably from historical correlations: a promotion timed around a holiday can look more effective than it really was. We present a framework that couples causal inference with a conversational agent, so a non-technical user can ask such questions in plain language and receive an answer grounded in estimated cause and effect. An inference layer estimates how an intervention's effect varies across contexts and turns this into a confidence-qualified recommendation, while an agentic layer interprets the question, calls the right analysis, and audits its answers. On a large public retail dataset, two markdown levers each show a significant average effect, but neither survives further testing: one fails a fixed-effects check, and the other is not corroborated by an independent backdoor estimator. The estimated effect is therefore specification-dependent, compounding individual-level heterogeneity. The framework's checks behave largely as intended, separating a genuine effect from a spurious one only where the evidence supports it. Two further results extend beyond this system. First, an evaluation methodology pairing causal refutation with golden-set, ablation, and adversarial testing, reported with null results and bugs intact. Second, LLM-as-judge groundedness scores did not move when two real tool-level bugs were present, showing that a common automated evaluation practice can miss the correctness failures that matter most. This applied contribution offers a reproducible template for moving from descriptive dashboards toward responsible conversational decision support.",
+      "authors": [
+        "Sourish Dey"
+      ],
+      "published": "2026-12-09T18:15:47Z",
+      "url": "https://arxiv.org/abs/2612.15411",
+      "pdf_url": "https://arxiv.org/pdf/2612.15411.pdf",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "primary_category": "cs.LG",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "AI tools for non-programmers",
+        "LLM agents for everyday work",
+        "AI for business and money"
+      ],
+      "matched_keywords": [
+        "non-technical",
+        "agentic",
+        "business"
+      ],
+      "ranking_reason": "This paper connects cause and effect to help everyday users make business decisions from data.",
+      "explanation": "This paper combines cause and effect analysis with an AI chatbot. It helps business users ask data questions and get reliable recommendations instead of just looking at past trends.",
+      "why_it_matters": "It teaches you that AI tools need to think about cause and effect, not just math patterns, to make good decisions.",
+      "project_idea": {
+        "title": "Causal Sales Bot",
+        "description": "Build a simple Python script using an LLM [large language model, an AI that understands text] to check if a sales discount actually caused a spike in revenue. Plot the results using pandas and matplotlib.",
+        "difficulty": "Medium",
+        "time_estimate": "4-5 hours",
+        "no_code_version": "Use Google Sheets to track sales data and connect it to an OpenAI action inside Make to flag if a price drop truly boosted sales."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "This paper connects cause and effect to help everyday users make business decisions from data.",
+          "supported": true,
+          "evidence": "we present a framework that couples causal inference with a conversational agent, so a non-technical user can ask such questions in plain language and receive an answer grounded in estimated cause and effect",
+          "reason": "The abstract states the framework links cause and effect and is intended for everyday (non‑technical) users to make business decisions."
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "This paper combines cause and effect analysis with an AI chatbot.",
+          "supported": true,
+          "evidence": "we present a framework that couples causal inference with a conversational agent",
+          "reason": "The abstract explicitly says the paper combines causal inference (cause‑and‑effect analysis) with a conversational agent (AI chatbot)."
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "It helps business users ask data questions and get reliable recommendations instead of just looking at past trends.",
+          "supported": true,
+          "evidence": "a non-technical user can ask such questions in plain language and receive an answer grounded in estimated cause and effect",
+          "reason": "The abstract indicates the system helps business users ask data questions and get reliable, causally‑based recommendations rather than relying on past trends."
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 3
+    },
+    {
+      "id": "2612.14150",
+      "title": "RadXAI: Evidence-Grounded and Verifiable Reasoning for Medical VLMs Using Radiology Data",
+      "abstract": "Vision Language Models (VLMs) have extensive clinical applications, resulting in an increasing demand for medical VLMs. Despite their promising results, VLMs are susceptible to hallucinations that are clinically dangerous and poorly captured by text generation metrics. Retrieval augmented generation (RAG) helps in reducing hallucinations by incorporating relevant external knowledge during the autoregressive generation process. In this work, we use Visual RAG (VRAG) on the CheXpert Plus corpus with LLaVA 1.5-7B as the backbone, and measure hallucination directly through a controlled probing protocol. This framework takes an X-ray image as input to perform visual question answering (VQA) and medical report generation alongside mitigating hallucinations in the VLMs. LLaVA is first finetuned on frontal chest X-ray images paired with their raw reports, and then trained for VRAG. VQA test pairs are automatically constructed from the radiology reports, and three models are evaluated: a base model, a domain adapted model, and a VRAG finetuned model. All are evaluated under three retrieval conditions: no retrieval, VRAG retrieval, and a random-retrieval control. On CheXpert Plus, V-RAG finetuning with retrieval raises finding level precision from 0.549 to 0.844 and MCC from +0.159 to +0.472, corresponding to a reduction in the hallucination rate from 45.1% to 15.6%; the ordering no-retrieval < random < VRAG holds for both trained models on CheXpert Plus, MIMIC-CXR and IU X-Ray datasets. We found that retrieval relevance with visual grounding drives hallucination reduction. The generated reports are further grounded visually using MAIRA-2, which localizes the image region of each finding so that human evaluators can verify the reports in an interactive application we developed. We further use Reinforcement Learning with Verifiable Reward (RLVR) to reason about when retrieval is worth invoking.",
+      "authors": [
+        "Shahira K. C.",
+        "Abhimanyu Prajapati",
+        "Sai Jagarlamudi",
+        "Sagar Bisht",
+        "Koleti Yashwanth Chowdary",
+        "C. Krishna Mohan"
+      ],
+      "published": "2026-12-09T01:22:26Z",
+      "url": "https://arxiv.org/abs/2612.14150",
+      "pdf_url": "https://arxiv.org/pdf/2612.14150.pdf",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "primary_category": "cs.CV",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "AI in health",
+        "Trust and safety"
+      ],
+      "matched_keywords": [
+        "clinical",
+        "medical",
+        "radiology",
+        "hallucination",
+        "hallucinations"
+      ],
+      "ranking_reason": "This paper shows how to reduce medical AI mistakes using evidence from radiology data.",
+      "explanation": "This paper shows how to make medical AI models look at real X-ray evidence before answering questions. This extra step stops the AI from making up dangerous medical facts.",
+      "why_it_matters": "It shows a practical way to fix AI hallucinations by connecting models to real external data sources.",
+      "project_idea": {
+        "title": "Medical Fact Checker",
+        "description": "Create a Python script that searches a local folder of medical notes before asking an LLM to answer a health question. Compare the answers with and without the notes.",
+        "difficulty": "Easy",
+        "time_estimate": "3-4 hours",
+        "no_code_version": "Set up a custom GPT in ChatGPT, upload a few PDF medical guides to its knowledge base, and test if it stops inventing symptoms."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "This paper shows how to reduce medical AI mistakes using evidence from radiology data.",
+          "supported": true,
+          "evidence": "Retrieval augmented generation (RAG) helps in reducing hallucinations by incorporating relevant external knowledge during the autoregressive generation process",
+          "reason": "The abstract describes using retrieval to reduce hallucinations, i.e., medical AI mistakes, using radiology data."
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "This paper shows how to make medical AI models look at real X-ray evidence before answering questions.",
+          "supported": true,
+          "evidence": "This framework takes an X-ray image as input to perform visual question answering (VQA) and medical report generation alongside mitigating hallucinations in the VLMs",
+          "reason": "The abstract states the model looks at the actual X‑ray image before answering questions."
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "This extra step stops the AI from making up dangerous medical facts.",
+          "supported": true,
+          "evidence": "V‑RAG finetuning with retrieval raises finding level precision ... corresponding to a reduction in the hallucination rate from 45.1% to 15.6%; the ordering no‑retrieval < random < VRAG holds",
+          "reason": "The abstract reports that the extra retrieval step substantially lowers the hallucination (false fact) rate."
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 3
+    },
+    {
+      "id": "2612.14193",
+      "title": "Optimizing Tutor LLMs for Pedagogy While Maintaining Student Engagement",
+      "abstract": "Large language models for education are optimized to follow effective pedagogy: they scaffold student learning and help students evaluate and self-correct their reasoning, without giving direct answers. These tutors are typically trained with supervised learning and reinforcement learning against a simulated student that is an assistant LLM. Such simulated students are always enthusiastic and respond at every turn, unlike real students. As a result, when a student becomes less cooperative, current tutors give away solutions too often and struggle to keep the learner engaged. To address this, we train tutors with reinforcement learning against a user model: an LLM trained to imitate human users, rather than being a helpful assistant. Like real students, it can lose interest and quit the conversation at any time, so the tutor must keep it engaged to teach it anything. We train using a combination of two rewards: an engagement reward to keep the student's attention, and a learning reward to maintain pedagogy. We find that the engagement reward is key to learning, as staying engaged enables longer conversations where learning happens in later turns. Overall, our tutors achieve higher judged learning than prior tutor models while leaking solutions less. We release two open-source tutors, one for easier and one for harder math problems.",
+      "authors": [
+        "Xueyan Li",
+        "Jakub Macina",
+        "Jonas Geiping",
+        "Mrinmaya Sachan"
+      ],
+      "published": "2026-12-09T02:22:30Z",
+      "url": "https://arxiv.org/abs/2612.14193",
+      "pdf_url": "https://arxiv.org/pdf/2612.14193.pdf",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "primary_category": "cs.LG",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "AI in education"
+      ],
+      "matched_keywords": [
+        "education",
+        "tutor",
+        "tutors",
+        "student engagement",
+        "pedagogy"
+      ],
+      "ranking_reason": "This paper looks at how to optimize teaching AI tools to guide students without just giving answers.",
+      "explanation": "This paper looks at how to train tutor AIs to keep students interested without giving away the answers too easily. It uses reinforcement learning [training AI through trial and error with rewards] against simulated students who can lose interest.",
+      "why_it_matters": "It teaches you how to balance keeping a user engaged while still teaching them effectively.",
+      "project_idea": {
+        "title": "Patient Math Tutor",
+        "description": "Write a prompt for an LLM tutor that tells it to ask guiding questions instead of giving direct answers. Test it by writing a script that simulates a lazy student trying to get the answer.",
+        "difficulty": "Easy",
+        "time_estimate": "2-3 hours",
+        "no_code_version": "Build a simple chatbot flow in n8n where the prompt forces the AI to reply with a hint rather than a direct solution when asked for help."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "This paper looks at how to optimize teaching AI tools to guide students without just giving answers.",
+          "supported": true,
+          "evidence": "Large language models for education are optimized to follow effective pedagogy: they scaffold student learning and help students evaluate and self‑correct their reasoning, without giving direct answers",
+          "reason": "The abstract says the work optimizes teaching AIs to guide students while avoiding giving direct answers."
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "This paper looks at how to train tutor AIs to keep students interested without giving away the answers too easily.",
+          "supported": true,
+          "evidence": "We train tutors with reinforcement learning against a user model ... it can lose interest and quit the conversation at any time, so the tutor must keep it engaged to teach it anything",
+          "reason": "The abstract explains training tutors to keep students engaged and not give away solutions too easily."
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "It uses reinforcement learning [training AI through trial and error with rewards] against simulated students who can lose interest.",
+          "supported": true,
+          "evidence": "We train tutors with reinforcement learning against a user model: an LLM trained to imitate human users, rather than being a helpful assistant. Like real students, it can lose interest and quit the conversation at any time",
+          "reason": "The abstract describes using RL against simulated students that can lose interest."
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 3
+    },
+    {
+      "id": "2612.15271",
+      "title": "Cooperation Bench: Tools Are Easy, People Are Hard",
+      "abstract": "An agent can get every tool call right and still fail the job. Large language model (LLM) agents are starting to take on office work for enterprises, such as reading mail, updating records, and drafting documents, yet existing benchmarks mostly grade whether an agent can handle its tools. This work is done with other people, and that is the hard part: asking the colleague who knows, waiting for the one who decides, and telling those who are affected. We introduce Cooperation Bench, a benchmark that grades these three things in tasks where an employee is away and leaves one request behind. The agent takes over the employee's accounts and has to finish the job with live colleagues who take a few minutes to reply and hold information the agent can learn only by asking. The workplace does not stand still, as the clock runs at real speed and new messages arrive while the agent works. Cooperation Bench has 75 tasks, 25 public and 50 private, set in one simulated property-management company with 11 office services and 287 tools. The work is long, with a median of 217 tool calls and up to 2,449 in runs that pass, and 5,557 in the longest run of all. We evaluate twenty-two models from twelve providers over three runs per task, and the best model solves only 38.7% of the tasks reliably. Models fail in three ways: they do not ask, they do not wait, and they do not tell. In 69 of the 75 tasks, not asking is the most common of the three. The two leading models score almost the same and fail differently, with Claude Fable 5.2 mostly not asking and GPT-6.2 Astra mostly not telling. We release the 25 public tasks on Hugging Face at https://huggingface.co/datasets/ScaleAI/cooperation-bench.",
+      "authors": [
+        "Razvan-Gabriel Dumitru",
+        "Tu Trinh",
+        "Edgar Arakelyan",
+        "Kelvin Luu",
+        "Rohit Agarwal",
+        "Andrew Liu",
+        "Isaac Ng",
+        "Mateusz Cikowski",
+        "Revan Aleti",
+        "Renxiong Wang",
+        "Nikhil Thakur",
+        "Kai Hackney",
+        "Alexander Schwartzman",
+        "Judah Engel",
+        "Christina Ba",
+        "Minglai Yang",
+        "Christopher Wang",
+        "Chen Yang",
+        "Guangze Luo",
+        "Soham Dinesh Tiwari",
+        "Vaibhav Shah",
+        "Pablo Paniagua",
+        "Tejas Polakam",
+        "Mark Kejian Shi",
+        "Sunjie Hou",
+        "Mohamed Elfeki",
+        "Andrew Park",
+        "Yuan Xue",
+        "Daniel Yue Zhang"
+      ],
+      "published": "2026-12-09T16:37:57Z",
+      "url": "https://arxiv.org/abs/2612.15271",
+      "pdf_url": "https://arxiv.org/pdf/2612.15271.pdf",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.MA"
+      ],
+      "primary_category": "cs.AI",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "LLM agents for everyday work"
+      ],
+      "matched_keywords": [
+        "workplace",
+        "office work"
+      ],
+      "ranking_reason": "This paper tests how well LLM [large language model, an AI that understands text] agents handle office teamwork with real people.",
+      "explanation": "This paper tests how well AI agents can do office work involving teamwork with real people. It shows that many models fail because they forget to ask colleagues for information or wait for replies.",
+      "why_it_matters": "It highlights that building workplace AI requires managing human communication, not just running code tools.",
+      "project_idea": {
+        "title": "Teamwork Agent Simulator",
+        "description": "Code a multi-agent loop using Python where one agent has to pause its task and email another agent for missing data. Test if it knows how to wait for the reply.",
+        "difficulty": "Medium",
+        "time_estimate": "4-6 hours",
+        "no_code_version": "Create an automated workflow in Make that pauses for human approval in Slack before moving on to the next task step."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "This paper tests how well LLM [large language model, an AI that understands text] agents handle office teamwork with real people.",
+          "supported": true,
+          "evidence": "We introduce Cooperation Bench, a benchmark that grades these three things in tasks where an employee is away and leaves one request behind... the agent takes over the employee's accounts and has to finish the job with live colleagues who take a few minutes to reply",
+          "reason": "The abstract states the benchmark evaluates LLM agents handling office teamwork with real people."
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "This paper tests how well AI agents can do office work involving teamwork with real people.",
+          "supported": true,
+          "evidence": "The agent takes over the employee's accounts and has to finish the job with live colleagues who take a few minutes to reply and hold information the agent can learn only by asking",
+          "reason": "The abstract describes testing AI agents on office work that involves collaboration with real people."
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "It shows that many models fail because they forget to ask colleagues for information or wait for replies.",
+          "supported": true,
+          "evidence": "Models fail in three ways: they do not ask, they do not wait, and they do not tell. In 69 of the 75 tasks, not asking is the most common of the three.",
+          "reason": "The abstract reports that many models fail because they forget to ask colleagues or wait for replies."
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 3
+    },
+    {
+      "id": "2612.15112",
+      "title": "What You Type Is What Leaks: Privacy in Federated Training of GUI Agents",
+      "abstract": "Federated learning is proposed for training GUI agents because users' screens and keystrokes stay on their devices; we ask what the shared model and the server can still read. Across a three-platform federated split with 9 to 99 clients, two vision-language backbones and the logs of 83 real users, we find that GUI agents memorise what users type, not what they see. A typed secret ranks first among 101 candidates in its owner's model in 54 of 54 cases, while the same secret copied from the task, shown on the screen or left in the action history is indistinguishable from one never trained on. One property of gradient training explains this: the push a token receives vanishes as the model comes to predict it, so only output the agent cannot predict from its input is memorised. Federated averaging dilutes this memory for users of the global model, but not for the server, which sees each client's update and, from single-row gradients or a replay of the round, can read inputs as well. Because the tokens at risk are those a public model finds unlikely, a client can find them before training. On the three-platform split, leaving them out of the loss removed all 17 secrets planted ten times from the global model's top five (11-13 undefended) at no step-success cost beyond retraining noise, whereas dropping all typed text costs 15 points on typing steps and record-level DP-SGD at $\\varepsilon = 8$ costs 13 points on one client.",
+      "authors": [
+        "Qijia Chen",
+        "Tianjian Hao",
+        "Yuanbing Ouyang",
+        "Pritom Kumar Das",
+        "Pan Hui",
+        "Giulio Jacucci"
+      ],
+      "published": "2026-12-09T15:06:49Z",
+      "url": "https://arxiv.org/abs/2612.15112",
+      "pdf_url": "https://arxiv.org/pdf/2612.15112.pdf",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "primary_category": "cs.CR",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "AI tools for non-programmers",
+        "Trust and safety"
+      ],
+      "matched_keywords": [
+        "gui",
+        "privacy"
+      ],
+      "ranking_reason": "This paper studies what private user information can leak when training GUI [graphical user interface, like phone apps and buttons] agents.",
+      "explanation": "This paper studies what private user details can leak when training GUI [graphical user interface, like phone apps and buttons] agents across different user devices. It finds that models accidentally memorize things that users type into text boxes.",
+      "why_it_matters": "It reminds you that user data privacy is a huge risk when training AI models on personal devices.",
+      "project_idea": {
+        "title": "Secret Text Redactor",
+        "description": "Write a Python function using regular expressions to scan user input logs and scrub out passwords before saving them for training. Test it against a list of fake secrets.",
+        "difficulty": "Easy",
+        "time_estimate": "2-3 hours",
+        "no_code_version": "Use Google Sheets with a formula or Google Apps Script to automatically hide or replace email addresses and passwords in text columns."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "This paper studies what private user information can leak when training GUI [graphical user interface, like phone apps and buttons] agents.",
+          "supported": true,
+          "evidence": "Federated learning is proposed for training GUI agents because users' screens and keystrokes stay on their devices; we ask what the shared model and the server can still read.",
+          "reason": "The abstract explicitly says the paper studies privacy leakage of user information when training GUI agents."
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "This paper studies what private user details can leak when training GUI [graphical user interface, like phone apps and buttons] agents across different user devices.",
+          "supported": true,
+          "evidence": "Across a three‑platform federated split with 9 to 99 clients, two vision‑language backbones and the logs of 83 real users, we find that GUI agents memorise what users type, not what they see.",
+          "reason": "The abstract mentions evaluation across multiple client devices/platforms, confirming the cross‑device aspect."
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "It finds that models accidentally memorize things that users type into text boxes.",
+          "supported": true,
+          "evidence": "GUI agents memorise what users type, not what they see. A typed secret ranks first among 101 candidates in its owner's model in 54 of 54 cases",
+          "reason": "The abstract reports that models unintentionally memorize typed text."
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 3
+    },
+    {
+      "id": "2612.15333",
+      "title": "Multiplicity Amnesia and Paralysis in LLM Data Agents",
+      "abstract": "LLM agents with SQL access to data warehouses test many subgroup hypotheses and report the most striking. We study two failure modes: unassisted agents lost count of their tests and reported noise (multiplicity amnesia), while some prompted to be rigorous over-corrected and reported almost nothing (multiplicity paralysis). We compare a statistician prompt, stratified statistics, and SignalGuard, a ledger that counts every hypothesis the database evaluates and certifies findings against the correlation-adjusted breadth of the search. In two pre-registered studies (328 sessions, four frontier models) on synthetic credit warehouses with known ground truth, unassisted agents reported spurious subgroups in 18 of 28 null-warehouse sessions, against 0 of 28 for both SignalGuard and a prompted statistician (one-sided Fisher p = 6.2e-8); the statistician recovered 13.9% of planted signals, SignalGuard 55.6%. The safety gap replicated on new seeds (21 vs. 4 of 28; p = 4.6e-6). A statistician with a Benjamini-Hochberg procedure and the same statistics but no ledger was about as safe (6 of 28) and recovered more signals (69.4% vs. 57.2%). A third pre-registered study ran both protocols with two local open-weight models (656 sessions). Unassisted agents reported noise in 111 of 112 null sessions; for the primary model, Gemma 4 31B, SignalGuard reduced this to 4 and 5 of 28. It was safer than a statistician with the same statistics (5 vs. 15 of 28; Holm p = 0.017), though the arms also differ in prompt, and no safer than a prompted statistician under the Study 1 protocol (4 vs. 4 of 28). Amnesia was robust across models and studies; paralysis depended on model and prompt. For the frontier models, most protection came from a procedural prompt with correctly stratified statistics, and the pre-registered tests did not show added value from session-level accounting.",
+      "authors": [
+        "Peter S. Eldridge",
+        "Mateusz Faltyn",
+        "Minh Nguyen"
+      ],
+      "published": "2026-12-09T17:19:37Z",
+      "url": "https://arxiv.org/abs/2612.15333",
+      "pdf_url": "https://arxiv.org/pdf/2612.15333.pdf",
+      "categories": [
+        "cs.AI",
+        "cs.DB"
+      ],
+      "primary_category": "cs.AI",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "LLM agents for everyday work"
+      ],
+      "matched_keywords": [
+        "llm agents"
+      ],
+      "ranking_reason": "This paper examines why data agents sometimes report false patterns or miss findings entirely.",
+      "explanation": "This paper explores why data agents searching through databases often find false patterns or miss real insights completely. It introduces a tracking ledger to count every hypothesis the AI tests so it stays accurate.",
+      "why_it_matters": "It shows how to stop data analysis AIs from hallucinating fake trends when looking at large datasets.",
+      "project_idea": {
+        "title": "Hypothesis Ledger",
+        "description": "Write a Python script that forces an LLM analyzing a CSV file to write down every question it asks the data. Add a counter to check if it tests too many random ideas.",
+        "difficulty": "Medium",
+        "time_estimate": "3-4 hours",
+        "no_code_version": "Build an n8n workflow that logs every prompt sent to an analysis tool into a Google Sheet to track how many queries are run."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "This paper examines why data agents sometimes report false patterns or miss findings entirely.",
+          "supported": true,
+          "evidence": "We study two failure modes: unassisted agents lost count of their tests and reported noise (multiplicity amnesia), while some prompted to be rigorous over‑corrected and reported almost nothing (multiplicity paralysis).",
+          "reason": "The abstract describes why agents may report false patterns (amnesia) or miss findings (paralysis)."
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "This paper explores why data agents searching through databases often find false patterns or miss real insights completely.",
+          "supported": true,
+          "evidence": "We study two failure modes: unassisted agents lost count of their tests and reported noise (multiplicity amnesia), while some prompted to be rigorous over‑corrected and reported almost nothing (multiplicity paralysis).",
+          "reason": "The abstract explains agents often find false patterns or miss real insights."
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "It introduces a tracking ledger to count every hypothesis the AI tests so it stays accurate.",
+          "supported": true,
+          "evidence": "SignalGuard, a ledger that counts every hypothesis the database evaluates and certifies findings against the correlation‑adjusted breadth of the search.",
+          "reason": "The abstract introduces SignalGuard, a tracking ledger for hypotheses."
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 3
+    }
+  ],
+  "left_out": []
+}
