@@ -1,0 +1,253 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T00:48:12.273075+00:00",
+  "providers_used": [
+    "Gemini (gemini-3.5-flash-lite)",
+    "Gemini (gemini-3.5-flash-lite)"
+  ],
+  "status": "draft_unchecked",
+  "papers": [
+    {
+      "id": "2612.16433",
+      "title": "Screenshot or Text Memory for GUI Agents? Public Benchmarks Almost Never Test When Pixels Matter",
+      "abstract": "Public graphical user interface (GUI) agent benchmarks almost never test pixel memory, remembering how a visual item looked once off screen, so scores cannot tell when costly screenshots beat text. A task tests pixel memory only when a visual item cannot be reopened and no text recorded at the time suffices. Auditing 5,152 tasks across 14 benchmarks, we find that every visual item outside MemU-Bench can be reopened; even within MemU-Bench, none of its five unrecoverable visual tasks keeps a pixel advantage over frontier task-blind captions. Still, a published screenshot memory (DualMem) beats captions on AndroTMem. We show this gain reflects trajectory context rather than item pixels, with annotated earlier screens adding nothing over nearby steps. By contrast, on our paired suite of unrecoverable visual items, drawn or photographed, screenshots far outscore optical character recognition (OCR) and unrelated screens, and DualMem's retrieved screenshots overtake captions on visual items. Task-blind captions fail on subtle differences unless frontier models list measurable attributes, and once the source screen shows 12 products, even detailed frontier captions costing more tokens than the screenshot trail it by about 20 points for frontier and open readers alike. The lead over OCR holds for live agents in an Android emulator. Testing pixel memory requires unrecoverable visual items on realistically dense screens, revealed as relevant only off screen, with OCR, attribute-listing caption, and neighbour controls.",
+      "authors": [
+        "Jiaxuan Luo",
+        "Xiangxi Shi",
+        "Yingxin Jia",
+        "Wenqi Zheng",
+        "Yuanyuan Tan",
+        "Fiona Gu"
+      ],
+      "published": "2026-12-10T09:37:13Z",
+      "url": "https://arxiv.org/abs/2612.16433",
+      "pdf_url": "https://arxiv.org/pdf/2612.16433.pdf",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "primary_category": "cs.CV",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "AI tools for non-programmers"
+      ],
+      "matched_keywords": [
+        "gui",
+        "user interface"
+      ],
+      "ranking_reason": "This paper looks at when AI tools need to remember visual pixels instead of just text.",
+      "explanation": "This paper tests when AI agents need to look at actual images of a screen instead of just reading the text on it. It finds that images help most when screens are packed with lots of items and information cannot be recovered once you scroll away.",
+      "why_it_matters": "When you build AI helpers that use computers or phones, you need to know whether to save screenshots or just text. This paper shows screenshots matter when details disappear from view.",
+      "project_idea": {
+        "title": "Smart Screen Watcher",
+        "description": "Write a script that takes screenshots of your desktop every few minutes and extracts text using OCR [optical character recognition, turning images of text into readable words]. Compare how well an LLM [large language model, an AI that understands text] answers questions using just the text versus the actual image.",
+        "difficulty": "Medium",
+        "time_estimate": "3-4 hours",
+        "no_code_version": "Use an automation tool like Make to capture periodic screenshots of a web page and send them to a cloud vision API to extract text into a Google Sheet."
+      }
+    },
+    {
+      "id": "2612.16150",
+      "title": "Heads-Up Agentic Interactions: Opportunities and Challenges",
+      "abstract": "Large language models are moving from question-answering systems toward agents that plan, call tools, and execute tasks over extended periods. Building on recent work that decomposes human-AI collaboration into specification, process, and evaluation alignment, we describe three recurring human actions in delegated work: specifying a goal, monitoring progress, and evaluating output. We refer to this pattern as the Specify-Monitor-Evaluate (S-M-E) cycle. When users coordinate multiple concurrent agents, the cycle creates an intermittent rhythm of attention, with high involvement at the beginning and end of a task and lighter monitoring during autonomous execution. The interaction problem is therefore not only how to control an agent, but how to support repeated specification, monitoring, and evaluation without drawing users away from ongoing physical activity. We argue that optical see-through smart glasses are a promising platform for this problem because they combine persistent availability with situated presentation in the physical world. We identify three research challenges for heads-up agentic interaction: low-friction specification, glanceable but information-rich monitoring, and precise correction.",
+      "authors": [
+        "Shengdong Zhao",
+        "Hai-Ning Liang",
+        "Haiming Liu",
+        "Nuwan Janaka",
+        "Ian Oakley"
+      ],
+      "published": "2026-12-10T05:26:50Z",
+      "url": "https://arxiv.org/abs/2612.16150",
+      "pdf_url": "https://arxiv.org/pdf/2612.16150.pdf",
+      "categories": [
+        "cs.HC",
+        "cs.AI"
+      ],
+      "primary_category": "cs.HC",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "AI tools for non-programmers",
+        "LLM agents for everyday work"
+      ],
+      "matched_keywords": [
+        "human-ai collaboration",
+        "agentic"
+      ],
+      "ranking_reason": "This paper breaks down how humans coordinate goals, track progress, and evaluate AI agents.",
+      "explanation": "This paper looks at how humans manage AI agents by setting goals, checking progress, and evaluating results. It suggests that smart glasses could help people monitor autonomous tasks without staring at screens all day.",
+      "why_it_matters": "As you build multi-step AI agents, you need to figure out how users can keep an eye on them. Understanding this coordination cycle helps you design better user interfaces for AI.",
+      "project_idea": {
+        "title": "Agent Progress Tracker",
+        "description": "Build a simple Python dashboard that lets a user assign a goal to a mock AI agent and view its status updates in real time. Add a notification feature that triggers when the agent finishes or needs human input.",
+        "difficulty": "Easy",
+        "time_estimate": "2-3 hours",
+        "no_code_version": "Set up an n8n workflow that posts task status updates to a Slack channel whenever an AI background job finishes or hits an error."
+      }
+    },
+    {
+      "id": "2612.16282",
+      "title": "Validation of Moremi Asabia Agent on the Ethio-CXR Dataset: A Radiologist-Reviewed Diagnostic Accuracy Study",
+      "abstract": "Chest radiographs guide everyday clinical decisions for heart and lung disease, but timely expert interpretation is difficult to access across most health systems worldwide. Multimodal vision-language models can now generate complete narrative reports, but systems developed predominantly on Western hospital data often misinterpret radiographs from regions with different disease patterns, varied imaging equipment, and high rates of healed tuberculosis. Moremi AI is an African-developed multimodal health AI platform; its Asabia module uses vision-language modeling with structured anatomical verification for radiograph interpretation. In this study, we conducted an independent clinical validation of Moremi Asabia using digital chest radiographs from the multicenter Ethio-CXR dataset (Ethiopia) curated by the Tiru-Rad diagnostics research team. Two senior radiologists evaluated generated narrative reports against ground-truth labels across 19 cardiopulmonary findings, with diagnostic accuracy quantified using 95% Wilson score confidence intervals. In the primary clinical radiologist validation, Moremi Asabia demonstrated strong diagnostic agreement with senior radiologists, achieving a pooled diagnostic concordance of 91.2% (92.0% for Reviewer 1, 90.3% for Reviewer 2). For the critical distinction between normal and abnormal radiographs, the model achieved a binary diagnostic accuracy of 96.0% (95% CI: [93.1%, 97.7%]), clinical sensitivity of 93.9% (95% CI: [88.0%, 97.0%]), specificity of 97.3% (95% CI: [93.8%, 98.8%]), and a positive predictive value of 95.6% (95% CI: [90.1%, 98.1%]). An exploratory analysis on enhanced Asabia Beta achieved a 96.7% detection rate across 300 scans.",
+      "authors": [
+        "Osman Tanko",
+        "Joshua Opare-Boateng",
+        "Kibrom Haftu",
+        "Ewunate Assaye Kassaw",
+        "Messay Gebrekidan",
+        "Darlington Akogo"
+      ],
+      "published": "2026-12-10T07:44:19Z",
+      "url": "https://arxiv.org/abs/2612.16282",
+      "pdf_url": "https://arxiv.org/pdf/2612.16282.pdf",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "primary_category": "cs.CV",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "AI in health"
+      ],
+      "matched_keywords": [
+        "clinical",
+        "hospital"
+      ],
+      "ranking_reason": "This paper shows an AI model that interprets chest x-rays from diverse global regions.",
+      "explanation": "This paper tests an African-built AI model that reads chest x-rays and writes medical reports. It shows the AI matches senior radiologists closely when tested on local hospital data from Ethiopia.",
+      "why_it_matters": "AI models trained only in one region often fail in others due to different disease patterns and equipment. This study proves that health AI can be successfully validated for local populations.",
+      "project_idea": {
+        "title": "Medical Image Tagging Assistant",
+        "description": "Create a web app where users upload a sample medical image and receive a structured template of possible findings. Use a multimodal vision-language model API to populate the template based on the image.",
+        "difficulty": "Easy",
+        "time_estimate": "3-4 hours",
+        "no_code_version": "Build a Google Sheets tracker linked to an AI document parser that organizes uploaded medical report texts into standard diagnostic categories."
+      }
+    },
+    {
+      "id": "2612.16506",
+      "title": "Rubric Decomposition and Text Grounding for Interpretable Educational Free-Text Scoring",
+      "abstract": "Interpretability is of paramount importance when it comes to models deployed for free-text scoring in educational contexts. Previous research has used LLMs as feature extractors to generate rubric-based feature representations that are later used for training more transparent models. This approach, however, lacks the connection between the LLM-generated feature and the student text, and heavily relies on how the evaluation rubric is constructed. We address both issues by making two major contributions. First, we introduce a text-grounding step during the feature extraction process that increases the interpretability of the approach and enhances the pedagogical value of the feedback. Second, we increase its robustness by decomposing rubrics into a set of evidence-based features regardless of how they are initially constructed. We automatically assess the relevance of the extracted features, as well as manually evaluate their correctness for a subsample. Experiments show that LLM-extracted features combined with linguistic features improve the performance of interpretable models on free-text scoring tasks, and that the extracted features are usually correct, though its degree varies per model and task. These results support the use of LLMs while keeping the scoring pipeline interpretable.",
+      "authors": [
+        "Daniel Mora",
+        "Julian F. Lohmann",
+        "Andrea Horbach"
+      ],
+      "published": "2026-12-10T10:31:03Z",
+      "url": "https://arxiv.org/abs/2612.16506",
+      "pdf_url": "https://arxiv.org/pdf/2612.16506.pdf",
+      "categories": [
+        "cs.CL"
+      ],
+      "primary_category": "cs.CL",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "AI in education"
+      ],
+      "matched_keywords": [
+        "educational",
+        "pedagogical"
+      ],
+      "ranking_reason": "This paper improves grading transparency by connecting scoring rubrics directly to student text.",
+      "explanation": "This paper improves how AI grades student writing by linking the scoring rules directly to parts of the student text. This makes the AI feedback clear, transparent, and easy for teachers to trust.",
+      "why_it_matters": "When AI systems make decisions that affect people, users want to know why. Adding text grounding helps you show exactly which sentence triggered a specific score.",
+      "project_idea": {
+        "title": "Rubric Grader with Highlights",
+        "description": "Write a Python script that takes a student essay and a grading rubric, then asks an LLM to return both a score and the exact matching quote from the essay. Display the highlighted quote in a simple web interface.",
+        "difficulty": "Medium",
+        "time_estimate": "4-5 hours",
+        "no_code_version": "Use a spreadsheet with built-in AI prompt columns to evaluate student short answers against a rubric and output matching text snippets."
+      }
+    },
+    {
+      "id": "2612.16213",
+      "title": "Early Hallucination Detection in Small Language Models via Confidence Trajectories",
+      "abstract": "Small Language Models (SLMs) under 7 billion parameters are attractive for low-latency and cost-sensitive applications. However, their tendency towards hallucinations presents itself as a downside. This makes hallucination detection for SLMs important, and because these models usually operate in low-latency settings, detectors must operate under the same constraints. We study whether the model's token-level confidence trajectory can provide a compact signal for detecting factual hallucinations, including before a response is complete. We also present Trajectory of Evolution of Confidence across Tokens (TrajECT), a method that uses a compact feature set, can score partial responses efficiently, and remains competitive with richer hallucination detection methods. TrajECT represents each response as the token-wise evolution of entropy, maximum probability, and entropy change, then scores the sequence with a small recurrent model to predict whether the response contains a factual hallucination. Across closed-book responses from six question-answering datasets, its leave-one-dataset-out area under the receiver operating characteristic curve (AUROC) is competitive with feature-rich white-box hallucination detectors. Across two hallucination failure modes, TrajECT is also a top performer in cross-failure-mode transfer among learned detectors. Because its recurrent encoder is unidirectional, TrajECT updates its score in constant time per generated token. These results identify confidence trajectories as a compact, cross-dataset signal for early factual hallucination detection in small language models.",
+      "authors": [
+        "Mina Mikhael",
+        "Vadim Borisov"
+      ],
+      "published": "2026-12-10T06:36:00Z",
+      "url": "https://arxiv.org/abs/2612.16213",
+      "pdf_url": "https://arxiv.org/pdf/2612.16213.pdf",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "primary_category": "cs.LG",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "Trust and safety"
+      ],
+      "matched_keywords": [
+        "hallucination",
+        "hallucinations"
+      ],
+      "ranking_reason": "This paper detects factual errors in small language models using their token confidence trajectories.",
+      "explanation": "This paper introduces a way to catch factual errors in small language models as they generate text. By watching how confident the model is at each step, it predicts hallucinations before the response finishes.",
+      "why_it_matters": "Small language models are fast and cheap, but they tend to make things up. Detecting errors early saves compute time and prevents users from seeing wrong information.",
+      "project_idea": {
+        "title": "Token Confidence Monitor",
+        "description": "Write a script that calls a local small language model and logs the probability score of each generated token. Plot a graph showing how confidence drops when the model starts hallucinating facts.",
+        "difficulty": "Medium",
+        "time_estimate": "4-5 hours",
+        "no_code_version": "Use an AI API playground that exposes token log probabilities and build a conditional step in an automation tool to flag outputs with low average confidence."
+      }
+    },
+    {
+      "id": "2612.16012",
+      "title": "When Should Voice Assistant Step Back? Exploring Risk-Adaptive AI Voice Assistance with Older Adults in Mobile Banking",
+      "abstract": "Large language models (LLMs) are increasingly shaping voice-based assistance, yet how they should support older adults in consequential mobile-banking transactions remains unclear. While conversational AI may reduce interaction barriers, fluent and proactive assistance can also obscure transaction states and blur the boundary between support and authorization. We conducted a design-probe study with 12 older adults using SafeVoice, an LLM-based voice assistant for mobile banking. Participants completed a simulated transfer, reflected on assistant behavior, and reconfigured preferred assistance through design cards. Analysis revealed tensions between supportive assistance and financial agency, voice convenience and transaction inspectability, and social warmth and professional restraint. Participants expected AI behavior to shift from brief orientation to verification support and greater restraint near final authorization. Based on these findings, we conceptualize this shift as risk-adaptive conduct and provide design considerations for consequential voice assistance. While situated in mobile banking, our insights extend to broader applications of voice-based AI.",
+      "authors": [
+        "Yuxiang Li",
+        "Liang Luo",
+        "Yu Gu",
+        "Fuji Ren"
+      ],
+      "published": "2026-12-10T02:30:33Z",
+      "url": "https://arxiv.org/abs/2612.16012",
+      "pdf_url": "https://arxiv.org/pdf/2612.16012.pdf",
+      "categories": [
+        "cs.HC"
+      ],
+      "primary_category": "cs.HC",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "AI for business and money"
+      ],
+      "matched_keywords": [
+        "financial",
+        "banking"
+      ],
+      "ranking_reason": "This paper explores how voice AI assistants can safely help older adults with mobile banking.",
+      "explanation": "This paper studies how older adults interact with a voice AI assistant for mobile banking. It shows that users want the assistant to be helpful at first, but step back and become more cautious right before money is transferred.",
+      "why_it_matters": "Voice AI is becoming common for sensitive tasks like finance. Designing AI behavior to adapt to the risk level of a task keeps users safe and in control.",
+      "project_idea": {
+        "title": "Risk-Aware Voice Bot Prompt",
+        "description": "Design a chatbot script with two distinct modes: a helpful exploratory mode and a strict confirmation mode for high-risk actions. Test it by simulating a bank transfer where the bot asks for explicit multi-step verification.",
+        "difficulty": "Easy",
+        "time_estimate": "2-3 hours",
+        "no_code_version": "Build a conversational form in a no-code chatbot builder that switches from friendly advice to a strict confirmation checklist when the user enters a money transfer flow."
+      }
+    }
+  ]
+}
