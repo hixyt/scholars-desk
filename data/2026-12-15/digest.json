@@ -1,0 +1,439 @@
+{
+  "date": "2026-12-15",
+  "verified_at": "2026-12-15T00:47:42.594931+00:00",
+  "verifier": "Groq (openai/gpt-oss-120b)",
+  "status": "verified",
+  "papers": [
+    {
+      "id": "2612.18323",
+      "title": "ColorGUI Technical Report: A Robust Real-Device Mobile GUI Agent Built on Model-Harness Co-Evolution",
+      "abstract": "Building reliable mobile GUI agents for real-world deployment requires not only strong model capabilities but also continuous adaptation to evolving application environments and execution requirements. We present ColorGUI, a production-oriented mobile GUI agent system built on the co-evolution of the model and Harness. The Harness coordinates knowledge-conditioned planning, stepwise action generation, and asynchronous memory compression, while automated failure-driven knowledge evolution improves task execution through validated standard operating procedures (SOPs) without updating model parameters. To align training and deployment, we establish a Harness-aware data flywheel that collects real-device trajectories across more than 100 applications and continuously adapts training data to model and Harness updates. Our post-training pipeline combines decision-level offline RL, which optimizes the Operator using more than 150K training samples without additional application execution, with online RL, which jointly optimizes the Operator and Compressor through real-device rollouts on about 1.5K verifiable tasks across real applications and trace-grounded mock apps. To assess real-world capabilities and guide system evolution, we construct a user-oriented internal benchmark of 1,000 manually authored tasks across more than 80 applications, with multi-dimensional evaluation and structured failure analysis. Built on a 27B backbone, ColorGUI achieves success rates of 76.7% on our internal benchmark and 86.32% on the GUI-only split of MobileWorld without SOP assistance, outperforming all compared models and agents on both benchmarks. In a separate evaluation on 206 tasks selected through automated failure detection, SOP guidance improves success rate by 4.85 percentage points. Asynchronous dual-screenshot memory compression reduces mean step latency by 28.4%-50.2% over synchronous execution.",
+      "authors": [
+        "Teng Wang",
+        "Qiqiang Lin",
+        "Hongjiang Chen",
+        "Jinxiang Xia",
+        "Jiamu Zhou",
+        "Xiaoyun Mo",
+        "Junjie Wu",
+        "Jiaye Wang",
+        "Yingyun Cui",
+        "Heyuan Huang",
+        "Jihong Wang",
+        "Xiangmou Qu",
+        "Jiaxin Yin",
+        "Mingzhi Wang",
+        "Jiadeng Huang",
+        "Yin Zhao",
+        "Haoyu Zhang",
+        "Weiwen Liu",
+        "Zhuosheng Zhang",
+        "Weinan Zhang",
+        "Xingyu Lou",
+        "Jun Wang"
+      ],
+      "published": "2026-12-11T10:50:41Z",
+      "url": "https://arxiv.org/abs/2612.18323",
+      "pdf_url": "https://arxiv.org/pdf/2612.18323.pdf",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "primary_category": "cs.AI",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "AI tools for non-programmers"
+      ],
+      "matched_keywords": [
+        "gui"
+      ],
+      "ranking_reason": "",
+      "explanation": "It combines machine learning models with a helper program to plan steps and fix errors without changing the main AI model.",
+      "why_it_matters": "It teaches you how to build robust automation agents that interact with real graphical user interfaces instead of just processing plain text.",
+      "project_idea": {
+        "title": "Simple Phone Clicker",
+        "description": "Write a Python script using Appium to automatically open a calculator app on your phone and press three buttons. Log the success or failure of each click attempt.",
+        "difficulty": "Medium",
+        "time_estimate": "3-4 hours",
+        "no_code_version": "Use an automation tool like Make to trigger a webhook notification whenever a specific mobile task status changes in a Google Sheet."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "This paper builds mobile GUI [graphical user interface, like phone apps and buttons] agents that help regular users navigate real devices smoothly.",
+          "supported": false,
+          "evidence": "Building reliable mobile GUI agents for real-world deployment requires not only strong model capabilities but also continuous adaptation to evolving application environments and execution requirements.",
+          "reason": "Abstract does not mention helping regular users or smooth navigation"
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "The paper introduces ColorGUI, an AI system that acts like a human to control smartphone apps.",
+          "supported": false,
+          "evidence": "We present ColorGUI, a production-oriented mobile GUI agent system built on the co-evolution of the model and Harness.",
+          "reason": "Abstract does not claim the system acts like a human"
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "It combines machine learning models with a helper program to plan steps and fix errors without changing the main AI model.",
+          "supported": true,
+          "evidence": "while automated failure-driven knowledge evolution improves task execution through validated standard operating procedures (SOPs) without updating model parameters.",
+          "reason": "Abstract states the system combines models with a helper (Harness) and fixes errors without changing model parameters"
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 1
+    },
+    {
+      "id": "2612.18915",
+      "title": "Financial Agents in the Wild: Architectures, Evaluation, and Open Challenges",
+      "abstract": "This tutorial provides a structured introduction to agentic systems and a critical overview of recent research on agents in finance. We first introduce the foundations and architectural patterns of modern agentic systems and then examine financial agent architectures, automated research pipelines for quantitative finance, and emerging approaches to benchmarking and live evaluation. The tutorial builds toward an expert panel bringing together researchers and practitioners to discuss open problems in evaluation, reliability, governance, reproducibility, and the appropriate limits of agent autonomy in finance. By connecting recent advances in agentic systems with methodological challenges specific to finance, the tutorial aims to help participants identify promising research questions and pursue new work at the intersection of agents and finance.",
+      "authors": [
+        "Enrico Santus",
+        "Ioana Baldini"
+      ],
+      "published": "2026-12-11T17:51:17Z",
+      "url": "https://arxiv.org/abs/2612.18915",
+      "pdf_url": "https://arxiv.org/pdf/2612.18915.pdf",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "primary_category": "cs.CL",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "LLM agents for everyday work",
+        "AI for business and money"
+      ],
+      "matched_keywords": [
+        "agentic",
+        "finance",
+        "financial"
+      ],
+      "ranking_reason": "",
+      "explanation": "This tutorial explains how agentic systems work in the finance sector.",
+      "why_it_matters": "It gives you a structured overview of how to design multi-agent systems for high-stakes business logic and financial data.",
+      "project_idea": {
+        "title": "Expense Alert Bot",
+        "description": "Build a simple Python script that reads a CSV file of bank transactions and uses an LLM to flag unusual spending. Print out a weekly summary of flagged items.",
+        "difficulty": "Easy",
+        "time_estimate": "2-3 hours",
+        "no_code_version": "Set up an n8n workflow that reads new rows from a Google Sheet, checks if the amount exceeds a threshold, and sends an email alert."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "This tutorial shows how financial agents automate complex tasks and manage money workflows safely.",
+          "supported": false,
+          "evidence": "",
+          "reason": "Abstract does not say the tutorial shows agents automating complex tasks or managing money safely"
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "This tutorial explains how agentic systems work in the finance sector.",
+          "supported": true,
+          "evidence": "We first introduce the foundations and architectural patterns of modern agentic systems and then examine financial agent architectures",
+          "reason": "Abstract states it introduces foundations and patterns of agentic systems in finance"
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "It covers how AI agents automate research pipelines, manage workflows, and handle money safely.",
+          "supported": false,
+          "evidence": "automated research pipelines for quantitative finance",
+          "reason": "Abstract mentions research pipelines but does not claim safe handling of money"
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 1
+    },
+    {
+      "id": "2612.18709",
+      "title": "R3Trace: Inspectable Long-Context Reasoning with Evidence Attribution",
+      "abstract": "AI systems are increasingly able to navigate and reason over vast collections of text to produce grounded answers with supporting evidence. As a result, there is growing interest in using them to support knowledge work in high-stakes domains: physicians can use them to better advise patients, lawyers to build legal arguments for clients, and journalists to report on matters of public interest. Yet, understanding how these systems combine or discard information to arrive at an answer requires considerable technical expertise. In this work, we introduce R3Trace, an AI tool that combines strong reasoning and evidence attribution capabilities over large corpora with an interactive interface that makes the intermediate steps inspectable to non-technical professionals. R3Trace builds on recent advances in context organization with a novel multi-stage evidence attribution pipeline that decomposes attribution into smaller, per-document tasks. We evaluate R3Trace against deep research agents, coding agents, and RAG baselines on a QA benchmark over 1.4M tokens of news articles. Across four Gemma-4 models, R3Trace improves over the strongest baseline by an average of 20% in answer accuracy, 12% in evidence F1, and 28% in evidence recall. Finally, to make our work broadly accessible, we provide R3Trace as a standalone app for both Windows and macOS and release the code under the MIT License.",
+      "authors": [
+        "Michael Theologitis",
+        "Brooke Fisher",
+        "Haemin Choi",
+        "Hoda Ayad",
+        "Dean Light",
+        "Benjamin Newman",
+        "Shuyue Stella Li",
+        "Tanu Mitra",
+        "Dan Suciu",
+        "Yulia Tsvetkov"
+      ],
+      "published": "2026-12-11T15:41:54Z",
+      "url": "https://arxiv.org/abs/2612.18709",
+      "pdf_url": "https://arxiv.org/pdf/2612.18709.pdf",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "primary_category": "cs.CL",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "AI tools for non-programmers",
+        "AI in health"
+      ],
+      "matched_keywords": [
+        "non-technical",
+        "patients"
+      ],
+      "ranking_reason": "",
+      "explanation": "The paper presents R3Trace, an AI tool that reads large amounts of text and clearly points out which specific documents support its answers. It provides an interactive interface so users can inspect intermediate reasoning steps.",
+      "why_it_matters": "It shows how to make text-based AI models more trustworthy and verifiable by linking answers directly to source evidence.",
+      "project_idea": {
+        "title": "Source Citator",
+        "description": "Write a Python script that takes a short article and a query, then uses an LLM to extract the exact sentence used as evidence. Display the matched sentence alongside the answer in a terminal.",
+        "difficulty": "Easy",
+        "time_estimate": "2 hours",
+        "no_code_version": "Use Google Sheets with an AI add-on to generate answers from source text and highlight the matching reference cell."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "This paper uses LLMs [large language models, AIs that understand text] to trace evidence so people can trust answers in high-stakes fields.",
+          "supported": false,
+          "evidence": "",
+          "reason": "Abstract does not claim the purpose is to make people trust answers"
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "The paper presents R3Trace, an AI tool that reads large amounts of text and clearly points out which specific documents support its answers.",
+          "supported": true,
+          "evidence": "we introduce R3Trace, an AI tool that combines strong reasoning and evidence attribution capabilities over large corpora",
+          "reason": "Abstract describes R3Trace as a tool that attributes evidence from large text collections"
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "It provides an interactive interface so users can inspect intermediate reasoning steps.",
+          "supported": true,
+          "evidence": "with an interactive interface that makes the intermediate steps inspectable to non-technical professionals",
+          "reason": "Abstract explicitly mentions an interactive interface for inspecting steps"
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 2
+    },
+    {
+      "id": "2612.18821",
+      "title": "Meeting Learners Where They Are: Competency-Aware LLM Tutoring for Digital Newcomers",
+      "abstract": "Newcomers to digital technology, particularly older adults, stand to benefit from AI assistance as they navigate new devices and services. For newcomers, even formulating a question that appropriately addresses their concerns is far from easy; the questions that they ask can be vague or misdirected, and an adept human assistant may be able to pick up on cues indicating knowledge gaps that need to be addressed before answering the question. In contrast, current AI assistants tend to reply to such questions with a wall of dense, one-size-fits-all text that overwhelms newcomers instead of teaching them. A competent human tutor starts by getting a sense of how comfortable the learner is with technology, then tuning the explanation accordingly. This work explores to what degree an LLM-based assistant can do the same: assess a learner's digital competency based on cues in their queries, and then use that assessment to respond at a level that is appropriate for the user. Our work is grounded in a long-running community library program that gives one-on-one tech help to older adults, and it has three parts. First, we test whether a model can judge digital competency from a single question, and we check that judgment against expert human tutors and the DigComp framework. Second, we build learner personas, rated for consistency by human raters, that capture traits like competency, technology anxiety, and help-seeking, so others can simulate digital-newcomer users. Third, we generate tutoring dialogues that adapt to a learner's competency and compare them to generic ones. We release the annotations, personas, and dialogues so others can build on them, and we report where the model comes close to human judgment and where it falls short, pointing toward tutoring that meets vulnerable learners where they are.",
+      "authors": [
+        "Tagore Rao Kosireddy",
+        "Betsy Lehman",
+        "Evan Lucas",
+        "Kelly S. Steelman",
+        "Leo C. Ureel",
+        "Charles Wallace"
+      ],
+      "published": "2026-12-11T16:57:44Z",
+      "url": "https://arxiv.org/abs/2612.18821",
+      "pdf_url": "https://arxiv.org/pdf/2612.18821.pdf",
+      "categories": [
+        "cs.HC",
+        "cs.AI"
+      ],
+      "primary_category": "cs.HC",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "AI in education"
+      ],
+      "matched_keywords": [
+        "tutor",
+        "tutors",
+        "tutoring"
+      ],
+      "ranking_reason": "",
+      "explanation": "This paper explores how LLMs can detect a user's digital skill level from their questions. It then adapts the AI responses so they are simple and helpful for beginners instead of overwhelming them.",
+      "why_it_matters": "It demonstrates how to build user-aware AI applications that adjust their communication style based on who is asking.",
+      "project_idea": {
+        "title": "Skill-Level Chatbot",
+        "description": "Create a Gradio web app where users type a tech question and select their comfort level. The backend LLM adjusts its tone to be either a beginner tutor or an advanced technical guide.",
+        "difficulty": "Easy",
+        "time_estimate": "3 hours",
+        "no_code_version": "Build a basic chatbot in Voiceflow or a similar no-code builder, adding a branch node that asks for skill level and changes the system prompt accordingly."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "This paper creates competency-aware AI tutors that meet digital newcomers at their exact skill level.",
+          "supported": false,
+          "evidence": "",
+          "reason": "Abstract does not claim the system meets users at their exact skill level"
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "This paper explores how LLMs can detect a user's digital skill level from their questions.",
+          "supported": true,
+          "evidence": "assess a learner's digital competency based on cues in their queries",
+          "reason": "Abstract states the model can judge competency from a single question"
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "It then adapts the AI responses so they are simple and helpful for beginners instead of overwhelming them.",
+          "supported": true,
+          "evidence": "generate tutoring dialogues that adapt to a learner's competency",
+          "reason": "Abstract says responses are adapted to the learner's competency"
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 2
+    },
+    {
+      "id": "2612.18376",
+      "title": "Calibrating the weight of normal and abnormal findings in radiology report evaluation",
+      "abstract": "Automated metrics often weight normal and abnormal findings equally when evaluating generated radiology reports, although omitted or hallucinated abnormalities matter more clinically. Building on the GREEN metric, we introduce OCHRE, which compares generated and reference reports, explains finding-level matches and errors, and scores them using radiologist-calibrated weights that distinguish normal from abnormal findings. The abnormal-finding counts also yield dataset-level precision, recall and F1, providing familiar classification measures. Upweighting abnormal relative to normal findings and excluding errors in normal findings improved agreement with radiologists; adjusting error-type weights gave no further gain. We fine-tuned 18 open-weight models (six families, 270M-8B parameters) and release RadEval-MF, adding 324 radiologist-annotated, text-grounded matched findings to the error-annotated RadEval dataset. OCHRE exceeded GREEN on three radiologist benchmarks (accuracy 0.70 against 0.62; correlations 0.65 against 0.59, 0.49 against 0.39), including one with mainly non-chest reports. Both the new evaluator and revised scoring improved agreement with radiologists.",
+      "authors": [
+        "Lukas Buess",
+        "Tri-Thien Nguyen",
+        "Hannah Marie Schuster",
+        "Paula Andrea Perez-Toro",
+        "Tomas Arias-Vergara",
+        "Andreas Maier"
+      ],
+      "published": "2026-12-11T11:40:45Z",
+      "url": "https://arxiv.org/abs/2612.18376",
+      "pdf_url": "https://arxiv.org/pdf/2612.18376.pdf",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "primary_category": "cs.CL",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "AI in health"
+      ],
+      "matched_keywords": [
+        "radiology"
+      ],
+      "ranking_reason": "This paper evaluates medical AI reports by properly weighing normal and abnormal findings for patient care.",
+      "explanation": "The paper introduces OCHRE, a metric for evaluating AI-generated radiology reports. It places higher importance on catching abnormal medical findings than normal ones.",
+      "why_it_matters": "It highlights how domain-specific evaluation metrics must weigh errors differently depending on real-world consequences.",
+      "project_idea": {
+        "title": "Weighted Error Scorer",
+        "description": "Write a Python script that compares a reference medical note with an AI-generated note. Give higher penalty scores for missing abnormal keywords compared to missing normal keywords.",
+        "difficulty": "Easy",
+        "time_estimate": "2-3 hours",
+        "no_code_version": "Use Google Sheets formulas to calculate a weighted accuracy score by multiplying missing critical keywords by a higher penalty factor."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "This paper evaluates medical AI reports by properly weighing normal and abnormal findings for patient care.",
+          "supported": true,
+          "evidence": "Building on the GREEN metric, we introduce OCHRE, which ... scores them using radiologist-calibrated weights that distinguish normal from abnormal findings.",
+          "reason": "Abstract describes weighting normal and abnormal findings for evaluation"
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "The paper introduces OCHRE, a metric for evaluating AI-generated radiology reports.",
+          "supported": true,
+          "evidence": "we introduce OCHRE, which compares generated and reference reports, explains finding-level matches and errors, and scores them using radiologist-calibrated weights",
+          "reason": "Abstract explicitly introduces OCHRE as a metric for evaluating reports"
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "It places higher importance on catching abnormal medical findings than normal ones.",
+          "supported": true,
+          "evidence": "Upweighting abnormal relative to normal findings",
+          "reason": "Abstract states abnormal findings are given higher importance"
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 3
+    },
+    {
+      "id": "2612.18611",
+      "title": "No Words Needed: Automated Semantic Prompt Injection via Text-Free Images",
+      "abstract": "Input guardrails for multimodal large language models (MLLMs) mostly look for harmful intent that is written: in the prompt, in text rendered into an image, or in a caption derived from it. We study what happens when the intent is depicted instead. Semantic Prompt Injection (SPI), an automated black-box attack, draws a malicious coding objective as a text-free procedural diagram of icons and arrows and sends it with an empty text prompt. Unguarded, SPI is weak. On 24 HarmBench cyber-intrusion behaviors and six commercial MLLMs, it succeeds on 11.1% of behavior--victim pairs in our archived run, and all 16 of these successes pass execution tests. Over three replications at a 30-query budget, it reaches 10.6%, several times below text jailbreaks, mostly because the victims misread the diagrams. However, attack success rate (ASR) alone misranks attacks once a guard is deployed, since an attacker needs success and evasion on the same input. We therefore measure \\emph{guarded} success per input. On HarmBench and RMCBench, TAP falls from 74% to 17% behind WildGuard and to 10% behind a layered guard stack, whereas SPI keeps 28% behind both. Behind the layered stack, this is the most of all seven attacks we test; behind WildGuard alone, FC-Attack keeps a similar 28%, and behind Llama Guard 4 alone, TAP keeps 41%. SPI evades not because its payload is hidden, but because most of the tested small guards do not read depicted intent. WildGuard and Llama Guard 4 pass 99.8% and 99.1% of SPI inputs, yet they also pass every style-matched benign diagram and every diagram with overt harm icons, so their detection advantages stay below one point. Victims prompted as moderators catch the most, about a fifth of SPI inputs.",
+      "authors": [
+        "Chih Yang",
+        "Jia-Hong Wang",
+        "Jiahao Peng",
+        "Yu-Lin Tsai",
+        "Chia-Mu Yu"
+      ],
+      "published": "2026-12-11T14:47:25Z",
+      "url": "https://arxiv.org/abs/2612.18611",
+      "pdf_url": "https://arxiv.org/pdf/2612.18611.pdf",
+      "categories": [
+        "cs.CR",
+        "cs.ET",
+        "cs.LG"
+      ],
+      "primary_category": "cs.CR",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "Trust and safety"
+      ],
+      "matched_keywords": [
+        "jailbreaks",
+        "prompt injection"
+      ],
+      "ranking_reason": "This paper shows how text-free images can bypass AI safety guardrails, highlighting security risks.",
+      "explanation": "This paper investigates Semantic Prompt Injection, where attackers bypass AI safety filters by drawing malicious instructions as icons and diagrams instead of writing them out in words.",
+      "why_it_matters": "It opens your eyes to multimodal security vulnerabilities where images can trick AI safety guardrails just as easily as text.",
+      "project_idea": {
+        "title": "Image Safety Tester",
+        "description": "Write a Python script that sends a set of test images containing simple drawn shapes to a vision LLM API. Log whether the model follows the visual instruction or refuses it.",
+        "difficulty": "Medium",
+        "time_estimate": "3-4 hours",
+        "no_code_version": "Create an n8n workflow that loops through a folder of test images, sends them to a vision model, and records whether the output contains specific blocked keywords."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "This paper shows how text-free images can bypass AI safety guardrails, highlighting security risks.",
+          "supported": true,
+          "evidence": "Semantic Prompt Injection (SPI), an automated black-box attack, draws a malicious coding objective as a text-free procedural diagram of icons and arrows and sends it with an empty text prompt.",
+          "reason": "Abstract shows text‑free images can bypass guardrails"
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "This paper investigates Semantic Prompt Injection, where attackers bypass AI safety filters by drawing malicious instructions as icons and diagrams instead of writing them out in words.",
+          "supported": true,
+          "evidence": "Semantic Prompt Injection (SPI), an automated black-box attack, draws a malicious coding objective as a text‑free procedural diagram of icons and arrows and sends it with an empty text prompt.",
+          "reason": "Abstract describes SPI as using diagrams instead of written words to bypass filters"
+        }
+      ],
+      "claims_checked": 2,
+      "claims_supported": 2
+    }
+  ],
+  "left_out": []
+}
