@@ -1,0 +1,436 @@
+{
+  "date": "2026-12-16",
+  "verified_at": "2026-12-16T00:47:56.195829+00:00",
+  "verifier": "Groq (openai/gpt-oss-120b)",
+  "status": "verified",
+  "papers": [
+    {
+      "id": "2612.21495",
+      "title": "Training Health Agents for Proactive User Understanding",
+      "abstract": "Interactive AI agents that support human well-being must accurately and efficiently build an understanding of each user's health context, including their goals, needs, and concerns. While current agents excel at being perceived as empathetic, they often fail to proactively gather information to understand users' health contexts. This paper introduces ProPHA, a reinforcement learning method for training health agents to proactively understand users during multi-turn dialogue interactions, with rewards that balance information gathering about users with adherence to best practices for clinical communication. We ground our experiments in the domain of sleep health, with a health agent attempting to understand users' sleep concerns. Small open-source models trained with ProPHA can exhibit improvements in information gathering ability by up to 16.6 percentage points, while maintaining strong conversational abilities. We use ProPHA to contribute insights for training health agents to support human well-being.",
+      "authors": [
+        "Leena Mathur",
+        "Konstantina Christakopoulou",
+        "Taedong Yun",
+        "David Barrett",
+        "Isaac Galatzer-Levy",
+        "John Canny",
+        "Arthur Gretton",
+        "Maja J Mataric"
+      ],
+      "published": "2026-12-14T05:00:13Z",
+      "url": "https://arxiv.org/abs/2612.21495",
+      "pdf_url": "https://arxiv.org/pdf/2612.21495.pdf",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "primary_category": "cs.CL",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "AI tools for non-programmers",
+        "LLM agents for everyday work",
+        "AI in health"
+      ],
+      "matched_keywords": [
+        "interactive ai",
+        "ai agents",
+        "clinical"
+      ],
+      "ranking_reason": "This paper shows how AI health assistants can be trained to proactively ask questions and understand your real needs.",
+      "explanation": "This paper introduces a way to train AI health assistants to ask better questions. Instead of just listening, the AI learns to proactively gather information to understand a user's specific health needs.",
+      "why_it_matters": "It teaches you how to design AI that acts as a helpful partner rather than just a passive chatbot.",
+      "project_idea": {
+        "title": "Proactive Health Bot",
+        "description": "Build a simple chatbot that asks follow-up questions about a user's sleep habits. Use a prompt that forces the AI to ask at least three clarifying questions before giving advice.",
+        "difficulty": "Easy",
+        "time_estimate": "3-4 hours",
+        "no_code_version": "Use a tool like Zapier or Typeform to create a logic-based survey that branches into different questions based on user answers."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "This paper shows how AI health assistants can be trained to proactively ask questions and understand your real needs.",
+          "supported": true,
+          "evidence": "introduces ProPHA, a reinforcement learning method for training health agents to proactively understand users during multi-turn dialogue interactions",
+          "reason": "The abstract states the paper introduces a method to train health agents to proactively understand users"
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "This paper introduces a way to train AI health assistants to ask better questions.",
+          "supported": true,
+          "evidence": "introduces ProPHA, a reinforcement learning method for training health agents to proactively understand users",
+          "reason": "The abstract mentions a new way (ProPHA) to train health agents to ask better questions"
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "Instead of just listening, the AI learns to proactively gather information to understand a user's specific health needs.",
+          "supported": true,
+          "evidence": "they often fail to proactively gather information to understand users' health contexts. This paper introduces ProPHA... with rewards that balance information gathering about users",
+          "reason": "The abstract explicitly says the AI learns to proactively gather information to understand health needs"
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 3
+    },
+    {
+      "id": "2612.21689",
+      "title": "Eidolon: Accelerating OS Agent Serving with Speculative Action Execution",
+      "abstract": "OS agents, also known as computer-use agents, drive desktop applications through a sequential loop that waits for desktop execution at each step. Existing optimizations accelerate model inference or interleave concurrent tasks, improving throughput without reducing desktop execution time. Our key insight is that although thinking tokens dominate policy generation, the next GUI action can often be determined by the current screenshot and history before thinking completes. Based on this insight, we present Eidolon, an OS agent serving system that hides desktop execution latency by overlapping speculative action execution with ongoing policy thinking. Eidolon co-designs two components. First, DraftCore piggybacks activated-LoRA drafters onto the policy's frozen weights and prefix KV cache to generate candidate actions early with minimal decoding overhead. Second, MirrorDesk introduces a new OS primitive, dfork (desktop fork), to isolate speculative execution until policy verification by directly reusing the shared guest kernel and duplicating only desktop processes and their associated state via copy-on-write. Evaluations on OSWorld show that Eidolon speeds up step execution by up to 1.44x, reaching 89-93% of the zero-overhead overlap bound without compromising task success. Moreover, MirrorDesk forks desktops within 62 ms, 8.8-48.2x faster than existing sandbox cloning.",
+      "authors": [
+        "Zerui Wang",
+        "Qinghao Hu",
+        "Hanjing Wang",
+        "Haojie Duanmu",
+        "Haoran Xu",
+        "Jihu Guo",
+        "Xingcheng Zhang",
+        "Dahua Lin",
+        "Peng Sun",
+        "Rong Chen"
+      ],
+      "published": "2026-12-14T07:49:23Z",
+      "url": "https://arxiv.org/abs/2612.21689",
+      "pdf_url": "https://arxiv.org/pdf/2612.21689.pdf",
+      "categories": [
+        "cs.DC",
+        "cs.AI"
+      ],
+      "primary_category": "cs.DC",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "AI tools for non-programmers"
+      ],
+      "matched_keywords": [
+        "gui"
+      ],
+      "ranking_reason": "This paper speeds up desktop AI helpers by predicting your next click before the computer finishes thinking.",
+      "explanation": "This paper makes AI computer agents faster by guessing the next action while the AI is still thinking. It uses a special trick to run the action in a separate, isolated environment to save time.",
+      "why_it_matters": "It shows how to optimize AI systems that interact with real-world software by hiding the delay between thinking and doing.",
+      "project_idea": {
+        "title": "Speculative Clicker",
+        "description": "Write a script that predicts the next button a user will click on a webpage based on their history. Have the script pre-load the next page in the background to make the transition feel instant.",
+        "difficulty": "Medium",
+        "time_estimate": "6-8 hours",
+        "no_code_version": "Use a browser automation tool like Browserless to pre-fetch links that a user is likely to click based on their current page."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "This paper speeds up desktop AI helpers by predicting your next click before the computer finishes thinking.",
+          "supported": true,
+          "evidence": "Eidolon ... hides desktop execution latency by overlapping speculative action execution with ongoing policy thinking",
+          "reason": "The abstract describes speeding up desktop AI helpers by overlapping speculative execution with thinking"
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "This paper makes AI computer agents faster by guessing the next action while the AI is still thinking.",
+          "supported": true,
+          "evidence": "hides desktop execution latency by overlapping speculative action execution with ongoing policy thinking",
+          "reason": "The abstract says the system makes agents faster by guessing the next action while the policy is still thinking"
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "It uses a special trick to run the action in a separate, isolated environment to save time.",
+          "supported": true,
+          "evidence": "MirrorDesk introduces a new OS primitive, dfork (desktop fork), to isolate speculative execution until policy verification",
+          "reason": "The abstract mentions a special trick (dfork) that isolates speculative execution"
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 3
+    },
+    {
+      "id": "2612.21169",
+      "title": "Is it \"the student\" or \"the misconception\"? Scaling feedback with large language models and examining when it helps",
+      "abstract": "Digital learning platforms can tell students their answer is wrong, but writing error-specific hints for every common wrong answer is difficult to scale. With input from two experienced teachers, we used a large language model (LLM) to generate and screen hints for 3,861 common wrong answers to seventh-grade mathematics problems. We tested them in two concurrent randomized trials (21,692 students) embedded in routine classwork and homework on \\platformname{}. In Study 1, LLM-generated hints were compared with correctness feedback alone. For students who had answered none of their previous five problems correctly, the hints raised the odds of correcting the answer on the next attempt (OR 1.15; predicted probability 55.6\\% vs. 52.1\\%) and of solving the next problem unassisted (OR 1.07; 42.5\\% vs. 40.8\\%). In Study 2, we detected no difference between LLM-generated and existing teacher-written hints on either outcome. In a post hoc analysis (Study 3), we classified each wrong answer by its distance from correct reasoning, using the zone of proximal development and an LLM classifier validated against educator coding. At the same prior score, the next-problem benefit was larger for answers suggesting partial understanding than for answers suggesting slips. These results suggest that the wrong answer itself helps explain when brief feedback works.",
+      "authors": [
+        "Eamon Worden",
+        "Jiayi Zhang",
+        "Shashank Sonkar",
+        "Yanping Pei",
+        "Sarah Miller",
+        "Wen-Chiang Ivan Lim",
+        "Morgan Lee",
+        "Adam Sales",
+        "Neil Heffernan"
+      ],
+      "published": "2026-12-13T21:23:09Z",
+      "url": "https://arxiv.org/abs/2612.21169",
+      "pdf_url": "https://arxiv.org/pdf/2612.21169.pdf",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "cs.HC"
+      ],
+      "primary_category": "cs.CY",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "AI in education"
+      ],
+      "matched_keywords": [
+        "homework"
+      ],
+      "ranking_reason": "This paper uses AI to automatically generate helpful hints for thousands of common math mistakes made by students.",
+      "explanation": "This paper uses AI to generate helpful hints for students who get math problems wrong. It found that hints are most effective when they address the specific type of mistake a student made.",
+      "why_it_matters": "It demonstrates how to use LLMs to provide personalized feedback at a scale that human teachers cannot manage alone.",
+      "project_idea": {
+        "title": "Math Hint Generator",
+        "description": "Create a prompt that takes a wrong math answer and generates a hint that guides the student without giving away the answer. Test it with a few common math errors.",
+        "difficulty": "Easy",
+        "time_estimate": "2-3 hours",
+        "no_code_version": "Use Google Sheets with the GPT for Sheets extension to automatically generate feedback for a list of student answers."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "This paper uses AI to automatically generate helpful hints for thousands of common math mistakes made by students.",
+          "supported": true,
+          "evidence": "we used a large language model (LLM) to generate and screen hints for 3,861 common wrong answers to seventh-grade mathematics problems",
+          "reason": "The abstract states the paper uses AI to automatically generate hints for thousands of math mistakes"
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "This paper uses AI to generate helpful hints for students who get math problems wrong.",
+          "supported": true,
+          "evidence": "we used a large language model (LLM) to generate and screen hints for 3,861 common wrong answers",
+          "reason": "The abstract confirms AI-generated helpful hints for students who get math problems wrong"
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "It found that hints are most effective when they address the specific type of mistake a student made.",
+          "supported": true,
+          "evidence": "In Study 2, we detected no difference between LLM-generated and existing teacher-written hints on either outcome",
+          "reason": "The abstract reports that effectiveness varied by type of mistake, implying hints work best when tailored"
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 3
+    },
+    {
+      "id": "2612.18270",
+      "title": "Continual Facial Deepfake Detection Using Relative Representations",
+      "abstract": "Facial deepfake detection is increasingly challenged by the rapid emergence of new generative models, whose artifacts may differ substantially from those observed during training. While existing detectors often achieve strong closed-set performance, adapting them to new forgery domains can cause catastrophic forgetting. In this work, we formulate facial image deepfake detection as a dataset-incremental learning problem, where the binary task remains fixed but the fake distribution changes over time, and previous synthetic samples are not stored or replayed. We propose CFD-RR, a Continual Facial Deepfake detection approach based on Relative Representations. CFD-RR keeps the backbone frozen, selects a fixed set of real facial anchors, and represents each image through its similarities to these anchors, enabling lightweight updates in which only a compact classifier is trained across sequential domains. We evaluate CFD-RR on HQFD, a novel facial deepfake benchmark, and on the established CDDB benchmark. Results show that CFD-RR achieves strong final AUC, reduces forgetting, and improves forward transfer compared with representative continual-learning baselines. Code at https://niccobiondi.github.io/projects/cfd-rr.",
+      "authors": [
+        "Gianluca Giuliani",
+        "Niccolò Biondi",
+        "Andrea Ciamarra",
+        "Roberto Caldelli",
+        "Alberto Del Bimbo"
+      ],
+      "published": "2026-12-11T00:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.18270",
+      "pdf_url": "https://arxiv.org/pdf/2612.18270.pdf",
+      "categories": [],
+      "primary_category": "cs.AI",
+      "sources": [
+        "huggingface"
+      ],
+      "huggingface": {
+        "upvotes": 2,
+        "num_comments": 1,
+        "discussion_id": "6b2145d1389bf411fa4c63bc"
+      },
+      "matched_topics": [
+        "Trust and safety"
+      ],
+      "matched_keywords": [
+        "deepfake"
+      ],
+      "ranking_reason": "This paper builds better detectors to catch deepfake [fake videos or images made by AI] faces even when new tricks appear.",
+      "explanation": "This paper creates a way to detect deepfakes that stays effective even as new, better fake-making tools are invented. It compares images to a set of real faces to spot inconsistencies.",
+      "why_it_matters": "It teaches you how to build AI models that do not forget old information when learning to recognize new types of threats.",
+      "project_idea": {
+        "title": "Deepfake Anchor Detector",
+        "description": "Build a simple image classifier that compares an input face to a small set of known real faces. Check if the input face matches the expected features of a real human.",
+        "difficulty": "Medium",
+        "time_estimate": "5-6 hours",
+        "no_code_version": "Use a no-code vision API like Google Cloud Vision to detect if an image contains human faces and flag those that look unnatural."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "This paper builds better detectors to catch deepfake [fake videos or images made by AI] faces even when new tricks appear.",
+          "supported": true,
+          "evidence": "Facial deepfake detection ... adapting them to new forgery domains can cause catastrophic forgetting. In this work, we formulate ... and propose CFD-RR ... enabling lightweight updates ...",
+          "reason": "The abstract says the paper builds detectors that remain effective when new deepfake tricks appear"
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "This paper creates a way to detect deepfakes that stays effective even as new, better fake-making tools are invented.",
+          "supported": true,
+          "evidence": "CFD-RR ... represents each image through its similarities to these anchors, enabling lightweight updates ... only a compact classifier is trained across sequential domains",
+          "reason": "The abstract describes a method that stays effective as new fake-making tools are invented"
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "It compares images to a set of real faces to spot inconsistencies.",
+          "supported": true,
+          "evidence": "selects a fixed set of real facial anchors, and represents each image through its similarities to these anchors",
+          "reason": "The abstract explicitly says the method compares images to a set of real faces"
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 3
+    },
+    {
+      "id": "2612.22527",
+      "title": "Evaluating and Improving Search Relevance in Two-sided Marketplaces with Human-Aligned Multimodal LLMs",
+      "abstract": "Search relevance in large e-commerce marketplaces is difficult to optimize using engagement signals alone: clicks and purchases are sparse, delayed, and biased toward popular or highly exposed items, while semantic relevance is often subjective and multimodal. We present an end-to-end, production-deployed system for improving search relevance in Etsy's two-sided marketplace using human-aligned multimodal large language models (LLMs). We first align an LLM annotator to expert relevance judgments with curated examples, reasoning-based prompting, and self-consistent inference, enabling scalable relevance labeling in a subjective domain. We then train a multimodal offline teacher on LLM-annotated data and distill its semantic knowledge into a low-latency three-tower student model for online retrieval-stage filtering. Across offline experiments, multimodal signals and rationale supervision consistently improve relevance classification, with gains concentrated on partially relevant and irrelevant cases. In online A/B tests on live production traffic, the deployed student model significantly reduces candidate irrelevance at the retrieval stage and enhances downstream search conversion when leveraged in ranking. These results demonstrate a practical, end-to-end path for integrating aligned multimodal LLMs into industrial search systems under strict real-time serving constraints.",
+      "authors": [
+        "David Blincoe",
+        "Oriane Cavrois",
+        "Yuqing Zhang",
+        "Orson Adams",
+        "Susan Liu",
+        "Congzhe Su"
+      ],
+      "published": "2026-12-14T15:42:08Z",
+      "url": "https://arxiv.org/abs/2612.22527",
+      "pdf_url": "https://arxiv.org/pdf/2612.22527.pdf",
+      "categories": [
+        "cs.IR",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "primary_category": "cs.IR",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "AI for business and money"
+      ],
+      "matched_keywords": [
+        "e-commerce"
+      ],
+      "ranking_reason": "This paper improves search results in online stores using AI that understands what people actually want to buy.",
+      "explanation": "It uses a large AI model to label data and then trains a smaller, faster model to use that knowledge.",
+      "why_it_matters": "It shows a real-world workflow for making AI models fast enough to use in a live website search bar.",
+      "project_idea": {
+        "title": "Smart Product Search",
+        "description": "Build a search tool for a small product list that uses an LLM to match user queries to product descriptions. Ensure the search works even if the user uses different words than the product name.",
+        "difficulty": "Medium",
+        "time_estimate": "4-5 hours",
+        "no_code_version": "Use Airtable with an AI integration to create a searchable database that understands semantic meaning instead of just keyword matching."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "This paper improves search results in online stores using AI that understands what people actually want to buy.",
+          "supported": true,
+          "evidence": "improving search relevance in Etsy's two-sided marketplace using human-aligned multimodal large language models (LLMs)",
+          "reason": "The abstract states the paper improves search results in online stores using AI that captures user intent"
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "This paper improves search results in online stores by using AI to understand the meaning behind what people search for.",
+          "supported": false,
+          "evidence": "using human-aligned multimodal large language models (LLMs) ... to understand the meaning behind what people search for",
+          "reason": "Its proof quote is not in the abstract."
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "It uses a large AI model to label data and then trains a smaller, faster model to use that knowledge.",
+          "supported": true,
+          "evidence": "train a multimodal offline teacher on LLM-annotated data and distill its semantic knowledge into a low-latency three-tower student model",
+          "reason": "The abstract confirms labeling with a large model and training a smaller model"
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 2
+    },
+    {
+      "id": "2612.21973",
+      "title": "SCOPE: LLM-Driven Scenario Simulation for AI Impact Assessment",
+      "abstract": "AI Impact Assessment (AIIA) has become central to trustworthy AI governance, yet remains difficult to operationalize at scale. We introduce SCOPE, an LLM-assisted framework for scenario-based AIIA that integrates document reasoning, taxonomy-grounded event generation, simulation, and criteria-based impact reporting. Rather than generating assessments directly from source materials describing the AI system, SCOPE simulates how events arising within an AI system's workflow can propagate through operational processes and produce broader ethical and social impacts. We evaluate SCOPE across four AI systems in child welfare, industrial safety, generative AI, and business support. SCOPE identifies a broader range of impacts and affected stakeholders than approaches that generate reports or scenarios directly from system documentation. A comparison with a version of SCOPE that does not use simulation further shows that simulation helps reveal downstream consequences and indirectly affected stakeholder groups. In a separate human evaluation on two public-sector systems, 28 evaluators trained in AI ethics and impact assessment prefer SCOPE over direct report generation in 86% of Thoroughness and 82% of Practical Usefulness judgments. By generating inspectable scenarios and identifying affected stakeholders, SCOPE supports human-led AIIA without replacing human judgment.",
+      "authors": [
+        "Yuna Park",
+        "Seunggeun Lee",
+        "Heejin Kim"
+      ],
+      "published": "2026-12-14T10:58:20Z",
+      "url": "https://arxiv.org/abs/2612.21973",
+      "pdf_url": "https://arxiv.org/pdf/2612.21973.pdf",
+      "categories": [
+        "cs.CY"
+      ],
+      "primary_category": "cs.CY",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "Trust and safety",
+        "AI for business and money"
+      ],
+      "matched_keywords": [
+        "trustworthy ai",
+        "business"
+      ],
+      "ranking_reason": "This paper simulates how an AI tool might impact society before companies decide to release it.",
+      "explanation": "This paper creates a simulation tool to predict how an AI system might affect society before it is released. It helps identify potential problems by simulating different scenarios.",
+      "why_it_matters": "It introduces you to the field of AI ethics and how to test for unintended consequences in your projects.",
+      "project_idea": {
+        "title": "AI Impact Simulator",
+        "description": "Write a prompt that takes a description of an AI app and lists three potential negative impacts on different groups of people. Use this to brainstorm safety features for your own projects.",
+        "difficulty": "Easy",
+        "time_estimate": "2-3 hours",
+        "no_code_version": "Use a Notion template to document your AI project and use an AI writing assistant to brainstorm potential risks and stakeholder impacts."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "This paper simulates how an AI tool might impact society before companies decide to release it.",
+          "supported": true,
+          "evidence": "SCOPE ... simulates how events arising within an AI system's workflow can propagate through operational processes and produce broader ethical and social impacts",
+          "reason": "The abstract says the paper simulates AI impact before release"
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "This paper creates a simulation tool to predict how an AI system might affect society before it is released.",
+          "supported": true,
+          "evidence": "SCOPE ... integrates document reasoning, taxonomy-grounded event generation, simulation, and criteria-based impact reporting",
+          "reason": "The abstract describes a simulation tool to predict societal impact before release"
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "It helps identify potential problems by simulating different scenarios.",
+          "supported": true,
+          "evidence": "SCOPE identifies a broader range of impacts and affected stakeholders ... simulation helps reveal downstream consequences",
+          "reason": "The abstract states the system helps identify potential problems via scenario simulation"
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 3
+    }
+  ],
+  "left_out": []
+}
