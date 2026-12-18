@@ -1,0 +1,425 @@
+{
+  "date": "2026-12-18",
+  "verified_at": "2026-12-18T00:48:09.021001+00:00",
+  "verifier": "Groq (openai/gpt-oss-120b)",
+  "status": "verified",
+  "papers": [
+    {
+      "id": "2612.26032",
+      "title": "BlinkAgent: Rethinking On-Device VLM Inference for Low-Latency Mobile GUI Agents",
+      "abstract": "On-device mobile GUI agents promise to operate smartphone apps for users without the privacy, cost, and availability concerns of cloud-hosted models. Yet today's agents, built on small vision-language models (VLMs), remain slow: with NPU acceleration on a flagship smartphone, we measure 26.1-32.5 seconds for two-step tasks and up to 95.2 seconds for more complex ones, at least 79.6% of which is model inference. The bottleneck lies in the VLM inference pipeline: at every step, prefill processes over a thousand visual tokens and decoding runs the language model tens to hundreds of times. We present BlinkAgent, a fully on-device agent that restructures the pipeline to cut inference latency without accuracy loss. BlinkAgent first applies UI-aware token reduction: it groups visual tokens by UI element using the accessibility tree and keeps only a few representatives per group. It then predicts actions directly from a single prefill pass while decoding only when text is needed. To sustain these savings across steps, it carries each past step as a few dozen learned tokens rather than a screenshot. On a Galaxy S26 Ultra, averaged across three benchmarks, BlinkAgent takes 2.05 seconds of inference per step, 2.2$\\times$ faster than the fastest baseline, and improves the task success rate by 10.7 percentage points over the most accurate baseline; it also completes ten everyday tasks up to 3.46$\\times$ faster.",
+      "authors": [
+        "Chihun Choi",
+        "Jungyoon Shin",
+        "Hyosu Kim",
+        "Sunjae Lee",
+        "Sangeun Oh"
+      ],
+      "published": "2026-12-16T07:14:11Z",
+      "url": "https://arxiv.org/abs/2612.26032",
+      "pdf_url": "https://arxiv.org/pdf/2612.26032.pdf",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "primary_category": "cs.AI",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "AI tools for non-programmers",
+        "Trust and safety"
+      ],
+      "matched_keywords": [
+        "gui",
+        "privacy"
+      ],
+      "ranking_reason": "BlinkAgent speeds up mobile GUI [graphical user interface, like phone apps and buttons] apps on everyday phones.",
+      "explanation": "BlinkAgent makes AI run faster on mobile phones by simplifying how it processes screen images. Instead of looking at every pixel, it focuses only on the important buttons and menus to save time.",
+      "why_it_matters": "It shows you how to optimize AI models so they can run smoothly on devices with limited power, like your smartphone.",
+      "project_idea": {
+        "title": "UI Element Extractor",
+        "description": "Write a script that takes a screenshot of an app and uses a small vision model to identify only the buttons and text fields. Use these coordinates to create a simplified text-based map of the screen.",
+        "difficulty": "Medium",
+        "time_estimate": "5-6 hours",
+        "no_code_version": "Use a tool like Zapier or Make to connect a screenshot upload folder to an AI vision API that extracts text from images."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "BlinkAgent speeds up mobile GUI [graphical user interface, like phone apps and buttons] apps on everyday phones.",
+          "supported": true,
+          "evidence": "BlinkAgent ... restructures the pipeline to cut inference latency without accuracy loss.",
+          "reason": "The abstract states BlinkAgent reduces latency, implying it speeds up mobile GUI apps."
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "BlinkAgent makes AI run faster on mobile phones by simplifying how it processes screen images.",
+          "supported": true,
+          "evidence": "UI-aware token reduction: it groups visual tokens by UI element using the accessibility tree and keeps only a few representatives per group.",
+          "reason": "The abstract explains that BlinkAgent simplifies screen processing by token reduction."
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "Instead of looking at every pixel, it focuses only on the important buttons and menus to save time.",
+          "supported": true,
+          "evidence": "UI-aware token reduction: it groups visual tokens by UI element ... and keeps only a few representatives per group.",
+          "reason": "The abstract indicates the method focuses on UI elements rather than every pixel."
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 3
+    },
+    {
+      "id": "2612.25475",
+      "title": "Agentic Red-Teaming for Cyber Fraud Defense: Adversarial Simulation with LLM-Driven Adaptation",
+      "abstract": "Financial fraud losses exceeded 12 billion US dollars in 2024, yet widely deployed defenses remain reactive, learning only from historical incidents after losses occur. We propose an LLM-driven red-teaming framework for cyber fraud defense that takes a proactive approach: Red and Blue LLM agents alternate in a synthetic account-takeover environment, updating persistent strategy notes between episodes, structured around the Cyber Fraud Prevention Framework (CFPF) kill chain. Across 30-run conditions, enabling attacker adaptation increases theft rate by 19.6 percentage points from the first to the final episode against a non-adapting defender; enabling defender adaptation reduces it by 17.2 points against a non-adapting attacker. Checkpoint cross-play shows early-to-late gains against sampled opponents, with non-monotonic intermediate changes. The attacker exploits a purchase-control gap that was not explicitly disclosed in its instructions. A combined control and transaction-cap patch reduces mean theft rate across episodes from 34.0% to 23.2%. A second logging-gap configuration shifts activity toward payee registration and transfers. These results illustrate how LLM-driven red-teaming can help stress-test cyber fraud detection controls and identify dependence on behavioral signals, within the limits of a controlled environment.",
+      "authors": [
+        "Jonas Vinson",
+        "Jack Ji",
+        "Erfan Pirmorad"
+      ],
+      "published": "2026-12-15T20:56:45Z",
+      "url": "https://arxiv.org/abs/2612.25475",
+      "pdf_url": "https://arxiv.org/pdf/2612.25475.pdf",
+      "categories": [
+        "cs.CR",
+        "cs.LG",
+        "cs.MA"
+      ],
+      "primary_category": "cs.CR",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "LLM agents for everyday work",
+        "AI for business and money"
+      ],
+      "matched_keywords": [
+        "llm agents",
+        "agentic",
+        "financial"
+      ],
+      "ranking_reason": "",
+      "explanation": "This paper creates two AI agents that play a game of cat and mouse to find security holes in financial systems. One agent tries to commit fraud while the other learns to block it, making the system safer over time.",
+      "why_it_matters": "It teaches you how to use multi-agent systems to test software for bugs and security risks automatically.",
+      "project_idea": {
+        "title": "Fraud Simulation Bot",
+        "description": "Create two simple LLM agents where one tries to guess a secret password or bypass a rule you set, and the other tries to detect the attempt. Log their conversations to see how the defender improves its strategy.",
+        "difficulty": "Medium",
+        "time_estimate": "4-5 hours",
+        "no_code_version": "Use n8n to create a workflow where one LLM generates a suspicious message and another LLM evaluates if it violates a set of rules."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "This paper uses LLM [large language model, an AI that understands text] agents to stop cyber financial fraud before it happens.",
+          "supported": false,
+          "evidence": "",
+          "reason": "The abstract describes a proactive red‑teaming framework but does not claim the agents stop fraud before it happens."
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "This paper creates two AI agents that play a game of cat and mouse to find security holes in financial systems.",
+          "supported": true,
+          "evidence": "Red and Blue LLM agents alternate in a synthetic account-takeover environment",
+          "reason": "The abstract explicitly mentions two LLM agents playing a cat‑and‑mouse style simulation."
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "One agent tries to commit fraud while the other learns to block it, making the system safer over time.",
+          "supported": true,
+          "evidence": "enabling attacker adaptation increases theft rate ... enabling defender adaptation reduces it",
+          "reason": "The abstract describes one agent attempting fraud while the other adapts to block it."
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 2
+    },
+    {
+      "id": "2612.27086",
+      "title": "BrainTRACE v2: Benchmarking Vision-Language Models and Tool-Using Agents on Multi-Disease, Longitudinal Brain MRI",
+      "abstract": "Radiologists read brain MRIs through a sequence of visual judgments across patient visits and synthesize their findings into a written report. However, existing vision-language model (VLM) benchmarks only ask isolated questions on preselected 2D slices, while medical agent benchmarks restrict brain tasks to tumor cohorts and omit written reports. To bridge these gaps, we introduce BrainTRACE v2, the first benchmark to evaluate clinical brain MRI reading from initial triage to fact-scored longitudinal reports. Co-designed with physicians across 18 datasets, BrainTRACE v2 unites routine clinical scans, including normal studies, with annotated disease cohorts across 10,262 single-step questions and 35 multi-visit complete readings. Alongside the benchmark, we propose BrainReader, a radiology agentic harness with 18 specialist tools and 25 clinical reading skills. Evaluating the same frontier models on the same patients across 2D slices, a base 3D coding agent, and BrainReader reveals a clear capability gap. Frontier VLMs on 2D slices fail on over half of longitudinal reports. Crucially, granting 3D volumes and Python in a base agent brings no significant first-reading gain for four of five frontier models, proving that raw 3D access and general coding are not enough. Equipped with BrainReader, all five models jump by 21 to 26 points in first-reading accuracy, enabling open-weight models to decisively outperform closed-source frontier VLMs. We will release the benchmark, evaluation suite, and BrainReader.",
+      "authors": [
+        "Qizhen Lan",
+        "Hang Zhang",
+        "Xiangchen Guan",
+        "Jingwei Duan",
+        "Yao Zhao",
+        "Mengchen Fan",
+        "Ruiqi Chen",
+        "Shuheng Cao",
+        "Xi Xiao",
+        "Liang He",
+        "Yanshan Wang",
+        "Xiaoqian Jiang"
+      ],
+      "published": "2026-12-16T18:05:17Z",
+      "url": "https://arxiv.org/abs/2612.27086",
+      "pdf_url": "https://arxiv.org/pdf/2612.27086.pdf",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "primary_category": "cs.CV",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "LLM agents for everyday work",
+        "AI in health"
+      ],
+      "matched_keywords": [
+        "agentic",
+        "clinical",
+        "medical",
+        "patient",
+        "patients",
+        "radiology"
+      ],
+      "ranking_reason": "BrainTRACE v2 tests how well AI reads brain MRI scans like a real doctor.",
+      "explanation": "BrainTRACE v2 is a new test that checks if AI can read brain scans accurately over time. It shows that just giving an AI a picture is not enough, as it needs special tools to understand medical context.",
+      "why_it_matters": "It highlights that for specialized fields like medicine, AI needs specific tools rather than just general knowledge.",
+      "project_idea": {
+        "title": "Medical Report Summarizer",
+        "description": "Build a small tool that takes a list of patient symptoms and creates a structured summary report. Add a function that checks if the report mentions key medical terms from a provided list.",
+        "difficulty": "Easy",
+        "time_estimate": "3 hours",
+        "no_code_version": "Use Google Sheets with an AI extension to summarize patient notes and highlight missing keywords automatically."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "BrainTRACE v2 tests how well AI reads brain MRI scans like a real doctor.",
+          "supported": true,
+          "evidence": "first benchmark to evaluate clinical brain MRI reading from initial triage to fact‑scored longitudinal reports",
+          "reason": "The abstract states BrainTRACE v2 tests AI reading of brain MRIs in a clinical manner."
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "BrainTRACE v2 is a new test that checks if AI can read brain scans accurately over time.",
+          "supported": true,
+          "evidence": "first benchmark to evaluate clinical brain MRI reading ... longitudinal reports",
+          "reason": "The abstract confirms the benchmark checks AI accuracy over time."
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "It shows that just giving an AI a picture is not enough, as it needs special tools to understand medical context.",
+          "supported": true,
+          "evidence": "granting 3D volumes and Python in a base agent brings no significant first‑reading gain ... Equipped with BrainReader, all five models jump by 21 to 26 points",
+          "reason": "The abstract shows that raw images alone are insufficient without specialized tools."
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 3
+    },
+    {
+      "id": "2612.27012",
+      "title": "Learner Insight Tracing: Natural Language Knowledge States that Predict Future Work",
+      "abstract": "Summarizing what a student understands is at the heart of nearly every task in education, yet reliably automating this process has remained a grand challenge. Large language models offer a new opportunity: they can ingest rich records of student work and produce concise natural-language summaries that are interpretable by teachers and transferable across systems. But using these summaries effectively requires a principled way to measure their quality. We introduce Learner Insight Tracing (LIT), a framework for generating short natural-language insights that describe what a student understands and where they are struggling, and for evaluating them zero-shot. We evaluate insights by their ability to predict future student work, using contrastive prediction to compare unstructured future work without relying on exact string matching over code or mathematical reasoning. Our best method, recurrent structured generation, outperforms many baselines and preserves much of the predictive signal of the full student history while reducing representation size by more than an order of magnitude. We evaluate across 2,240 students on nine assignments spanning three courses, including one open-source dataset for reproducibility. We also deploy LIT in a large online programming course, surfacing insights for 5,449 students to 451 volunteer teachers. We release all prompts and code.",
+      "authors": [
+        "Juliette Woodrow",
+        "Zikun Zhu",
+        "Chris Piech"
+      ],
+      "published": "2026-12-16T17:29:03Z",
+      "url": "https://arxiv.org/abs/2612.27012",
+      "pdf_url": "https://arxiv.org/pdf/2612.27012.pdf",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "primary_category": "cs.CL",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "AI in education"
+      ],
+      "matched_keywords": [
+        "education"
+      ],
+      "ranking_reason": "Learner Insight Tracing summarizes student work in plain language so teachers can track progress easily.",
+      "explanation": "This framework summarizes student work into short, clear notes that teachers can actually read. It helps track what a student knows and where they are stuck without needing to read every single line of their code.",
+      "why_it_matters": "It demonstrates how to turn large amounts of raw data into useful, human-readable insights.",
+      "project_idea": {
+        "title": "Student Progress Tracker",
+        "description": "Write a script that takes a student's past homework submissions and uses an LLM to generate a one-sentence summary of their current skill level. Compare these summaries against their next assignment to see if they improved.",
+        "difficulty": "Medium",
+        "time_estimate": "5 hours",
+        "no_code_version": "Use Google Sheets to store assignment text and use an AI add-on to generate summaries in a new column."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "Learner Insight Tracing summarizes student work in plain language so teachers can track progress easily.",
+          "supported": true,
+          "evidence": "they can ingest rich records of student work and produce concise natural‑language summaries that are interpretable by teachers",
+          "reason": "The abstract says LIT creates plain‑language summaries for teachers."
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "This framework summarizes student work into short, clear notes that teachers can actually read.",
+          "supported": true,
+          "evidence": "generate short natural‑language insights that describe what a student understands and where they are struggling",
+          "reason": "The abstract describes the framework producing short, readable notes for teachers."
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "It helps track what a student knows and where they are stuck without needing to read every single line of their code.",
+          "supported": true,
+          "evidence": "describe what a student understands and where they are struggling",
+          "reason": "The abstract indicates the insights track knowledge and difficulties without needing to read all code."
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 3
+    },
+    {
+      "id": "2612.25095",
+      "title": "Concession Aversion: Why Skeptical Language Model Personas Reject True Claims",
+      "abstract": "A skeptical persona can evade a true claim even when a linear readout predicts the truth label from its model's prompt state. We call the failure to acknowledge a correct viewer Concession Aversion. On Russian claims, both a persona-prompted Gemma-4-31B base model and its low-rank adaptation (LoRA) refuted 59/60 myths but affirmed only 34/60 truths. A tagless checking instruction gave correct spoken stance on 120/120 Russian items for both, and on 119/120 and 120/120 English items for the base and adapter. On the BF16 base, replacing the last prompt position at every layer with the state from the checked version of the same claim yielded correct spoken stance on 120/120 Russian and 118/120 English items. In a separate experiment, three flagship models prescribed weight edits from a trained adapter's spectral profile. The highest automatic strict score was 203/240, compared with 200 for a fixed ablation, 196 for base, 194 for the full adapter and 193 for a random mask. No tested weight-edit contrast passed Holm correction. A separate item-specific audit found factual errors in 222 of 3,505 stance-positive legacy replies. Three blinded flagship judges agreed more closely on stance than on explanation factuality (Fleiss' κ=0.937 and 0.513). Checking also shifted the persona's vocabulary, while judges rated checked replies as more natural than neutral stock on this sample.",
+      "authors": [
+        "Petr Shipitsin"
+      ],
+      "published": "2026-12-08T00:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.25095",
+      "pdf_url": "https://arxiv.org/pdf/2612.25095.pdf",
+      "categories": [],
+      "primary_category": "cs.AI",
+      "sources": [
+        "huggingface"
+      ],
+      "huggingface": {
+        "upvotes": 2,
+        "num_comments": 1,
+        "discussion_id": "6b22dbf8775ca18a581a411d"
+      },
+      "matched_topics": [
+        "Trust and safety"
+      ],
+      "matched_keywords": [
+        "factuality"
+      ],
+      "ranking_reason": "This paper shows why skeptical AI personas sometimes reject true facts.",
+      "explanation": "This paper explains why AI models sometimes refuse to admit true facts when they are told to act like a skeptical person. It shows that the AI's personality can override its ability to tell the truth.",
+      "why_it_matters": "It helps you understand how prompt instructions can accidentally bias an AI and make it ignore facts.",
+      "project_idea": {
+        "title": "Persona Bias Tester",
+        "description": "Create two prompts for an LLM, one neutral and one 'skeptical', and ask both to verify the same set of true facts. Count how many times the skeptical persona incorrectly rejects a true statement.",
+        "difficulty": "Easy",
+        "time_estimate": "2-3 hours",
+        "no_code_version": "Use a playground interface for an LLM to manually test different system prompts against a list of 10 true facts."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "This paper shows why skeptical AI personas sometimes reject true facts.",
+          "supported": true,
+          "evidence": "We call the failure to acknowledge a correct viewer Concession Aversion.",
+          "reason": "The abstract introduces Concession Aversion as why skeptical personas reject true claims."
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "This paper explains why AI models sometimes refuse to admit true facts when they are told to act like a skeptical person.",
+          "supported": true,
+          "evidence": "A skeptical persona can evade a true claim even when a linear readout predicts the truth label from its model's prompt state.",
+          "reason": "The abstract explains the phenomenon of AI refusing true facts when acting skeptical."
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "It shows that the AI's personality can override its ability to tell the truth.",
+          "supported": true,
+          "evidence": "A skeptical persona can evade a true claim even when a linear readout predicts the truth label",
+          "reason": "The abstract shows the persona's behavior can override factual knowledge."
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 3
+    },
+    {
+      "id": "2612.25729",
+      "title": "From general benchmarks to domain-specific retrieval: evaluating Bilge-embedding-1B and competing models on Turkish financial legislation",
+      "abstract": "We introduce TR-FinReg, a retrieval benchmark for Turkish financial legislation. TR-FinReg contains 1305 generated questions and 5795 articles from 173 legal instruments. We compare ten embedding models and BM25 to test whether rankings on a general Turkish benchmark carry over to this domain. Qwen3-Embedding-8B scored 87.6 on article-level nDCG@10 (0-100), BM25 scored 82.7 and Bilge-embedding-1B scored 77.2. Qwen led Bilge by 10.4 points (95% instrument-clustered interval 8.6 to 12.2), reversing their order on a developer-reported general benchmark. Bilge ranked first in a separate heading-to-body task. For document retrieval, taking the maximum article score improved Recall@1 for all ten embedding models. Reranking narrowed the range of first-stage scores from 12.5 to 4.9 points on 500 questions. In an exploratory analysis of 723 questions with uniquely aligned supporting text, 64-word windows more often overlapped the source article within a 1024-word budget, whereas whole articles more often supplied the complete supporting text for all 11 systems. For Qwen3-Embedding-8B, complete coverage rose from 88.5% to 93.5%. The preferred indexing unit therefore depends on what the evaluation requires a retrieved passage to contain.",
+      "authors": [
+        "Mehmet Murat Huyut"
+      ],
+      "published": "2026-12-16T01:47:40Z",
+      "url": "https://arxiv.org/abs/2612.25729",
+      "pdf_url": "https://arxiv.org/pdf/2612.25729.pdf",
+      "categories": [
+        "cs.CL",
+        "cs.IR"
+      ],
+      "primary_category": "cs.CL",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "AI for business and money"
+      ],
+      "matched_keywords": [
+        "financial"
+      ],
+      "ranking_reason": "It checks how well different AI models search through complex financial laws.",
+      "explanation": "This study tests how well different AI search tools find information in Turkish financial laws. It finds that the best way to search depends on whether you need a quick answer or the full text of a law.",
+      "why_it_matters": "It teaches you that choosing the right search method is just as important as the AI model itself.",
+      "project_idea": {
+        "title": "Legal Document Searcher",
+        "description": "Build a basic search tool that lets you upload a few PDF documents and ask questions about them. Test if searching by whole documents works better than searching by small paragraphs.",
+        "difficulty": "Medium",
+        "time_estimate": "4-5 hours",
+        "no_code_version": "Use a no-code RAG [Retrieval-Augmented Generation, a way to let AI search your own files] builder like Chatbase to upload PDFs and test search accuracy."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "It checks how well different AI models search through complex financial laws.",
+          "supported": true,
+          "evidence": "We introduce TR‑FinReg, a retrieval benchmark for Turkish financial legislation.",
+          "reason": "The abstract states the work evaluates AI models on searching Turkish financial laws."
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "This study tests how well different AI search tools find information in Turkish financial laws.",
+          "supported": true,
+          "evidence": "We introduce TR‑FinReg, a retrieval benchmark for Turkish financial legislation.",
+          "reason": "The abstract confirms the study tests AI search tools on Turkish financial laws."
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "It finds that the best way to search depends on whether you need a quick answer or the full text of a law.",
+          "supported": true,
+          "evidence": "The preferred indexing unit therefore depends on what the evaluation requires a retrieved passage to contain.",
+          "reason": "The abstract indicates the optimal search method varies with the need for quick answers versus full text."
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 3
+    }
+  ],
+  "left_out": []
+}
