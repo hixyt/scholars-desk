@@ -1,0 +1,272 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T00:47:42.428980+00:00",
+  "providers_used": [
+    "Gemini (gemini-3.5-flash-lite)",
+    "Gemini (gemini-3.5-flash-lite)"
+  ],
+  "status": "draft_unchecked",
+  "papers": [
+    {
+      "id": "2612.27884",
+      "title": "NebulaGuard: A Unified Content-Safety and Action-Risk Guardrail for Mobile GUI Agents",
+      "abstract": "Mobile graphical user interface (GUI) agents can now directly operate phone interfaces to authorize, pay, and publish content, and the coupled content-safety and action risks they intro?duce exceed the design envelope of session-level guardrails. Existing work focuses on content safety for general agents, considers only the current step, and lacks implementation evidence from real pipelines. We present NebulaGuard, a unified guardrail for GUI agents that checks user intent before execution, performs step-level dual judgment of action risk and content safety during execution, and closes the loop with immediate content blocking and three-level graded handling of risky actions. NebulaGuard features (i) a dual-protection label system covering nine action-risk categories and ten content-safety categories; (ii) an automated data flywheel and multi-agent red team that continuously produce about 30k risk trajectories, with Group reward-Decoupled normalization Policy Optimization (GDPO) jointly optimizing content safety and action risk; and (iii) a multi-head classification architecture and training-free robability calibration for real-device deployment, improving inference efficiency and decision confidence. We achieves an avg F1 of 0.914 on instruction-level content-safety benchmarks, outperforming general-purpose industry guardrails by 4%, and attains an F1 of 0.979 for action risk with an 85.3% task completion rate on NebulaGuard-TrajectoryBench. In service deployment, it adds 874 ms (18.1% of end-to-end latency) and sustains 5 QPS under a P99 < 2 s constraint. The model and datasets will be publicly released.",
+      "authors": [
+        "Zhiguo Ding",
+        "Zhengyu Wang",
+        "Liu Yang",
+        "Xiaoyang Zhang",
+        "Yang Zhao",
+        "Tao Liu",
+        "Jin Nie",
+        "Xiaolong Wu",
+        "Wanpeng Pan"
+      ],
+      "published": "2026-12-17T04:29:04Z",
+      "url": "https://arxiv.org/abs/2612.27884",
+      "pdf_url": "https://arxiv.org/pdf/2612.27884.pdf",
+      "categories": [
+        "cs.AI",
+        "cs.CR"
+      ],
+      "primary_category": "cs.AI",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "AI tools for non-programmers"
+      ],
+      "matched_keywords": [
+        "gui",
+        "user interface"
+      ],
+      "ranking_reason": "This paper builds a safety guardrail for mobile phone apps operated by AI.",
+      "explanation": "This paper builds a safety guardrail system that checks mobile phone apps operated by AI [artificial intelligence, computer systems that can learn and solve problems]. It looks at what the user wants before the app runs, and watches every step to stop bad actions or unsafe content in real-time.",
+      "why_it_matters": "When you build AI agents that can click buttons and buy things on phones, safety checks are necessary to stop them from making expensive mistakes.",
+      "project_idea": {
+        "title": "Chat App Safety Shield",
+        "description": "Write a Python script that checks user messages and stops any text that asks an AI to do harmful tasks. Use a small pre-trained text classifier to flag dangerous prompts before they reach the main model.",
+        "difficulty": "Easy",
+        "time_estimate": "3-4 hours",
+        "no_code_version": "Use Make.com to connect an incoming form to an OpenAI moderation module, and send an email alert if the text is flagged as unsafe."
+      }
+    },
+    {
+      "id": "2612.29160",
+      "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+      "abstract": "Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens and distributing model weights across the entire memory hierarchy, rather than relying solely on memory resources conventionally allocated for large-model inference. With systematic co-optimization of computation and memory access, inference throughput can be further improved by overlapping data movement with computation and proactively predicting cache reuse patterns. Building on this insight, we introduce ESPA, an efficient and secure on-device personal assistant that minimizes redundant data movement across the entire agent stack while enforcing user-authorized access to sensitive personal data through sandboxed execution. ESPA integrates three complementary innovations: LUMI, a hierarchical expert caching engine that enables bit-exact inference for models exceeding native device memory capacity; Log-Structured Context, which eliminates redundant context processing through incremental cache reuse; and FusedSearch, which consolidates multi-round information retrieval into a single bounded operation, reducing both context overhead and data movement. Notably, ESPA runs a 1.6T-parameter model on a laptop with a 24 GB GPU and a 748B-parameter model on a phone with 12 GB of memory, supporting models 2.1$\\times$ and 16$\\times$ larger than prior local systems, respectively. It achieves up to 15$\\times$ faster decoding than oMLX, reduces follow-up time-to-first-token from 3 s to below 0.1 s, and reduces the volume of retrieved text returned to the model by 6.3$\\times$. These results show that large-scale personal AI can run locally while users retain control of their data.",
+      "authors": [
+        "Zhixuan Liu",
+        "Ziyue Xu",
+        "Yixing Zhang",
+        "Zhuoyu Wu",
+        "Yufan Deng",
+        "Ruiyang Si",
+        "Kewei Zhang",
+        "Zhen Dong",
+        "Yuqi Su",
+        "Daquan Zhou"
+      ],
+      "published": "2026-12-17T17:08:15Z",
+      "url": "https://arxiv.org/abs/2612.29160",
+      "pdf_url": "https://arxiv.org/pdf/2612.29160.pdf",
+      "categories": [
+        "cs.AI"
+      ],
+      "primary_category": "cs.AI",
+      "sources": [
+        "arxiv",
+        "huggingface"
+      ],
+      "huggingface": {
+        "upvotes": 61,
+        "num_comments": 1,
+        "discussion_id": "6b24c25219398564638e9312"
+      },
+      "matched_topics": [
+        "LLM agents for everyday work",
+        "Trust and safety"
+      ],
+      "matched_keywords": [
+        "productivity",
+        "privacy"
+      ],
+      "ranking_reason": "This paper shows how to run massive AI models directly on ordinary consumer devices.",
+      "explanation": "This paper shows how to run huge AI models directly on ordinary consumer devices like laptops and phones. It splits the model memory across the device efficiently so you do not need expensive cloud servers.",
+      "why_it_matters": "Running models locally keeps user data private and lets you build smart apps that work offline without paying for cloud server APIs.",
+      "project_idea": {
+        "title": "Local LLM Memory Monitor",
+        "description": "Build a small script using Python and psutil to track RAM [Random Access Memory, temporary working memory in a computer] and GPU usage while running a local model through Ollama. Log the peak memory consumption when generating text.",
+        "difficulty": "Easy",
+        "time_estimate": "2-3 hours",
+        "no_code_version": "Use Windows Task Manager or Activity Monitor on Mac to track CPU and memory usage while running a desktop AI app like LM Studio."
+      }
+    },
+    {
+      "id": "2612.28089",
+      "title": "Semantic-Guided Local-Global Multi-Instance Fusion for Label-Efficient 3D Chest CT Diagnosis",
+      "abstract": "Label-efficient diagnosis from 3D volumetric chest CT remains challenging under scarce patient-level annotations, particularly for multi-label abnormality screening. Purely visual multiple instance learning (MIL) methods overfit when labeled scans are limited, while existing vision-language model (VLM) adapters pool whole-slice [CLS] embeddings and blur small focal lesions. We propose Local-Global Concept MIL, a fixed medical text prior-guided local-global visual feature fusion framework built upon frozen BiomedCLIP. Without requiring patient-specific clinical reports, our method uses fixed class-specific positive and negative medical concept prompts to query 14x14 spatial patch tokens across all volumetric slices (S x 196 patches per scan), fusing local concept representations and contrast scores with slice-level global priors and zero-initialized visual residuals. Across 15 paired few-shot runs (3 subset seeds x 5 folds, with a 600-patient labeled validation fold) on CT-RATE (18 thoracic abnormalities, N_eval=1,304 unique patients from the official validation split), our method achieves the highest Macro-AUC (0.7206 +/- 0.0088 at 2% = 48 patients; 0.7381 +/- 0.0097 at 5% = 120 patients), mAP (0.3792 and 0.4041), and validation-tuned Macro-F1 (0.4217 and 0.4393) among all MIL and VLM-adapter baselines. Isolated local-branch ablations fixing the real medical global prior show that true 14x14 concept querying outperforms global-only fusion (14/15 at 2%, 11/15 at 5%), norm-matched random local queries (15/15, 13/15), mismatched medical queries (15/15), and 14x14 uniform patch pooling (15/15, 14/15). On COVID-CT (N=372), it ranks first at 5% (AUC=0.7918, mAP=0.6464). On held-out STOIC2021 (N=397/400), it achieves the highest single-run AUC at 5% (0.6904) and 10% (0.6972) and the highest Balanced Accuracy and Specificity at 0.5 among thresholded methods.",
+      "authors": [
+        "Kai Hu",
+        "Ruying Zhu"
+      ],
+      "published": "2026-12-17T07:28:50Z",
+      "url": "https://arxiv.org/abs/2612.28089",
+      "pdf_url": "https://arxiv.org/pdf/2612.28089.pdf",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "primary_category": "cs.CV",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "AI in health"
+      ],
+      "matched_keywords": [
+        "clinical",
+        "medical",
+        "patient",
+        "patients"
+      ],
+      "ranking_reason": "This paper helps diagnose chest scans accurately using fewer medical labels.",
+      "explanation": "This paper helps diagnose diseases from 3D medical scans using very few labeled training examples. It uses text prompts to guide the AI model to look at exact focal regions inside chest CT scans.",
+      "why_it_matters": "In healthcare, getting expert labels is hard and expensive. Knowing how to train good models with limited data is a valuable skill.",
+      "project_idea": {
+        "title": "Slice Tag Matcher",
+        "description": "Write a Python script using PyTorch to match text labels with specific patches from image slices. Compute similarity scores between text descriptions and image features.",
+        "difficulty": "Medium",
+        "time_estimate": "4-5 hours",
+        "no_code_version": "Use Google Sheets with an image classification add-on to sort image URLs based on text tags in an adjacent column."
+      }
+    },
+    {
+      "id": "2612.28801",
+      "title": "Beyond Fixed Rubrics: An LLM-Written Per-Problem Verifier for Math Diagrams",
+      "abstract": "Large language models (LLMs) are widely used in education, and they can now draw the diagrams for mathematics problems. However, the bottleneck is verifying, at scale, that each diagram is correct. Prior work such as DiagramIR uses a fixed rubric: it looks for the same properties, regardless of what the diagram shows or what the problem asks for. We instead let an LLM write the checks for each problem, in three steps: it first lists the properties a correct diagram must have, then writes code for checking each property, and finally re-checks every property that the code reports as violated. A diagram is rejected only when the code and the LLM both find a property violated. But the properties and the code are themselves written by an LLM, and they can be wrong. We test the checks that Claude Opus 5 writes for 225 school-geometry problems. We borrow two tools from software verification: vacuity detection, which finds checks that pass on every diagram, and mutation testing, which asks whether a check passes a correct diagram and fails a wrong one. We first build wrong diagrams by injecting errors into correct ones, and then keep only the 58 that our experts confirm to be wrong from a human perspective. The experts also rate the properties, the code and the diagrams. One in eight of the checks passes on every diagram we run it on. The experts find only 5 of the 462 LLM-written properties wrong, but the code tests what its property says in only 27% of the checks. The LLM is far better at saying what to check than at writing the code that checks it. Using Claude Opus 5, our verifier is significantly better than DiagramIR on correct and on wrong diagrams: it rejects 20% of the correct diagrams drawn by GPT-5, GPT-5 mini and DeepSeek V4 Flash, while DiagramIR rejects 40%, and it catches 57% of our wrong diagrams, while DiagramIR catches 28%.",
+      "authors": [
+        "Shahrzad Esmat",
+        "Sriram Chakaravarthy",
+        "Sanyukta Tuti",
+        "Aryan Mistry",
+        "Kiran Byadarhaly",
+        "Ali Jannesari",
+        "Harish Kashyap"
+      ],
+      "published": "2026-12-17T14:35:06Z",
+      "url": "https://arxiv.org/abs/2612.28801",
+      "pdf_url": "https://arxiv.org/pdf/2612.28801.pdf",
+      "categories": [
+        "cs.SE",
+        "cs.LG"
+      ],
+      "primary_category": "cs.SE",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "AI in education"
+      ],
+      "matched_keywords": [
+        "education"
+      ],
+      "ranking_reason": "This paper uses AI to verify math diagrams automatically for students.",
+      "explanation": "This paper uses an LLM [large language model, an AI that understands text] to check if math diagrams drawn by code are correct. It first writes rules for what the diagram needs, then writes code to test those rules, and rejects bad drawings.",
+      "why_it_matters": "Teaching AI to check its own work automatically helps build reliable educational tools that do not give wrong answers.",
+      "project_idea": {
+        "title": "Math Answer Verifier",
+        "description": "Write a Python function that takes a word problem answer and uses regular expressions to check if the format matches expected mathematical units. Return a pass or fail grade based on your custom rules.",
+        "difficulty": "Easy",
+        "time_estimate": "2-3 hours",
+        "no_code_version": "Use Google Sheets to write IF formulas that check if student submission cells match target answer values."
+      }
+    },
+    {
+      "id": "2612.28786",
+      "title": "KeySpec: Weight-Internalized Dual-Key Covert Channels in Open-Weight LLMs via Mid-Spectrum Coding and Attention Relay",
+      "abstract": "Multi-bit LLM watermarking and linguistic steganography rely on sampler hooks that vanish when open-weight checkpoints ship as plain parameters. Prior weight-internalized methods embed zero-bit fingerprints or per-token vocabulary buckets that fail blind gating, hurt reasoning, break under edits, and trigger neural classifiers. We present KeySpec, a dual-key covert channel compiled into plain FP16/BF16 weights with zero hooks. KeySpec separates sender authorization ($κ_{\\mathrm{tx}}$) from blind spectral decoding ($κ_{\\mathrm{rx}}$), freezes middle-layer MLPs as a parameter-parsimonious partition, and trains rank-8 middle attention to relay Reed-Solomon-coded Hadamard symbols across 636 tokens under smooth entropy gating. With one frozen [BOS] proxy and no prompt access, KeySpec on Qwen2.5-7B reaches 87.3% gated 20-bit recovery (97.1% ZH, 65.2% EN; macro 81.2%; 0/250 FPR), matches short-answer base accuracy with a minor long-cover fluency drop ($Δ_{\\mathrm{fl}} = -0.150$), keeps black-box wardens near chance (0.52-0.53 AUC), and retains 85.0% in 4-bit NF4. Trading 636-token spreading against 20-60-token prefix coding sustains 60.0%-76.7% paraphrased and prefix-cropped recovery where converged bucket baselines fail gating and GSM8K; cross-family (Llama-3.1-8B, Gemma-2-9B) and 3B-14B audits reach 0.575 Tier-3 AUC (30.7% blind / 41.3% oracle) while documenting weight-diff, white-box, and SFT limits.",
+      "authors": [
+        "FeiYu Wu",
+        "Xu Zheng",
+        "YiMing Dai",
+        "Zhuocheng Wang",
+        "Hui Li"
+      ],
+      "published": "2026-12-17T14:30:04Z",
+      "url": "https://arxiv.org/abs/2612.28786",
+      "pdf_url": "https://arxiv.org/pdf/2612.28786.pdf",
+      "categories": [
+        "cs.AI"
+      ],
+      "primary_category": "cs.AI",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "Trust and safety"
+      ],
+      "matched_keywords": [
+        "watermarking"
+      ],
+      "ranking_reason": "This paper hides secure digital fingerprints directly inside open AI model weights.",
+      "explanation": "This paper hides secure digital fingerprints directly inside open AI model weights without changing how well the model works. It splits the hidden code across middle layers so people cannot easily strip it out.",
+      "why_it_matters": "Watermarking open-source models helps creators prove ownership and track where their model checkpoints are being used.",
+      "project_idea": {
+        "title": "Model Weight Hider",
+        "description": "Write a Python script using NumPy to add a tiny secret pattern into the weight matrix of a small neural network. Test if you can extract that pattern back without ruining model accuracy.",
+        "difficulty": "Medium",
+        "time_estimate": "4-5 hours",
+        "no_code_version": "Use Google Sheets to embed a hidden watermark string inside specific decimal digits of a financial spreadsheet dataset."
+      }
+    },
+    {
+      "id": "2612.28321",
+      "title": "SmartInvest: Multi-view Enterprise Ranking and LLM-Assisted Investment Analysis",
+      "abstract": "Identifying promising investment targets from regional enterprise databases is difficult: company features are multi-source, incomplete, and too numerous for exhaustive manual review. We present SmartInvest, a practical enterprise investment discovery and analysis system. SmartInvest builds profiles from registration, innovation, recruitment, risk, news, and financing signals, ranks companies at regional scale, and provides an Enterprise Discovery Dashboard that combines statistical overview, high-potential lead charts, and ranked enterprise lists. It also provides an enterprise investment consultation agent that rewrites analyst questions, selects database tables, generates SQL, executes queries, and synthesizes grounded answers, and supports single-company assessment and batch portfolio analysis. SmartInvest has scored more than 150,000 recent-five-year Ningbo enterprises for professional investment review. We evaluate SmartInvest on a hidden-positive ranking task: 52 high-quality Ningbo enterprises that entered formal review in the past three years are hidden inside 10,263 candidate companies, and each method is judged by how early it ranks them. Among label-free methods, SmartInvest Score (SIS) achieves the best Recall@100 and mean rank, improving Recall@100 from 21.2\\% for the strongest heuristic baseline to 25.0\\%. Our supervised Multi-View Enterprise Ranker (MVER), which fuses a tabular tree ranker and a language-model ranker, achieves 92.3\\% Recall@100, outperforming LambdaMART by 7.7 percentage points and reducing mean hidden-positive rank from 72.4 to 59.3. These results demonstrate scalable enterprise screening, interpretable feature presentation, and LLM-assisted investment analysis in a practical discovery workflow.",
+      "authors": [
+        "Jinchang Zhang",
+        "Jian Fang",
+        "Xiaojian Sun",
+        "Gongsheng Yuan",
+        "Cheng Peng",
+        "Haobo Wang",
+        "Chaonan Lu",
+        "Ziquan Wang",
+        "Yibo Wang",
+        "Zhenxi Liu"
+      ],
+      "published": "2026-12-17T10:11:43Z",
+      "url": "https://arxiv.org/abs/2612.28321",
+      "pdf_url": "https://arxiv.org/pdf/2612.28321.pdf",
+      "categories": [
+        "cs.AI"
+      ],
+      "primary_category": "cs.AI",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "AI for business and money"
+      ],
+      "matched_keywords": [
+        "enterprise"
+      ],
+      "ranking_reason": "This paper ranks business investment targets using multi-source company data.",
+      "explanation": "This paper builds a system that collects data from many different company sources and ranks investment targets. It also includes an assistant that turns plain English questions into database queries to answer user questions.",
+      "why_it_matters": "Combining structured database search with language models is a standard way to build smart business intelligence tools.",
+      "project_idea": {
+        "title": "Company Lead Ranker",
+        "description": "Write a Python script using pandas to load a CSV file of company metrics, compute a weighted score based on revenue and employee count, and sort the top ten leads.",
+        "difficulty": "Easy",
+        "time_estimate": "3-4 hours",
+        "no_code_version": "Use Google Sheets to import a company list, create a custom scoring formula, and sort the rows using filter views."
+      }
+    }
+  ]
+}
