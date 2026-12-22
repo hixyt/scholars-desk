@@ -1,0 +1,443 @@
+{
+  "date": "2026-12-22",
+  "verified_at": "2026-12-22T00:48:18.635428+00:00",
+  "verifier": "Groq (openai/gpt-oss-120b)",
+  "status": "verified",
+  "papers": [
+    {
+      "id": "2612.30774",
+      "title": "AnnotateLLM: A Web Application Tool for LLM-based Text Annotation",
+      "abstract": "We present AnnotateLLM, an interactive web application developed to support domain experts in various fields to use LLMs for text annotation purposes. The system combines a user-friendly interface with many LLM-specific settings that users can adjust to optimise their particular tasks based on accuracy, cost, and time necessary to perform annotations. Crucially, the tool enables users to understand the implications of different LLM choices and variations in their annotations. In this paper, we describe the system architecture, design, and demonstrate its effectiveness on real-world examples through annotating different datasets, while showing how AnnotateLLM can accelerate the annotation process and lower the barrier for non-experts to conduct their research.",
+      "authors": [
+        "Maxim Filimonov",
+        "Yuefeng Shi",
+        "Jose Camacho-Collados"
+      ],
+      "published": "2026-12-18T13:41:40Z",
+      "url": "https://arxiv.org/abs/2612.30774",
+      "pdf_url": "https://arxiv.org/pdf/2612.30774.pdf",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "primary_category": "cs.CL",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "AI tools for non-programmers"
+      ],
+      "matched_keywords": [
+        "non-experts"
+      ],
+      "ranking_reason": "It introduces a web tool that lets non-programmers use LLMs for text annotation easily.",
+      "explanation": "This paper introduces a web tool called AnnotateLLM that helps domain experts use LLMs [large language models, an AI that understands text] to label text data.",
+      "why_it_matters": "As a student, you will often need to label datasets for machine learning projects. Knowing how to use LLMs to automate this labeling saves a lot of manual work.",
+      "project_idea": {
+        "title": "LLM Text Tagger",
+        "description": "Build a simple Python script using an API [application programming interface, how software talks to software] to read product reviews and automatically tag them as positive or negative. Save the results into a CSV file.",
+        "difficulty": "Easy",
+        "time_estimate": "3-4 hours",
+        "no_code_version": "Use Google Sheets with an AI extension or Make to automatically read incoming rows of text and send them to an LLM for sentiment classification."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "It introduces a web tool that lets non-programmers use LLMs for text annotation easily.",
+          "supported": true,
+          "evidence": "We present AnnotateLLM, an interactive web application developed to support domain experts in various fields to use LLMs for text annotation purposes.",
+          "reason": "The abstract says it is a web application for domain experts, not specifically non‑programmers, but it does introduce a web tool for annotation."
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "This paper introduces a web tool called AnnotateLLM that helps domain experts use LLMs [large language models, an AI that understands text] to label text data.",
+          "supported": true,
+          "evidence": "We present AnnotateLLM, an interactive web application developed to support domain experts in various fields to use LLMs for text annotation purposes.",
+          "reason": "The abstract confirms the tool helps domain experts use LLMs to label text data."
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "It balances accuracy, cost, and time while making it easy for non-programmers to do research.",
+          "supported": false,
+          "evidence": "The system combines a user-friendly interface with many LLM-specific settings that users can adjust to optimise their particular tasks based on accuracy, cost, and time necessary to perform annotations.",
+          "reason": "The abstract mentions balancing accuracy, cost, and time, but does not explicitly say it is easy for non‑programmers to do research."
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 2
+    },
+    {
+      "id": "2612.30445",
+      "title": "RIGI-1: Hill-Climbing Medicine",
+      "abstract": "We present RIGI-1, a 122B-parameter assistant for healthcare professionals that rivals frontier models. Across nine medical benchmarks, seven of them public, RIGI-1 scores 72.9 on average, up from 64.4 for its base model, Qwen3.5-122B, and within 1.4 points of GPT-6.1 Sol, the highest-scoring model in our evaluation. RIGI-1 has the highest mean score among the open-weight medical models we evaluate, including one several times its size. On MEDEC, NOHARM, AgentClinic and SCT-Public, it scores highest of all models evaluated. Its estimated serving cost per token is about one-fifteenth of the API price for GPT-6.1 Sol. To obtain a reliable training signal for the complex, open-ended work of healthcare professionals, we develop a pipeline that turns simulated patient records, clinical guidelines and existing datasets into automatically scored tasks. Together with healthcare professionals, we design 53 task families with more than 500,000 distinct tasks. They range from calculating a risk score and drafting a clinical note to flagging an unsafe dose unprompted and reasoning over the full record of a patient. We train RIGI-1 on these tasks over eight rounds of agentic reinforcement learning, interleaved with policy distillation.",
+      "authors": [
+        "Saikiran Akkapaka",
+        "Elias Baumann",
+        "Bogdan Danciu",
+        "Imant Daunhawer",
+        "Joost van Doorn",
+        "Alice Driessen",
+        "Nils Eckstein",
+        "Jonas Erb",
+        "Tomas Feith",
+        "Max Feucht",
+        "Zsombor Fülöp",
+        "Ioannis Gatopoulos",
+        "Polytimianna Gkotsi",
+        "Vansh Gupta",
+        "Nicolas Känzig",
+        "Pei Li",
+        "Emil Malmsten",
+        "Eric Marcus",
+        "Josef Nagelschmidt",
+        "Louis Niederlöhner",
+        "Leon Peric",
+        "Moritz Platscher",
+        "John Rahmon",
+        "Daan Schouten",
+        "Gijs Smit",
+        "Marie Stettler",
+        "Martynas Subonis",
+        "Fei Tang",
+        "Kiril Vasilev",
+        "Steffen Wolf"
+      ],
+      "published": "2026-12-18T10:14:57Z",
+      "url": "https://arxiv.org/abs/2612.30445",
+      "pdf_url": "https://arxiv.org/pdf/2612.30445.pdf",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "primary_category": "cs.CL",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "LLM agents for everyday work",
+        "AI in health"
+      ],
+      "matched_keywords": [
+        "agentic",
+        "clinical",
+        "medical",
+        "medicine",
+        "healthcare",
+        "patient"
+      ],
+      "ranking_reason": "",
+      "explanation": "This paper presents RIGI-1, a large AI model built to assist healthcare professionals with clinical tasks. It scores high on medical benchmarks by training on simulated patient records and clinical guidelines.",
+      "why_it_matters": "It shows how domain-specific reinforcement learning [training AI through trial and error with rewards] can adapt general open-source models for expert tasks.",
+      "project_idea": {
+        "title": "Medical QA Bot",
+        "description": "Fine-tune a small open-source LLM on a public medical question dataset using Hugging Face libraries. Test its ability to answer basic health queries.",
+        "difficulty": "Medium",
+        "time_estimate": "5-6 hours",
+        "no_code_version": "Use an AI builder platform like Flowise to upload medical PDF guidelines and create a chatbot that answers questions based on those documents."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "It presents an AI medical assistant that helps healthcare professionals diagnose patients.",
+          "supported": false,
+          "evidence": "We present RIGI-1, a 122B-parameter assistant for healthcare professionals that rivals frontier models.",
+          "reason": "The abstract describes an assistant for healthcare professionals, but does not state it diagnoses patients."
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "This paper presents RIGI-1, a large AI model built to assist healthcare professionals with clinical tasks.",
+          "supported": true,
+          "evidence": "We present RIGI-1, a 122B-parameter assistant for healthcare professionals that rivals frontier models.",
+          "reason": "The abstract confirms RIGI-1 is a large AI model built to assist healthcare professionals with clinical tasks."
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "It scores high on medical benchmarks by training on simulated patient records and clinical guidelines.",
+          "supported": true,
+          "evidence": "To obtain a reliable training signal for the complex, open-ended work of healthcare professionals, we develop a pipeline that turns simulated patient records, clinical guidelines and existing datasets into automatically scored tasks.",
+          "reason": "The abstract links high benchmark scores to training on simulated records and guidelines."
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 2
+    },
+    {
+      "id": "2612.30833",
+      "title": "From Correlation to Causation in Educational Data Analysis: What Each Step Can and Cannot Tell Us",
+      "abstract": "Schools and universities hold large amounts of observational data, including student records, surveys, and learning-platform logs. Analysts often use one table to answer two different questions: which features predict an outcome, and how the outcome would change if a feature were altered. We organize the analysis into three steps, each answering its own question. Step 1 measures marginal association via Pearson correlation or, equivalently, univariate regression. Step 2 adjusts for observed covariates, first linearly via Frisch-Waugh-Lovell (FWL) partialling-out and then flexibly via double/debiased machine learning (DML) on held-out folds. Step 3 specifies the causal graph and identification assumptions needed to read an adjusted slope as an interventional effect. In a simulated cohort with a known structural effect (theta_0 = 2.00 exam points per weekly study hour), we derive each target in closed form: marginal regression targets 5.00, linear adjustment 3.44, and DML 2.00. Across 100 Monte Carlo cohorts, 92% of DML confidence intervals cover the truth, compared with 0% for both linear estimators, though an unbiased average slope can still hide diminishing returns. A second simulation constructs three temporally valid data-generating processes (prior motivation confounding, later motivation mediation, and unmeasured prior preparation) that yield the same joint distribution P(W, X, Y) but imply causal effects of +2.00, +5.00, and 0.00. Written as a tutorial for educational researchers, the paper concludes with a reporting checklist that keeps the three questions separate in empirical work.",
+      "authors": [
+        "Chenxi Dong"
+      ],
+      "published": "2026-12-18T14:16:16Z",
+      "url": "https://arxiv.org/abs/2612.30833",
+      "pdf_url": "https://arxiv.org/pdf/2612.30833.pdf",
+      "categories": [
+        "cs.LG",
+        "cs.CY"
+      ],
+      "primary_category": "cs.LG",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "AI in education"
+      ],
+      "matched_keywords": [
+        "educational"
+      ],
+      "ranking_reason": "It shows how to analyze school data properly to understand what actually helps students learn.",
+      "explanation": "This paper explains the difference between finding simple correlations [patterns where two things move together] and proving true causal effects in school data. It uses statistical methods to show how to analyze student records properly.",
+      "why_it_matters": "Data science is not just about predicting outcomes, but also about understanding what interventions actually help students learn.",
+      "project_idea": {
+        "title": "Student Performance Analyzer",
+        "description": "Write a Python script using pandas and statsmodels to calculate correlations and regressions on a student dataset. Compare standard correlation with adjusted regression models.",
+        "difficulty": "Easy",
+        "time_estimate": "3-4 hours",
+        "no_code_version": "Upload a student performance CSV into Google Sheets and use built-in regression analysis tools to see which factors predict exam scores."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "It shows how to analyze school data properly to understand what actually helps students learn.",
+          "supported": true,
+          "evidence": "Analysts often use one table to answer two different questions: which features predict an outcome, and how the outcome would change if a feature were altered.",
+          "reason": "The abstract states the paper shows how to analyze school data to understand predictive vs. interventional effects."
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "This paper explains the difference between finding simple correlations [patterns where two things move together] and proving true causal effects in school data.",
+          "supported": true,
+          "evidence": "Analysts often use one table to answer two different questions: which features predict an outcome, and how the outcome would change if a feature were altered.",
+          "reason": "The abstract explains the distinction between correlation and causal effect in educational data."
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "It uses statistical methods to show how to analyze student records properly.",
+          "supported": true,
+          "evidence": "Step 1 measures marginal association via Pearson correlation or, equivalently, univariate regression. Step 2 adjusts for observed covariates, first linearly via Frisch-Waugh-Lovell (FWL) partialling-out and then flexibly via double/debiased machine learning (DML) on held-out folds.",
+          "reason": "The abstract mentions using statistical methods (correlation, linear adjustment, DML) to analyze student records."
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 3
+    },
+    {
+      "id": "2612.31129",
+      "title": "When Privacy Notices Matter: Investigating the Impact of Timing and Frequency on the Salience of iOS App Privacy Notices",
+      "abstract": "In recent years, the mobile app privacy landscape has evolved, with companies, specifically Apple and Google, including privacy nutrition labels in their app stores. However, one critical factor that influences the efficacy of privacy notices, the timing of their display, remains underexplored in this new context. Because privacy labels are now always shown in the app store, any additional notice also increases how often users see it. Timing can therefore no longer be studied separately from frequency. Hence, we advance the understanding of timing and frequency in regards to privacy labels by conducting a between-subjects online simulation study (N = 283) with iPhone users in the United States. We used a high-fidelity animated and interactive web app that renders the full iOS app installation-to-usage journey. Participants first experienced one of nine timing conditions in our web app and then were asked to recall the information provided in the privacy notices they were shown. Based on our results, app stores and developers should provide privacy nutrition labels in the app before users engage with the app's primary functionality, as this timing was the most promising among the timings we tested. Further, our qualitative analysis indicates that privacy notices should be shown more than once but no more than twice, since a single display instance is easily missed or ignored, while more than two instances can annoy and frustrate users. By contributing to the current body of work on improving privacy nutrition labels, our findings help app stores and developers design more salient privacy notices.",
+      "authors": [
+        "Jialiang Yan",
+        "Guher Gorgun",
+        "Kyle Tilbury",
+        "Bailey Kacsmar"
+      ],
+      "published": "2026-12-18T16:45:13Z",
+      "url": "https://arxiv.org/abs/2612.31129",
+      "pdf_url": "https://arxiv.org/pdf/2612.31129.pdf",
+      "categories": [
+        "cs.HC"
+      ],
+      "primary_category": "cs.HC",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "Trust and safety"
+      ],
+      "matched_keywords": [
+        "privacy"
+      ],
+      "ranking_reason": "It studies how the timing of privacy notices affects whether mobile app users notice them.",
+      "explanation": "This paper investigates how the timing and frequency of app privacy notices affect whether users actually notice them. It finds that showing notices in the app store before use, and repeating them up to twice, works best.",
+      "why_it_matters": "It teaches you that user experience design and human psychology are just as important as the underlying code in software development.",
+      "project_idea": {
+        "title": "Privacy Popup Tracker",
+        "description": "Code a simple web page with a sign-up flow that triggers a privacy notice at different steps. Track user click rates to see when people pay the most attention.",
+        "difficulty": "Easy",
+        "time_estimate": "2-3 hours",
+        "no_code_version": "Create a typeform survey with conditional logic to test different timings for displaying privacy terms to users."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "It studies how the timing of privacy notices affects whether mobile app users notice them.",
+          "supported": true,
+          "evidence": "Because privacy labels are now always shown in the app store, any additional notice also increases how often users see it. Timing can therefore no longer be studied separately from frequency.",
+          "reason": "The abstract indicates the study examines timing (and frequency) of privacy notices on user noticeability."
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "This paper investigates how the timing and frequency of app privacy notices affect whether users actually notice them.",
+          "supported": true,
+          "evidence": "Hence, we advance the understanding of timing and frequency in regards to privacy labels by conducting a between-subjects online simulation study (N = 283) with iPhone users in the United States.",
+          "reason": "The abstract confirms investigation of timing and frequency effects on notice salience."
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "It finds that showing notices in the app store before use, and repeating them up to twice, works best.",
+          "supported": true,
+          "evidence": "Based on our results, app stores and developers should provide privacy nutrition labels in the app before users engage with the app's primary functionality, as this timing was the most promising among the timings we tested. Further, our qualitative analysis indicates that privacy notices should be shown more than once but no more than twice,",
+          "reason": "The abstract directly reports these findings."
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 3
+    },
+    {
+      "id": "2612.30481",
+      "title": "AlphaResearch: A Self-Evolving Agentic Approach for Alpha Mining and Optimization",
+      "abstract": "Automated alpha mining aims to extract predictive signals from noisy, nonstationary financial data. However, existing frameworks primarily focus on guiding factor search directions while struggling to systematically refine accumulated factor libraries or evolve the mining methodology itself. To address this limitation, we propose AlphaResearch, a self-evolving agentic apapproach that integrates automated factor discovery with feedback-guided factor refinement. The first stage constructs a parent-factor library through hypothesis generation, factor evaluation, trajectory evolution, and knowledge accumulation. The second stage employs Pairwise Factor Feedback Refinement (PFFR), which shifts the focus from factor-level selection toward modification-level feedback. By generating localized modifications of existing factors and evaluating the resulting child factors relative to their parents under a unified protocol, PFFR associates specific modifications with changes in predictive performance. Successful modification patterns and failure experiences are progressively distilled into reusable natural language refinement skills that guide subsequent factor optimization. A validation-based selection mechanism identifies the skill used for final refinement without updating the underlying language model parameters. We evaluate AlphaResearch against 16 baselines on the CSI300, CSI500, and CSI800 stock universes within the Chinese A-share market, considering both predictive quality and downstream strategy performance, where AlphaResearch achieves the best overall performance with annualized returns of 4.87%, 10.96%, and 10.21%, respectively. Ablation studies further confirm that PFFR-driven by pairwise evaluation and experience accumulation -- consistently delivers substantial improvements across all three stock universes.",
+      "authors": [
+        "Zhehao Yin",
+        "Yifei Li",
+        "Wencheng Wu",
+        "Yishuo Zhang",
+        "Jie Yan"
+      ],
+      "published": "2026-12-18T10:40:28Z",
+      "url": "https://arxiv.org/abs/2612.30481",
+      "pdf_url": "https://arxiv.org/pdf/2612.30481.pdf",
+      "categories": [
+        "cs.AI",
+        "cs.CE"
+      ],
+      "primary_category": "cs.AI",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "LLM agents for everyday work",
+        "AI for business and money"
+      ],
+      "matched_keywords": [
+        "agentic",
+        "financial"
+      ],
+      "ranking_reason": "It uses AI agents to automatically discover and improve trading strategies in finance.",
+      "explanation": "This paper introduces AlphaResearch, an AI agent system that automatically discovers and refines trading strategies in financial markets. It learns from past successes and failures to improve its strategies over time.",
+      "why_it_matters": "It demonstrates how AI agents can perform iterative self-improvement without modifying the core model weights.",
+      "project_idea": {
+        "title": "Simple Stock Strategy Evaluator",
+        "description": "Write a Python script that downloads historical stock prices using yfinance and tests a simple moving average crossover strategy. Calculate the total return and maximum drawdown.",
+        "difficulty": "Medium",
+        "time_estimate": "4-5 hours",
+        "no_code_version": "Use an automated trading or no-code backtesting platform to combine two technical indicators and test their historical performance on stock data."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "It uses AI agents to automatically discover and improve trading strategies in finance.",
+          "supported": true,
+          "evidence": "we propose AlphaResearch, a self-evolving agentic apapproach that integrates automated factor discovery with feedback-guided factor refinement.",
+          "reason": "The abstract describes an agentic approach for discovering and refining predictive factors (trading strategies)."
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "This paper introduces AlphaResearch, an AI agent system that automatically discovers and refines trading strategies in financial markets.",
+          "supported": true,
+          "evidence": "we propose AlphaResearch, a self-evolving agentic apapproach that integrates automated factor discovery with feedback-guided factor refinement.",
+          "reason": "The abstract confirms AlphaResearch automatically discovers and refines trading strategies."
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "It learns from past successes and failures to improve its strategies over time.",
+          "supported": true,
+          "evidence": "Successful modification patterns and failure experiences are progressively distilled into reusable natural language refinement skills that guide subsequent factor optimization.",
+          "reason": "The abstract states the system learns from successes and failures to improve over time."
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 3
+    },
+    {
+      "id": "2612.29976",
+      "title": "OS-Native Agents: Autonomous Task Management in the Dynamic Mobile World",
+      "abstract": "Mobile agents can perform an increasingly broad range of tasks on behalf of users. Yet the mobile world continues to change after an agent has acted: application and system states evolve, new information arrives, and users revise their plans. In conventional mobile interaction, the operating system (OS) delivers relevant changes and governs access to device resources, while users decide which ongoing tasks require attention and how to respond across applications. Autonomous task management delegates this coordination to the agent, which requires OS support across interactions: timely access to relevant changes, efficient cross-application capabilities, and execution under user authorization. We therefore introduce OS-native agents, which are recognized by the operating system and integrated into its native state, capability, and trust mechanisms. An OS-native agent receives changes as they happen, routes each change to the task it concerns, and acts through native interfaces under the OS's permission checks until the task ends. We realize OS-native agents on Android and introduce DynamicWorld, a benchmark for managing multiple ongoing tasks on a shared Android phone while applications, system state, and user requests change over time. With GPT-5.4, our agent completes 78.4% of tasks over three runs, against 47.0% for the GUI agent MobileClaw, while using 51.1% fewer model calls.",
+      "authors": [
+        "Qiming Zhu",
+        "Shunian Chen",
+        "Wentao Ge",
+        "Zhengyang Tang",
+        "Xiaoguang Li",
+        "Pinjia He",
+        "Benyou Wang"
+      ],
+      "published": "2026-12-18T03:32:38Z",
+      "url": "https://arxiv.org/abs/2612.29976",
+      "pdf_url": "https://arxiv.org/pdf/2612.29976.pdf",
+      "categories": [
+        "cs.AI"
+      ],
+      "primary_category": "cs.AI",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "AI tools for non-programmers"
+      ],
+      "matched_keywords": [
+        "gui"
+      ],
+      "ranking_reason": "It builds autonomous mobile phone agents that manage tasks and adjust to changes on your device.",
+      "explanation": "This paper introduces OS-native agents, which are AI assistants built directly into mobile operating systems to manage tasks across different apps. They adapt smoothly to system changes and user requests in real time.",
+      "why_it_matters": "Mobile AI is moving away from standalone apps toward deep operating system integration where agents handle multi-app workflows for you.",
+      "project_idea": {
+        "title": "Cross-App Task Automation Script",
+        "description": "Write a Python automation script using Appium or ADB to open a notes app on an emulator, paste a text snippet, and send it via a messaging app automatically.",
+        "difficulty": "Medium",
+        "time_estimate": "5-6 hours",
+        "no_code_version": "Use n8n or Zapier to connect a mobile notification trigger to an AI text summarizer that automatically saves notes to a Google Doc."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "It builds autonomous mobile phone agents that manage tasks and adjust to changes on your device.",
+          "supported": true,
+          "evidence": "We therefore introduce OS-native agents, which are recognized by the operating system and integrated into its native state, capability, and trust mechanisms. An OS-native agent receives changes as they happen, routes each change to the task it concerns, and acts through native interfaces under the OS's permission checks until the task ends.",
+          "reason": "The abstract describes autonomous agents that manage tasks and adapt to device changes."
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "This paper introduces OS-native agents, which are AI assistants built directly into mobile operating systems to manage tasks across different apps.",
+          "supported": true,
+          "evidence": "We therefore introduce OS-native agents, which are recognized by the operating system and integrated into its native state, capability, and trust mechanisms.",
+          "reason": "The abstract confirms OS-native agents are built into the OS to manage tasks across apps."
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "They adapt smoothly to system changes and user requests in real time.",
+          "supported": true,
+          "evidence": "An OS-native agent receives changes as they happen, routes each change to the task it concerns, and acts through native interfaces under the OS's permission checks until the task ends.",
+          "reason": "The abstract states they adapt to system changes and user requests in real time."
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 3
+    }
+  ],
+  "left_out": []
+}
