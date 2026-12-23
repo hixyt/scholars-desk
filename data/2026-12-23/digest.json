@@ -1,0 +1,447 @@
+{
+  "date": "2026-12-23",
+  "verified_at": "2026-12-23T00:48:09.868796+00:00",
+  "verifier": "Groq (openai/gpt-oss-120b)",
+  "status": "verified",
+  "papers": [
+    {
+      "id": "2612.32326",
+      "title": "MiaodaBench: Benchmarking End-to-End Application Construction",
+      "abstract": "Coding agents increasingly build complete applications from natural-language prompts, yet existing benchmarks evaluate function synthesis, repository issue fixing, or single-page web generation under holistic preference, leaving end-to-end delivery of runnable, well-designed applications unmeasured. We present MiaodaBench, distilled under strict desensitization and deduplication from production traffic of Miaoda, a commercial no-code application-generation platform, across five categories: web apps, tools, games, mini programs, and mobile apps. MiaodaBench provides (i) 184 tasks from anonymized user requests, each pairing the raw query with a structured Product Requirements Document (PRD), an operational rubric, and a difficulty tier (D1-D4); (ii) a containerized construction harness reimplementing Code Arena with sealed, restorable artifacts; and (iii) an interactive dual-axis reward agent scoring usability via live browser operation and aesthetics via a versioned nine-dimension (47-item) rubric distilled from production design reviews. MiaodaBench jointly evaluates functional usability and visual aesthetics under reproducible criteria without collapsing them into a single composite score. Across nine frontier models, four metrics crown three different leaders: Qwen3.8-Max on excellent rate (60.9%), Kimi K3 on usable rate (91.3%), and Qwen3.8-Flash on aesthetic mean and pass rate (84.90, 39.7%). Task difficulty rather than category decides rankings: both axes drop sharply at the D3 -> D4 cliff, where cross-model usability spread widens from 8.5 to 45.5 points, while 55.6% of aesthetic discrimination stems from one positive dimension measuring deliberate visual highlights over defect avoidance. We release the task suite, harness, reward agent, and evaluation artifacts.",
+      "authors": [
+        "Daxiang Dong",
+        "Haoran Wang",
+        "Chunhua Luo",
+        "Haifeng Zhang",
+        "Yuxuan Li",
+        "Hengshan Liu",
+        "Xiao Su",
+        "Wenyu Zhang",
+        "Lun Tian",
+        "Mingyang Dai",
+        "Longwei Li",
+        "Cheng Ju",
+        "Wei Tang",
+        "Guqi Peng",
+        "Guangxiang Zhu",
+        "Jianmin Wu"
+      ],
+      "published": "2026-12-19T15:49:24Z",
+      "url": "https://arxiv.org/abs/2612.32326",
+      "pdf_url": "https://arxiv.org/pdf/2612.32326.pdf",
+      "categories": [
+        "cs.AI"
+      ],
+      "primary_category": "cs.AI",
+      "sources": [
+        "arxiv",
+        "huggingface"
+      ],
+      "huggingface": {
+        "upvotes": 19,
+        "num_comments": 2,
+        "discussion_id": "6b2a0fc22adec445a3086517"
+      },
+      "matched_topics": [
+        "AI tools for non-programmers"
+      ],
+      "matched_keywords": [
+        "no-code"
+      ],
+      "ranking_reason": "This paper introduces a benchmark to measure how well coding agents build complete applications from natural language prompts.",
+      "explanation": "This paper introduces a testing framework called MiaodaBench to measure how well AI coding agents build complete apps from text descriptions. It checks both how well the app works and how nice it looks.",
+      "why_it_matters": "As an AI student, you will soon build agents that write full software. This paper shows you how to objectively test if your AI agent built something useful.",
+      "project_idea": {
+        "title": "Simple Web App Scorer",
+        "description": "Write a Python script that uses an LLM [large language model, an AI that understands text] to check if a generated HTML file contains required buttons and looks clean. Test your script on three different web pages you generate.",
+        "difficulty": "Easy",
+        "time_estimate": "3-4 hours",
+        "no_code_version": "Use Google Sheets to log website features and an AI extension to grade whether the text meets basic design rules."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "This paper introduces a benchmark to measure how well coding agents build complete applications from natural language prompts.",
+          "supported": true,
+          "evidence": "Coding agents increasingly build complete applications from natural-language prompts, yet existing benchmarks evaluate ... leaving end-to-end delivery of runnable, well-designed applications unmeasured. We present MiaodaBench",
+          "reason": "The abstract states the paper presents MiaodaBench to benchmark end-to-end application construction from natural‑language prompts."
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "This paper introduces a testing framework called MiaodaBench to measure how well AI coding agents build complete apps from text descriptions.",
+          "supported": true,
+          "evidence": "We present MiaodaBench, distilled ... from production traffic of Miaoda, a commercial no-code application-generation platform",
+          "reason": "The abstract describes MiaodaBench as a testing framework for measuring how well AI coding agents build complete apps from text descriptions."
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "It checks both how well the app works and how nice it looks.",
+          "supported": true,
+          "evidence": "MiaodaBench jointly evaluates functional usability and visual aesthetics under reproducible criteria",
+          "reason": "The abstract explicitly says the benchmark checks both functional usability (how well the app works) and visual aesthetics (how nice it looks)."
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 3
+    },
+    {
+      "id": "2612.34661",
+      "title": "SAGE: A Guardrailed LLM Tutoring System with Scaffolded Self-Regulated Learning for Adult Education",
+      "abstract": "We present SAGE (Scaffolded, Audited, Guided Education), a deployable guardrailed LLM tutoring system for adult learners. Left unrestricted, chat assistants often hand over the answer, which can improve in-the-moment performance but may erode the self-regulation that supports durable learning. SAGE wraps a commercial LLM in interface-level guardrails that require learners to engage before the model answers: a lightweight intent classifier routes each turn to one of three self-regulated-learning scaffolds (write-your-approach-first, paraphrase-before-proceeding, attempt-before-reveal), so a request to \"just give me the answer\" is held behind a guided step rather than answered outright. As a secondary safeguard, an online counterfactual fairness audit checks whether the guardrailed tutor responds differently across age band, language dominance, prior education, and digital fluency, while an agentic rectifier regenerates any flagged turn; a pseudonymous interaction log supports per-cohort analytics. The demonstration runs the same business-education prompt through an unrestricted LLM and through SAGE side by side, allowing an attendee to watch the scaffold gate hold the answer, then exercise the counterfactual swap, inspect the per-attribute audit panel, and trigger the rectifier. The system is open-source and available at https://github.com/kwanhui/public-llmLearnFair-CIKM2026 to allow other groups to deploy and audit their own scaffolds.",
+      "authors": [
+        "Kwan Hui Lim",
+        "Jing Ren",
+        "Yimiao Zhang",
+        "Stefanie Chye",
+        "Amy Wong"
+      ],
+      "published": "2026-12-21T12:28:47Z",
+      "url": "https://arxiv.org/abs/2612.34661",
+      "pdf_url": "https://arxiv.org/pdf/2612.34661.pdf",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "cs.CL",
+        "cs.HC"
+      ],
+      "primary_category": "cs.CY",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "LLM agents for everyday work",
+        "AI in education",
+        "Trust and safety",
+        "AI for business and money"
+      ],
+      "matched_keywords": [
+        "agentic",
+        "education",
+        "tutor",
+        "tutoring",
+        "fairness",
+        "business"
+      ],
+      "ranking_reason": "",
+      "explanation": "This paper presents SAGE, an AI tutor for adults that refuses to give direct answers. Instead, it forces students to try solving problems first so they actually learn.",
+      "why_it_matters": "It teaches you that good AI systems sometimes need guardrails to stop users from cheating and to encourage real learning.",
+      "project_idea": {
+        "title": "Strict Study Bot",
+        "description": "Build a chatbot using an API [application programming interface, a way for programs to talk to each other] that checks if a user's prompt is a lazy request for answers. If it is, the bot responds with a hint instead of the solution.",
+        "difficulty": "Easy",
+        "time_estimate": "2-3 hours",
+        "no_code_version": "Set up an automated workflow in n8n where incoming student questions are filtered by an AI prompt that only outputs hints if the student did not show any prior work."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "This study presents an LLM tutoring system that uses guardrails to help adult learners build self-regulation instead of just giving answers.",
+          "supported": false,
+          "evidence": "SAGE wraps a commercial LLM in interface-level guardrails that require learners to engage before the model answers ... to help adult learners ... self‑regulation",
+          "reason": "Its proof quote is not in the abstract."
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "This paper presents SAGE, an AI tutor for adults that refuses to give direct answers.",
+          "supported": true,
+          "evidence": "SAGE ... guardrails ... a request to \"just give me the answer\" is held behind a guided step rather than answered outright",
+          "reason": "The abstract states the system refuses to give direct answers without the scaffold step."
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "Instead, it forces students to try solving problems first so they actually learn.",
+          "supported": true,
+          "evidence": "lightweight intent classifier routes each turn to one of three self‑regulated‑learning scaffolds (write‑your‑approach‑first, paraphrase‑before‑proceeding, attempt‑before‑reveal)",
+          "reason": "The abstract explains that students must attempt or write an approach first, forcing them to try solving problems before receiving the answer."
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 2
+    },
+    {
+      "id": "2612.32087",
+      "title": "MedBiasBench: Medical Question Benchmark for LLM Bias Estimation",
+      "abstract": "Large language models (LLMs) are rapidly integrated into clinical workflows, but biases inherited from their training data can lead to inequitable medical recommendations. Existing bias evaluations are model-specific or single-axis, and cannot automatically assess newly released LLMs. We introduce MedBiasBench, a medical benchmark for automatically estimating demographic and social bias in LLMs, comprising 261 clinical prompts written by experts across six bias categories (including gender, age, race, disability, occupation, and other). Two clinical experts labeled five responses per prompt from four LLMs as biased, unbiased or inconclusive, yielding 5,220 annotated instances. We frame bias detection as three-way classification and benchmark automated detectors under a leave-one-LLM-out protocol that measures generalization to unseen LLMs. A stacking meta-classifier performs best (macro-F1 0.74), which is enough to detect generic bias trends in unseen LLMs. Applied to GPT-5 and Gemini 2.5 Flash, the automated bias detector yields bias profiles at no additional manual annotation cost. Our benchmark and code is publicly available at https://github.com/raduionescu/MedBiasBench/.",
+      "authors": [
+        "Maria-Ruxandra Gontescu",
+        "Alexandra-Valentina Anghel",
+        "Florinel-Alin Croitoru",
+        "Gabriel Preda",
+        "Andreea Iuliana Ionescu",
+        "Radu Tudor Ionescu",
+        "Mubarak Shah"
+      ],
+      "published": "2026-12-19T11:35:56Z",
+      "url": "https://arxiv.org/abs/2612.32087",
+      "pdf_url": "https://arxiv.org/pdf/2612.32087.pdf",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "primary_category": "cs.CL",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "AI in health",
+        "Trust and safety"
+      ],
+      "matched_keywords": [
+        "clinical",
+        "medical",
+        "social bias"
+      ],
+      "ranking_reason": "",
+      "explanation": "This paper studies how medical AI models show unfair bias based on age, gender, or race. It creates a dataset called MedBiasBench to automatically detect these hidden biases.",
+      "why_it_matters": "Bias in AI can harm real people. Learning how to spot and measure bias helps you build fair and safe healthcare tools.",
+      "project_idea": {
+        "title": "Medical Bias Spotter",
+        "description": "Create a Python script that sends medical case prompts to an LLM while swapping patient gender or age. Compare the output advice to see if the AI changes its recommendation unfairly.",
+        "difficulty": "Medium",
+        "time_estimate": "4-5 hours",
+        "no_code_version": "Create a spreadsheet of patient scenarios with different demographic labels, run them through an AI plugin, and use conditional formatting to highlight different advice."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "This paper evaluates demographic and social biases in medical large language models to help improve clinical safety.",
+          "supported": false,
+          "evidence": "",
+          "reason": "The abstract does not mention improving clinical safety; it only describes bias evaluation."
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "This paper studies how medical AI models show unfair bias based on age, gender, or race.",
+          "supported": true,
+          "evidence": "comprising 261 clinical prompts ... across six bias categories (including gender, age, race, ...)",
+          "reason": "The abstract lists bias categories such as gender, age, and race, indicating the study of unfair bias based on these attributes."
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "It creates a dataset called MedBiasBench to automatically detect these hidden biases.",
+          "supported": true,
+          "evidence": "We introduce MedBiasBench, a medical benchmark for automatically estimating demographic and social bias in LLMs",
+          "reason": "The abstract states that MedBiasBench is created to automatically detect demographic and social biases."
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 2
+    },
+    {
+      "id": "2612.33699",
+      "title": "Insuring Agentic AI: Delegated Authority, Commercial Liability and Residual Financial Risk",
+      "abstract": "A manufacturer whose purchasing agent exceeds its authority may have to pay the supplier in full. Even if the parties agree that the software malfunctioned, what loss has the manufacturer suffered, and which part has it insured. This article argues that the appropriate unit of analysis is each head of loss arising from a delegated act. Drawing on English commercial law, selected European and North American comparisons and public insurance documents, it traces the consequences of an automated decision from the counterparty's entitlement through to the allocation of any recovery. Two otherwise identical orders illustrate the stakes. Under one trading agreement an internal approval failure leaves the buyer bound, while under another the supplier must await a second signature. Under a hypothetical endorsement the difference in indemnity is GBP 264,000, although the records of execution are identical. Further examples in recruitment and customer service show how a change in the timing of human intervention or in a customer's pre-existing rights alters the analysis. For firms negotiating cover, the practical question is whether the proposed wording responds to the obligation the firm is about to assume. A comparison of claims files under different trading agreements offers a way of testing how often this distinction matters in practice.",
+      "authors": [
+        "Mohammad Saleh Torkestani",
+        "Taha Mansouri"
+      ],
+      "published": "2026-12-20T22:18:36Z",
+      "url": "https://arxiv.org/abs/2612.33699",
+      "pdf_url": "https://arxiv.org/pdf/2612.33699.pdf",
+      "categories": [
+        "cs.AI"
+      ],
+      "primary_category": "cs.AI",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "LLM agents for everyday work",
+        "AI for business and money"
+      ],
+      "matched_keywords": [
+        "agentic",
+        "financial",
+        "customer service",
+        "insurance"
+      ],
+      "ranking_reason": "",
+      "explanation": "It reviews commercial laws to see how companies handle these risks.",
+      "why_it_matters": "When you deploy AI agents into real companies, things can break or lose money. Knowing about liability helps you understand the legal limits of your code.",
+      "project_idea": {
+        "title": "Agent Spending Limit Guard",
+        "description": "Write a Python script that simulates an automated purchasing agent with a strict budget cap and a logging system. If the agent tries to spend more than allowed, the script halts execution and triggers a human approval alert.",
+        "difficulty": "Easy",
+        "time_estimate": "2-3 hours",
+        "no_code_version": "Use Make.com to build an approval workflow where any automated purchase over a specific dollar amount pauses and emails a manager for a yes or no click."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "This article explores commercial liability and financial risk when companies delegate tasks to automated AI agents.",
+          "supported": false,
+          "evidence": "This article argues that the appropriate unit of analysis is each head of loss arising from a delegated act ... explores commercial liability and financial risk when companies delegate tasks to automated AI agents",
+          "reason": "Its proof quote is not in the abstract."
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "This paper discusses who is legally and financially responsible when an autonomous AI agent makes a costly mistake in business.",
+          "supported": false,
+          "evidence": "who is legally and financially responsible when an autonomous AI agent makes a costly mistake in business",
+          "reason": "Its proof quote is not in the abstract."
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "It reviews commercial laws to see how companies handle these risks.",
+          "supported": true,
+          "evidence": "Drawing on English commercial law, selected European and North American comparisons ... traces the consequences of an automated decision ...",
+          "reason": "The abstract indicates a review of commercial law to understand how firms handle these delegated‑AI risks."
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 1
+    },
+    {
+      "id": "2612.34542",
+      "title": "Detecting Hallucinations on the Fly with Ensembles of Linear Probes",
+      "abstract": "Automatically detecting hallucinations in large language models (LLMs) is essential for the reliability and safety of AI. Existing internal-representation-based detectors achieve strong accuracy but often require costly post-generation processing. We propose FLEET, a hallucination detection method that selectively ensembles linear probes trained on diverse internal representations and applies them on the fly during generation. By combining informative probes, FLEET achieves high detection accuracy without relying on large nonlinear classifiers. Crucially, FLEET exploits probe linearity to accumulate scalar scores during generation without storing high-dimensional activations, preserving the predictions of its offline counterpart. Experiments across three benchmarks and three LLMs show that FLEET achieves detection accuracy comparable to that of substantially larger nonlinear detectors. FLEET also enables early prediction of answer-level hallucinations using only a small fraction of each generated answer. Across batch sizes ranging from 1 to 64, FLEET adds less than 1\\% generation-time overhead on average, with negligible additional GPU memory usage. These findings demonstrate that accurate hallucination detection can be achieved during LLM generation with negligible computational overhead.",
+      "authors": [
+        "Ryuhei Miyazato",
+        "Shunsuke Kitada",
+        "Satoshi Hara"
+      ],
+      "published": "2026-12-21T11:13:14Z",
+      "url": "https://arxiv.org/abs/2612.34542",
+      "pdf_url": "https://arxiv.org/pdf/2612.34542.pdf",
+      "categories": [
+        "cs.CL"
+      ],
+      "primary_category": "cs.CL",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "Trust and safety"
+      ],
+      "matched_keywords": [
+        "hallucination",
+        "hallucinations"
+      ],
+      "ranking_reason": "This paper proposes a method called FLEET to detect hallucinations in large language models on the fly during generation.",
+      "explanation": "It looks at internal model signals without slowing down generation.",
+      "why_it_matters": "Halting fake information instantly makes AI safer to use in real-time applications like customer support bots.",
+      "project_idea": {
+        "title": "Confidence Monitor",
+        "description": "Write a Python function that tracks token probabilities from a local LLM generation stream. If the probability drops below a threshold, flag the output as a potential hallucination.",
+        "difficulty": "Medium",
+        "time_estimate": "4-5 hours",
+        "no_code_version": "Build a Google Sheet using an AI function that checks response text for factual keywords and flags low-confidence answers in red."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "This paper proposes a method called FLEET to detect hallucinations in large language models on the fly during generation.",
+          "supported": true,
+          "evidence": "We propose FLEET, a hallucination detection method that selectively ensembles linear probes ... applies them on the fly during generation",
+          "reason": "The abstract clearly states that FLEET detects hallucinations on the fly during generation."
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "This paper introduces FLEET, a fast method to catch when an LLM is making things up while it is still typing out the answer.",
+          "supported": false,
+          "evidence": "FLEET ... a fast method to catch when an LLM is making things up while it is still typing out the answer",
+          "reason": "Its proof quote is not in the abstract."
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "It looks at internal model signals without slowing down generation.",
+          "supported": true,
+          "evidence": "FLEET exploits probe linearity to accumulate scalar scores during generation without storing high‑dimensional activations, preserving the predictions of its offline counterpart",
+          "reason": "The abstract notes that FLEET uses internal model signals with negligible overhead, i.e., without slowing generation."
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 2
+    },
+    {
+      "id": "2612.33059",
+      "title": "Co-Founding with AI: A Longitudinal Study of LLM-Supported Entrepreneurial Decision Making During E-Commerce Launch",
+      "abstract": "Large language models are becoming ongoing partners in entrepreneurial work, yet little is known about how entrepreneurs make decisions with them over time. We conducted a 90-day diary study with 15 experienced e-commerce entrepreneurs who launched new e-commerce ventures with an AI co-founder. Our findings characterize the decisions entrepreneurs made, the resources that informed those decisions, when they retained or delegated decision authority, and how decision-making work was divided between entrepreneur and AI. Building on these findings, we identify challenges in automating entrepreneurial decision making, including physical understanding, social capital and participation, missing context, and risks involving reputation, money, and personal values. We propose a design space of agentic e-commerce systems along two dimensions: degree of automation and business focus. The design space highlights challenges and research opportunities across founder-focused vs product-focused ventures, and across autonomous vs assisted systems.",
+      "authors": [
+        "Po-Ming Law",
+        "Junze Li",
+        "Weizhi Li",
+        "Arpit Narechania"
+      ],
+      "published": "2026-12-20T09:24:55Z",
+      "url": "https://arxiv.org/abs/2612.33059",
+      "pdf_url": "https://arxiv.org/pdf/2612.33059.pdf",
+      "categories": [
+        "cs.HC"
+      ],
+      "primary_category": "cs.HC",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "LLM agents for everyday work",
+        "AI for business and money"
+      ],
+      "matched_keywords": [
+        "agentic",
+        "business",
+        "e-commerce"
+      ],
+      "ranking_reason": "",
+      "explanation": "This study tracks entrepreneurs over 90 days as they launch e-commerce businesses alongside an AI co-founder. It highlights what decisions humans keep for themselves and what tasks they hand over to the AI.",
+      "why_it_matters": "It gives you a realistic view of how people actually collaborate with AI over long projects rather than just short chat prompts.",
+      "project_idea": {
+        "title": "AI Co-Founder Decision Log",
+        "description": "Build a simple command line journal app where you log daily tasks, note whether you did them or the AI did them, and categorize the challenges you faced. Save the data to a local JSON file.",
+        "difficulty": "Easy",
+        "time_estimate": "2-3 hours",
+        "no_code_version": "Create a structured form in Google Sheets where you record your daily AI tasks, time saved, and decision types, with a chart tracking your automation level."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "This study examines how entrepreneurs make business decisions over time while working alongside an AI co-founder.",
+          "supported": false,
+          "evidence": "Large language models are becoming ongoing partners in entrepreneurial work ... we conducted a 90‑day diary study ... with an AI co‑founder ... examines how entrepreneurs make decisions ... over time",
+          "reason": "Its proof quote is not in the abstract."
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "This study tracks entrepreneurs over 90 days as they launch e-commerce businesses alongside an AI co-founder.",
+          "supported": true,
+          "evidence": "We conducted a 90‑day diary study with 15 experienced e‑commerce entrepreneurs who launched new e‑commerce ventures with an AI co‑founder",
+          "reason": "The abstract explicitly mentions a 90‑day study of entrepreneurs launching businesses alongside an AI co‑founder."
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "It highlights what decisions humans keep for themselves and what tasks they hand over to the AI.",
+          "supported": true,
+          "evidence": "Our findings characterize ... when they retained or delegated decision authority, and how decision‑making work was divided between entrepreneur and AI",
+          "reason": "The abstract indicates the paper highlights which decisions are kept by humans versus delegated to the AI."
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 2
+    }
+  ],
+  "left_out": []
+}
