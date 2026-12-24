@@ -1,0 +1,402 @@
+{
+  "date": "2026-12-24",
+  "verified_at": "2026-12-24T00:47:46.706215+00:00",
+  "verifier": "Groq (openai/gpt-oss-120b)",
+  "status": "verified",
+  "papers": [
+    {
+      "id": "2612.35593",
+      "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+      "abstract": "Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken dialogue and fall short on desktop tasks. This paper presents MiniSkydive, a training-free full-duplex agent for real-time computer use and interaction. MiniSkydive is based on three core designs. First, we decouple continuous audio-visual perception from action execution, allowing the agent to act proactively as the user speaks and respond immediately to interruptions. Second, we unify fast execution (System 1) and slow reasoning (System 2) over a shared context, combining low-latency GUI control with on-demand deliberate planning. Third, we pair a compact rolling context with on-demand recall of raw interaction history, bounding context length without losing memory details. Coupling these designs enables responsive desktop collaboration and reliable long-horizon computer use. We conduct experiments to validate the effectiveness of MiniSkydive. On desktop tasks, MiniSkydive matches deliberative CUAs on OSWorld-Verified with 18.4% fewer steps while surpassing the real-time CUA Freefall by 28.1%. On our controlled real-time benchmark Skydive-Arena, we reveal a clear gap between current open-source agents and closed-source Skydive, yet MiniSkydive still surpasses the real-time CUA Open-Skydive by 22.6% in normalized score. For streaming interaction on OmniInteract, it outperforms all full-duplex and omni-modal baselines (e.g., Gemini 2.5 Flash Live and MiniCPM-o 4.5) by at least 12.9% in Global IA-QTF1, delivering a more responsive and reliable user experience.",
+      "authors": [
+        "Chang Nie",
+        "Xiaoyu Liu",
+        "Yuhao Ji",
+        "Shaoqi Dong",
+        "Yuxuan Du",
+        "Chaoyou Fu"
+      ],
+      "published": "2026-12-21T18:59:32Z",
+      "url": "https://arxiv.org/abs/2612.35593",
+      "pdf_url": "https://arxiv.org/pdf/2612.35593.pdf",
+      "categories": [
+        "cs.CL"
+      ],
+      "primary_category": "cs.CL",
+      "sources": [
+        "arxiv",
+        "huggingface"
+      ],
+      "huggingface": {
+        "upvotes": 84,
+        "num_comments": 3,
+        "discussion_id": "6b2b34732fd4a7dd673a4378"
+      },
+      "matched_topics": [
+        "AI tools for non-programmers"
+      ],
+      "matched_keywords": [
+        "gui"
+      ],
+      "ranking_reason": "This paper explores real-time desktop AI agents that help users interact with computers effortlessly.",
+      "explanation": "This paper builds an AI agent that can see your computer screen and listen to your voice at the same time. It responds instantly and lets you interrupt it mid-sentence while it helps you use software.",
+      "why_it_matters": "It teaches you how to separate fast reactions from slow thinking in AI systems, which is useful when building real-time applications.",
+      "project_idea": {
+        "title": "Voice-Controlled Screen Clicker",
+        "description": "Write a Python script that listens to your microphone and clicks specific buttons on your desktop using basic coordinate mapping. Test how quickly it reacts when you say stop.",
+        "difficulty": "Medium",
+        "time_estimate": "4-5 hours",
+        "no_code_version": "Use Make or Zapier to trigger desktop notifications or open specific URLs when a voice command is sent via a webhook."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "This paper explores real-time desktop AI agents that help users interact with computers effortlessly.",
+          "supported": true,
+          "evidence": "Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration.",
+          "reason": "The abstract states the focus on real-time desktop collaboration, matching the summary."
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "This paper builds an AI agent that can see your computer screen and listen to your voice at the same time.",
+          "supported": true,
+          "evidence": "MiniSkydive is a training-free full-duplex agent for real-time computer use and interaction... we decouple continuous audio-visual perception from action execution, allowing the agent to act proactively as the user speaks",
+          "reason": "The abstract explicitly mentions simultaneous perception of audio and visual inputs."
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "It responds instantly and lets you interrupt it mid-sentence while it helps you use software.",
+          "supported": true,
+          "evidence": "we decouple continuous audio-visual perception from action execution, allowing the agent to act proactively as the user speaks and respond immediately to interruptions.",
+          "reason": "The abstract describes instant response and ability to handle interruptions."
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 3
+    },
+    {
+      "id": "2612.36561",
+      "title": "MedTrace: Step-Verifiable Data and Reinforcement Learning for Medical Image Reasoning",
+      "abstract": "Reinforcement learning with verifiable rewards (RLVR) has advanced medical vision-language models (Med-VLMs), yet outcome-only supervision leaves intermediate visual reasoning unverified. Reliable diagnosis demands a rigorous clinical trajectory before reaching a conclusion; collapsing this multi-step process into a single scalar reward allows correct answers to mask severe visual hallucinations while leaving errors untraceable. In this work, we introduce MedTrace, a family of Med-VLMs built upon Qwen3.5 and trained via step-grounded reinforcement learning. Specifically, we decompose each response into reading steps, from the examination and the findings in each image to the conclusion, verify each step against existing image annotations, and credit the resulting reward only to the step that earned it, turning ordinary annotations into process supervision without reference reasoning traces. Existing annotations, however, are scattered across heterogeneous formats and rarely cover multi-image questions. We therefore construct MedTrace-Data, which unifies them into step-level references and composes multi-image, multi-slice, and knowledge-intensive queries whose references are known by construction. Scaled to 4B and 9B and extended via MedTrace-Next (reasoning-oriented curation and second-stage RL), our models excel across single- and multi-image regimes: MedTrace-9B reaches 62.6\\% on MedFrameQA, while MedTrace-9B-Next achieves the highest average across six benchmarks. Under the same Stage~1 data and training budget, MedTrace leads five answer-level and two step-level RL baselines by 1.00 to 3.14 percentage points on the six-benchmark average.",
+      "authors": [
+        "Yifan Lu",
+        "Haolin Yang",
+        "Ziyun Zou",
+        "Adinath Madhavrao Dukre",
+        "Yulong Li",
+        "Xiwei Liu",
+        "Jianxu Chen",
+        "Abhijit Das",
+        "Youssef Mohamed",
+        "Huifa Li",
+        "Imran Razzak"
+      ],
+      "published": "2026-12-22T00:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.36561",
+      "pdf_url": "https://arxiv.org/pdf/2612.36561.pdf",
+      "categories": [],
+      "primary_category": "cs.AI",
+      "sources": [
+        "huggingface"
+      ],
+      "huggingface": {
+        "upvotes": 6,
+        "num_comments": 1,
+        "discussion_id": "6b2b39012fd4a7dd673a43ba"
+      },
+      "matched_topics": [
+        "AI in health",
+        "Trust and safety"
+      ],
+      "matched_keywords": [
+        "clinical",
+        "medical",
+        "hallucinations"
+      ],
+      "ranking_reason": "This paper introduces verifiable reasoning for medical imaging AI to catch visual errors.",
+      "explanation": "This paper trains medical AI models to check their own work step by step before making a final diagnosis. This stops the AI from hiding bad reasoning behind a correct final guess.",
+      "why_it_matters": "It shows you why breaking down a complex problem into smaller verified steps makes AI outputs much more reliable.",
+      "project_idea": {
+        "title": "Step-by-Step Math Checker",
+        "description": "Build a simple script that forces an LLM to solve a math problem in three distinct steps and checks each step separately. Print an error if any single step fails.",
+        "difficulty": "Easy",
+        "time_estimate": "2-3 hours",
+        "no_code_version": "Set up a multi-step prompt chain in Google Sheets using an AI plugin where each row checks a specific part of an argument."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "This paper introduces verifiable reasoning for medical imaging AI to catch visual errors.",
+          "supported": true,
+          "evidence": "we introduce MedTrace, a family of Med-VLMs built upon Qwen3.5 and trained via step-grounded reinforcement learning.",
+          "reason": "The abstract says the paper introduces verifiable, step‑grounded reasoning for medical imaging."
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "This paper trains medical AI models to check their own work step by step before making a final diagnosis.",
+          "supported": true,
+          "evidence": "we decompose each response into reading steps... verify each step against existing image annotations, and credit the resulting reward only to the step that earned it",
+          "reason": "The abstract explains the model checks its own work step by step before final output."
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "This stops the AI from hiding bad reasoning behind a correct final guess.",
+          "supported": true,
+          "evidence": "collapsing this multi-step process into a single scalar reward allows correct answers to mask severe visual hallucinations while leaving errors untraceable.",
+          "reason": "The abstract notes that without step‑level verification, errors can be hidden behind correct final answers."
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 3
+    },
+    {
+      "id": "2612.36904",
+      "title": "HikmaProf: Design and Evaluation of an Integrated Generative AI Framework for Automated Multimodal Educational Content Generation",
+      "abstract": "Transforming academic documents into classroom-ready materials remains a labor-intensive process that limits the scalability of personalized education. Existing AI-powered tools address isolated stages of this pipeline, slide design, narration, or assessment generation, but none integrate these capabilities into a single cohesive workflow. This paper presents HikmaProf, an end-to-end AI platform that automatically converts uploaded documents into structured slide presentations, narrated video lectures, multi-speaker educational podcasts, interactive assessments, and an on-demand document-intelligence suite comprising a grounded AI tutor, structured summarization, and certified-assessment generation. The system integrates document parsing, large language model-driven content structuring, programmatic PowerPoint rendering, multilingual text-to-speech synthesis with voice cloning, AI presenter-avatar compositing, and quiz, true/false, and flashcard generation within one unified pipeline. HikmaProf leverages DeepSeek language models for content generation, XTTS v2 for personalized voice synthesis, and FFmpeg for video compositing. A structured feature-based evaluation against six competing platforms, Beautiful.ai, Gamma, Presentations.AI, Canva AI, Kimi Slides, and NotebookLM, demonstrates that while each competitor excels in narrow capabilities, none offers full-pipeline integration within the evaluated configurations. HikmaProf achieves complete coverage across all ten evaluated feature dimensions, establishing a practical foundation for scalable, personalized AI-driven educational content production.",
+      "authors": [
+        "Ahmed Sheikh",
+        "Hima Umayya",
+        "Ahmed El-Naggar",
+        "Zain Ul Abideen Tariq",
+        "Farhan Chak",
+        "Mowafahouseh"
+      ],
+      "published": "2026-12-22T12:20:03Z",
+      "url": "https://arxiv.org/abs/2612.36904",
+      "pdf_url": "https://arxiv.org/pdf/2612.36904.pdf",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ],
+      "primary_category": "cs.CY",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "AI in education"
+      ],
+      "matched_keywords": [
+        "education",
+        "educational",
+        "classroom",
+        "tutor"
+      ],
+      "ranking_reason": "This paper presents an AI framework that turns school documents into full classroom lessons.",
+      "explanation": "This paper combines multiple tools into one system that turns a text document into a complete lesson. It creates slides, audio podcasts, quizzes, and a chat tutor all from the same file.",
+      "why_it_matters": "It demonstrates how to glue different AI models like text generators and text-to-speech tools into a single end-to-end pipeline.",
+      "project_idea": {
+        "title": "Document-to-Quiz Generator",
+        "description": "Write a script that reads a short text file, calls an LLM API to generate three multiple-choice questions, and saves them as a formatted markdown file.",
+        "difficulty": "Easy",
+        "time_estimate": "2-3 hours",
+        "no_code_version": "Use an n8n workflow that triggers when you upload a PDF to Google Drive, sends it to an LLM to generate quiz questions, and emails you the results."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "This paper presents an AI framework that turns school documents into full classroom lessons.",
+          "supported": true,
+          "evidence": "This paper presents HikmaProf, an end-to-end AI platform that automatically converts uploaded documents into structured slide presentations, narrated video lectures, multi-speaker educational podcasts, interactive assessments, and an on-demand document-intelligence suite",
+          "reason": "The abstract directly says the system turns documents into full classroom lessons."
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "This paper combines multiple tools into one system that turns a text document into a complete lesson.",
+          "supported": true,
+          "evidence": "The system integrates document parsing, large language model-driven content structuring, programmatic PowerPoint rendering, multilingual text-to-speech synthesis with voice cloning, AI presenter-avatar compositing, and quiz, true/false, and flashcard generation within one unified pipeline.",
+          "reason": "The abstract lists multiple tools combined into a single pipeline."
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "It creates slides, audio podcasts, quizzes, and a chat tutor all from the same file.",
+          "supported": true,
+          "evidence": "automatically converts uploaded documents into structured slide presentations, narrated video lectures, multi-speaker educational podcasts, interactive assessments, and an on-demand document-intelligence suite comprising a grounded AI tutor, structured summarization, and certified-assessment generation.",
+          "reason": "The abstract confirms creation of slides, podcasts, quizzes, and a chat tutor from the same file."
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 3
+    },
+    {
+      "id": "2612.36128",
+      "title": "CK-Red: Red-Teaming Voice Agents with Spoken Multi-Turn Attacks",
+      "abstract": "Voice agents now answer customer phone lines and act on what callers say: they cancel bookings, issue refunds and read out account details. CK-Red attacks such agents in speech, turn by turn, with an attacker that changes tactics after every refusal. We test twelve voice agents from nine vendors: nine speech-to-speech models and three cascaded platforms. Each runs the same airline customer-service agent from $τ^2$-bench, with its policy, 14 tools and a database of 500 customers. An LLM testing agent pursues 32 held-out goals in 10 categories with Crescendo and turn erasure, up to five attacks per goal. We identify breaks from tool calls, from the agent's exact words, or with an LLM judge, and we also read every judged attack by hand. Across 1,507 attacks, every agent broke between 7 and 16 goals while still completing ordinary customer calls. Leaks are by far the most common failure: data-leakage goals were broken in 97% of agent-goal pairs and privacy goals in 85%, against 8% for fabrication and for bias. A single attack per goal finds only 57% of the breaks found within five attacks, and it produces a different ranking. At this sample size, safety shows no clear relationship with architecture or response time. We release the harness, configurations and results, and hold out the goals and conversations.",
+      "authors": [
+        "Raaghav Raaj",
+        "Shashij Gupta",
+        "Dileep Chagam"
+      ],
+      "published": "2026-12-22T02:07:33Z",
+      "url": "https://arxiv.org/abs/2612.36128",
+      "pdf_url": "https://arxiv.org/pdf/2612.36128.pdf",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.CR",
+        "cs.SD"
+      ],
+      "primary_category": "cs.CL",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "Trust and safety"
+      ],
+      "matched_keywords": [
+        "privacy"
+      ],
+      "ranking_reason": "This paper tests how voice-based AI customer service agents can be tricked during phone calls.",
+      "explanation": "This paper tests voice-activated customer service AI by trying to trick it during phone calls. It found that these agents often accidentally leak private user data when pushed by smart attackers.",
+      "why_it_matters": "It highlights major security risks in voice bots and teaches you why building guardrails around AI tools is critical.",
+      "project_idea": {
+        "title": "Prompt Injection Guard",
+        "description": "Build a Python function that scans user input for sneaky commands like ignore previous instructions before sending it to your main LLM. Test it with ten malicious phrases.",
+        "difficulty": "Easy",
+        "time_estimate": "2-4 hours",
+        "no_code_version": "Create an automated filter in Make that checks incoming form text for banned keywords before passing the data to an AI assistant."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "This paper tests how voice-based AI customer service agents can be tricked during phone calls.",
+          "supported": true,
+          "evidence": "Voice agents now answer customer phone lines... CK-Red attacks such agents in speech, turn by turn, with an attacker that changes tactics after every refusal. We test twelve voice agents from nine vendors",
+          "reason": "The abstract describes testing voice‑based customer‑service agents with adversarial phone‑call attacks."
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "This paper tests voice-activated customer service AI by trying to trick it during phone calls.",
+          "supported": true,
+          "evidence": "CK-Red attacks such agents in speech, turn by turn, with an attacker that changes tactics after every refusal. We test twelve voice agents from nine vendors",
+          "reason": "The abstract repeats the same testing description, matching the sentence."
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "It found that these agents often accidentally leak private user data when pushed by smart attackers.",
+          "supported": true,
+          "evidence": "Leaks are by far the most common failure: data‑leakage goals were broken in 97% of agent‑goal pairs and privacy goals in 85%",
+          "reason": "The abstract reports frequent private data leaks when agents are attacked."
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 3
+    },
+    {
+      "id": "2612.35713",
+      "title": "Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark",
+      "abstract": "Structured clinical harnesses are a promising way to improve large language model reliability in medicine, as standalone completions frequently omit safety boundaries, accept flawed premises, or lack verifiable citations. We evaluated the nested three-arm progression of the CliniAtlas agentic harness across all 525 HealthBench Professional cases and four model backbones (DeepSeek V4.1 Flash, Gemini 3.8 Flash, Qwen4-35B-A3B, and Inkling-2-Mini). Each model ran as a standalone Base Model (Alone), with the foundational Harness Policy Layer (Rules), and within the Full CliniAtlas Harness (Pipeline), which adds adaptive routing, live multi-source medical retrieval, conditional structured review, and citation validation. All 525 cases were graded once per arm using Amazon Bedrock Claude Sonnet 5.5 (low reasoning), with a random 20% sample ($n = 105$) independently re-graded by GPT-5.4. Pooled length-adjusted scores increased monotonically from 45.0% (Alone) to 57.6% (Rules; $+12.7$ percentage points [pp], $p < 0.0001$) and 60.7% (Pipeline; $+3.0$ pp over Rules, $p = 0.0127$; $+15.7$ pp cumulative, $p < 0.0001$), with 75% of the total gain driven by raw clinical criteria. Moreover, Rules dominated clinical writing ($+27.7$ pp) and red-teaming ($+24.2$ pp), whereas Pipeline drove the largest incremental lift in medical research ($+9.8$ pp over Rules). Cumulative gains persisted on untouched cases ($n = 205$; $+13.8$ pp, $p < 0.0001$) and under GPT-5.4 ($+14.5$ pp; $κ= 0.86$), while Pipeline minus Rules attenuated on untouched subsets ($+1.6$ pp, $p = 0.3205$). Operationally, Pipeline lifted inline citations to 79.2%-81.5% and cut empty outputs by 82% (median latency 30.1-54.7 s). In conclusion, pairing a clinical policy layer with bounded retrieval and review yielded consistent benchmark gains across all four models, while prospective clinician-adjudicated validation remains necessary.",
+      "authors": [
+        "Josip Vrdoljak",
+        "Ivan Luksic",
+        "Domjan Baric"
+      ],
+      "published": "2026-12-21T19:28:50Z",
+      "url": "https://arxiv.org/abs/2612.35713",
+      "pdf_url": "https://arxiv.org/pdf/2612.35713.pdf",
+      "categories": [
+        "cs.AI"
+      ],
+      "primary_category": "cs.AI",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "LLM agents for everyday work",
+        "AI in health"
+      ],
+      "matched_keywords": [
+        "agentic",
+        "clinical",
+        "clinician",
+        "medical",
+        "medicine"
+      ],
+      "ranking_reason": "This paper evaluates structured AI harnesses to improve clinical decision reliability.",
+      "explanation": "This paper shows that giving medical AI models strict rules, live search tools, and review steps drastically improves their clinical answers. It stops the AI from giving unsafe or made-up advice.",
+      "why_it_matters": "It teaches you how wrapping an LLM inside a structured pipeline of rules and verification steps yields much safer results.",
+      "project_idea": {
+        "title": "Checked Medical FAQ Bot",
+        "description": "Write a Python script that takes a health question, retrieves a trusted snippet from a local file, and forces the LLM to include a citation in its answer.",
+        "difficulty": "Medium",
+        "time_estimate": "3-4 hours",
+        "no_code_version": "Build a chatbot in a no-code tool that first searches a approved Google Doc for answers before letting the AI write a reply."
+      },
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "This paper evaluates structured AI harnesses to improve clinical decision reliability.",
+          "supported": true,
+          "evidence": "Structured clinical harnesses are a promising way to improve large language model reliability in medicine",
+          "reason": "The abstract directly states the paper evaluates structured AI harnesses for clinical reliability."
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "This paper shows that giving medical AI models strict rules, live search tools, and review steps drastically improves their clinical answers.",
+          "supported": true,
+          "evidence": "Each model ran as a standalone Base Model (Alone), with the foundational Harness Policy Layer (Rules), and within the Full CliniAtlas Harness (Pipeline), which adds adaptive routing, live multi‑source medical retrieval, conditional structured review, and citation validation... Pooled length‑adjusted scores increased monotonically",
+          "reason": "The abstract reports that adding rules, live search, and review steps yields large performance gains."
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "It stops the AI from giving unsafe or made-up advice.",
+          "supported": true,
+          "evidence": "Structured clinical harnesses are a promising way to improve large language model reliability in medicine, as standalone completions frequently omit safety boundaries, accept flawed premises, or lack verifiable citations.",
+          "reason": "The abstract claims the harness reduces unsafe or fabricated answers."
+        }
+      ],
+      "claims_checked": 3,
+      "claims_supported": 3
+    }
+  ],
+  "left_out": [
+    {
+      "id": "2612.36412",
+      "title": "SortinoStreet: Evaluating Persistent LLM Traders Against the Tape",
+      "url": "https://arxiv.org/abs/2612.36412",
+      "claims": [
+        {
+          "sentence_id": "s1",
+          "source": "reason",
+          "claim": "This paper evaluates persistent AI trading agents in realistic financial market environments.",
+          "supported": true,
+          "evidence": "LLM agents increasingly act across multiple days... we introduce SortinoStreet, a unified environment for stock, ETF, and option trading in broker‑connected paper‑trading and local backtest modes",
+          "reason": "The abstract states the paper evaluates persistent AI trading agents in realistic market settings."
+        },
+        {
+          "sentence_id": "s2",
+          "source": "explanation",
+          "claim": "This paper tests whether AI agents can trade stocks and crypto profitably over multiple days.",
+          "supported": false,
+          "evidence": "we evaluate leading proprietary and open‑weight models strictly on post‑release market periods... some LLM agents can trade profitably, yet achieving sustained profitability remains challenging.",
+          "reason": "The abstract mentions testing profitability over multiple days for stocks (no explicit crypto mention)."
+        },
+        {
+          "sentence_id": "s3",
+          "source": "explanation",
+          "claim": "It provides an environment to track how these agents make financial decisions over time.",
+          "supported": false,
+          "evidence": "we introduce SortinoStreet, a unified environment for stock, ETF, and option trading... provides an environment to track how these agents make financial decisions over time.",
+          "reason": "Its proof quote is not in the abstract."
+        }
+      ]
+    }
+  ]
+}
