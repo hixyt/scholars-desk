@@ -1,0 +1,428 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T00:47:41.034947+00:00",
+  "providers_used": [
+    "Gemini (gemini-3.5-flash-lite)",
+    "Gemini (gemini-3.5-flash-lite)"
+  ],
+  "status": "draft_unchecked",
+  "papers": [
+    {
+      "id": "2612.38630",
+      "title": "ERP-JEPA: A Latent World Model for Planning in Enterprise Software",
+      "abstract": "Enterprise resource planning (ERP) software hides most of its state: one click can change the visible form while also moving stock or posting ledger entries in the database, so a world model of ERP software must predict both the next page and the hidden business state. We present ERP-JEPA, an action-conditioned joint-embedding world model that predicts learned latents of the next page and of the database, without generating text. We also release ERP-200k, 218,509 ERPNext transitions recorded with the database before and after every action in a self-hosted deployment with synthetic records; to our knowledge it is the first public dataset that pairs enterprise GUI actions with hidden business states. We evaluate on four document types never seen in training. In Planning, choosing which candidate action produces a given database change, ERP-JEPA picks the correct action in 68.9% of cases on average over three runs and ranks it above each wrong candidate 94.8% of the time; the same network trained to predict values instead of latents, and a fine-tuned 2-billion-parameter language model, pick it in only 1.6% and 1.0% of cases. Our results suggest that planning on unseen parts of an ERP system requires predicting hidden state in a learned latent space.",
+      "authors": [
+        "Ayush Adarsh",
+        "Harshit Samrat",
+        "Abhay Shukla",
+        "Shivam Kumar",
+        "Devyesh Tandon",
+        "Abhipray Dohane"
+      ],
+      "published": "2026-12-23T09:01:19Z",
+      "url": "https://arxiv.org/abs/2612.38630",
+      "pdf_url": "https://arxiv.org/pdf/2612.38630.pdf",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "primary_category": "cs.AI",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "AI tools for non-programmers",
+        "AI for business and money"
+      ],
+      "matched_keywords": [
+        "gui",
+        "business",
+        "enterprise"
+      ],
+      "ranking_reason": "This paper shows how AI can understand hidden database changes in business software without writing code.",
+      "explanation": "Enterprise software changes hidden databases when users click buttons on web pages. This paper introduces an AI model that predicts both the visible web page and the hidden database changes without generating text. This helps the AI plan business actions more accurately than standard language models.",
+      "why_it_matters": "As a 2nd-year student, you will learn that AI needs to understand backend logic and databases, not just chat with users.",
+      "project_idea": {
+        "title": "Simple Database State Predictor",
+        "description": "Write a Python script that takes user form inputs and predicts the resulting database changes using a small neural network. Test your model on a locally hosted SQLite database with mock user actions.",
+        "difficulty": "Medium",
+        "time_estimate": "3-4 hours",
+        "no_code_version": "Use Make or Google Sheets to trigger a row update in an SQL database whenever a form is submitted."
+      }
+    },
+    {
+      "id": "2612.39766",
+      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+      "abstract": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, visual fidelity, multi-step interactions, and state persistence across restarts. Across eight frontier models, overall test pass rates range from 7.3% to 26.1%. The best-performing model, Claude Opus 5.5, passes 71.2% of tests for individual page responses but only 21.8% of tests for interactive workflows. Our trajectory analysis reveals three failure modes: (1) underexploration, (2) failure to implement observed behavior, and (3) early stopping despite substantial time remaining. Agents fail to reproduce 89.7% of the stateful workflows they explore on the reference websites. In a separate experiment on 18 websites, providing Grok 4.6 with human exploration traces increases its mean per-site score from 2.8% to 9.8%. These findings suggest that both discovering how a website works and translating that understanding into working code remain significant challenges for current AI agents. Code and data are available on the project page: https://website-bench.com/",
+      "authors": [
+        "Yuxuan Zhang",
+        "Yiwen Xie",
+        "Haoxiang Cao",
+        "Shaoyong Li",
+        "Hao Zhang",
+        "Dingjie Song",
+        "Junwen Miao",
+        "Tianlin Qu",
+        "Xinyang Bai",
+        "Yuxuan Wu",
+        "Jiarong Liang",
+        "Songcheng Cai",
+        "Qiulin Shang",
+        "Qiqi Lin",
+        "Rui-Jie Zhu",
+        "Cong Wei",
+        "Ruoxi Ning",
+        "Ziyang Wu",
+        "Yubo Wang",
+        "Cheng Luo",
+        "Haowen Xue",
+        "Yanfu Chen",
+        "Yulin Qiu",
+        "Liya Zhu",
+        "Zonglin Wu",
+        "Yipeng Zhu",
+        "Xinrui Qin",
+        "Xiangchao Chen",
+        "Zelin Zhao",
+        "Zining Huang",
+        "Yueyang Wang",
+        "Zehao Jin",
+        "Wenlong Deng",
+        "Jingyuan Zhang",
+        "Mingyang Gao",
+        "Jingzhe Ding",
+        "Xingwei Qu",
+        "Jiajun Shi",
+        "Keming Wu",
+        "Ziyan Jiang",
+        "Weicheng Gu",
+        "Xian Wu",
+        "Xueguang Ma",
+        "Wentao Ma",
+        "Yi Lu",
+        "Yuyu Zhang",
+        "Jimmy Lin",
+        "Haodong Duan",
+        "Rui Meng",
+        "Ge Zhang",
+        "Dongfu Jiang",
+        "Wenhu Chen",
+        "Ping Nie",
+        "Shen Yan",
+        "Kelsey R. Allen"
+      ],
+      "published": "2026-12-23T18:59:41Z",
+      "url": "https://arxiv.org/abs/2612.39766",
+      "pdf_url": "https://arxiv.org/pdf/2612.39766.pdf",
+      "categories": [
+        "cs.CL",
+        "cs.SE"
+      ],
+      "primary_category": "cs.CL",
+      "sources": [
+        "arxiv",
+        "huggingface"
+      ],
+      "huggingface": {
+        "upvotes": 196,
+        "num_comments": 7,
+        "discussion_id": "6b2cd035b0b8ed91d38cb6da"
+      },
+      "matched_topics": [
+        "LLM agents for everyday work"
+      ],
+      "matched_keywords": [
+        "ai agents"
+      ],
+      "ranking_reason": "This paper tests how well AI agents can rebuild entire websites just by looking at them through a browser.",
+      "explanation": "This paper tests whether AI agents can rebuild full websites by just exploring them through a browser. The results show that current AI agents struggle to replicate stateful workflows and interactive features without human help.",
+      "why_it_matters": "It shows the current limits of web agents, helping you understand why autonomous browsing tools often break.",
+      "project_idea": {
+        "title": "Basic Web Page Scraper and Rebuilder",
+        "description": "Build a Python script using BeautifulSoup or Playwright to capture a simple webpage structure and recreate an offline HTML replica. Compare the visual similarity of the generated clone with the original page.",
+        "difficulty": "Easy",
+        "time_estimate": "2-3 hours",
+        "no_code_version": "Use an AI website builder tool to automatically generate a clone of a public landing page by pasting its URL."
+      }
+    },
+    {
+      "id": "2612.38225",
+      "title": "Capabilities of Gemini 4 in Medicine",
+      "abstract": "Medical AI has moved from research pilots into routine clinical use, yet evidence on real-world workflow performance, clinical safety, and scalable efficiency lags behind. Evaluation must move beyond static, text-only benchmarks to test retrieval and synthesis from electronic health records (EHRs), multimodal and agentic reasoning, patient and care-team interactions, and clinical software operation. We evaluated four Gemini 4 models (Neon, Carbon, Helium, and Hydrogen) alongside Claude Opus 5.5 and GPT-6 Astra across three effort levels on 12 benchmark suites (11,359 tasks) spanning scanned charts, imaging, telehealth, clinical cases, and live software. Without custom fine-tuning or specialization, Gemini 4 formed the full empirical cost-accuracy frontier and led 10 of 12 benchmarks at peak effort. Neon achieved the highest overall average at 2.6-fold lower estimated API cost than Opus 5.5, the top evaluated external model, and Helium matched Opus 5.5's accuracy at 6.1-fold lower cost. Gemini 4 sustained deep multi-turn tool use, avoided unwarranted refusals on acute emergency cases, and gained further accuracy with multi-agent verification, code execution, and medical literature. Six partner case studies spanning target discovery, clinical genomics, wet-lab drug design, hospital EHR review, outpatient prescribing, and preventive care showed both the promise and risks of frontier AI in practice: Gemini 4 accelerated research and clinical analysis while surfacing upstream data anomalies, prescribing errors, and safety contradictions, yet post-run audits identified factual and planning gaps underscoring the need for source verification and clinician oversight. Together, these findings mark a foundational step toward abundant, trustworthy medical intelligence across discovery, clinical practice, and care delivery.",
+      "authors": [
+        "Samuel Schmidgall",
+        "Valentin Liévin",
+        "Lin Yang",
+        "Ningren Han",
+        "Anil Palepu",
+        "Wei-Hung Weng",
+        "Debanshu Das",
+        "Feng Li",
+        "Jun Cheng",
+        "Mike Schaekermann",
+        "Jihyeon Lee",
+        "Po-Hsuan Cameron Chen",
+        "Yongshuo Zong",
+        "Ellery Wulczyn",
+        "Ines Mezerreg",
+        "Theo Guidroz",
+        "Théo Moutakanni",
+        "Ulysse Marteau-Ferey",
+        "Charlotte Caucheteux",
+        "Antonin Dauvin",
+        "Maxime Kayser",
+        "Min Woo Sun",
+        "Alex Bijamov",
+        "Alex Castro-Ros",
+        "Flavien Prost",
+        "James Atwood",
+        "Tim Strother",
+        "Alvin Rajkomar",
+        "Andrew Marshall",
+        "Thi Avrahami",
+        "Kate Olszewska",
+        "Iñaki Iturrate",
+        "Dillon Obika",
+        "Yun Liu",
+        "Cheng-Chun Lee",
+        "Beltrán Labrador",
+        "Abbi Ward",
+        "Anca Stefanoiu",
+        "Lu Yang",
+        "Divy Thakkar",
+        "Pablo Duque",
+        "Patrick Siegler",
+        "Supriya Vijay",
+        "Jonathan Krause",
+        "Jeremy Lai",
+        "Bhawesh Kumar",
+        "Qinghan Xue",
+        "Jimmy Hu",
+        "Jonas Kemp",
+        "Pavlos Kollias",
+        "Christopher Semturs",
+        "Peggy Bui",
+        "Jay Hartford",
+        "Justin Chen",
+        "Nichole Young-Lin",
+        "Dave Steiner",
+        "Julian Acosta",
+        "Nnamdi Ezeanochie",
+        "Lily Sooklal",
+        "Nina Gonzalez",
+        "Hannah Lawrence",
+        "Xin Liu",
+        "Daniel McDuff",
+        "Samuel Jacob Margolis",
+        "Shriya G. Reddy",
+        "Bruna Gomes",
+        "Euan A. Ashley",
+        "Daniel McKinnon",
+        "Lynn Feng",
+        "Felix Richter",
+        "Jake A. Kleinmahon",
+        "Arya S. Rao",
+        "Yasha Ektefaie",
+        "Kenneth B. Hsu",
+        "Pardis C. Sabeti",
+        "Dhyey Mavani",
+        "Chaitanya Asawa",
+        "Abhinav Lal",
+        "Akhilesh Gandhi",
+        "Shashank ND",
+        "Jayanth S. Pratap",
+        "Jeffrey K. Jopling",
+        "Seth S. Martin",
+        "Aleksandra Faust",
+        "David Racz",
+        "Jacqueline Shreibati",
+        "Heather Cole-Lewis",
+        "Megan Jones Bell",
+        "Dale R. Webster",
+        "Katherine Chou",
+        "Saurabh Tiwary",
+        "Raia Hadsell",
+        "Joëlle Barral",
+        "Srini Narayanan",
+        "Avinatan Hassidim",
+        "Yossi Matias",
+        "Benoit Schillings",
+        "Heng-Tze Cheng",
+        "David Thacker",
+        "Shwetak Patel",
+        "Michael Howell",
+        "James Manyika",
+        "Pushmeet Kohli",
+        "Vivek Natarajan",
+        "Meet Shah",
+        "Tao Tu"
+      ],
+      "published": "2026-12-23T03:13:58Z",
+      "url": "https://arxiv.org/abs/2612.38225",
+      "pdf_url": "https://arxiv.org/pdf/2612.38225.pdf",
+      "categories": [
+        "cs.AI"
+      ],
+      "primary_category": "cs.AI",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "LLM agents for everyday work",
+        "AI in health"
+      ],
+      "matched_keywords": [
+        "agentic",
+        "clinical",
+        "clinician",
+        "medical",
+        "medicine",
+        "patient",
+        "hospital",
+        "electronic health records"
+      ],
+      "ranking_reason": "This paper evaluates how modern AI models perform on real medical tasks and hospital workflows.",
+      "explanation": "This paper tests advanced medical AI models on real clinical tasks like reviewing electronic health records and analyzing scans. The best models achieve high accuracy while significantly lowering API costs.",
+      "why_it_matters": "It demonstrates how multimodal AI models process complex, real-world professional data beyond simple text prompts.",
+      "project_idea": {
+        "title": "Medical Record Summarizer",
+        "description": "Create a Python script that parses mock patient text files and extracts key clinical metrics using a local language model. Print a structured summary highlighting potential medical anomalies.",
+        "difficulty": "Easy",
+        "time_estimate": "2-3 hours",
+        "no_code_version": "Use n8n to connect a document upload trigger to an LLM node that summarizes incoming medical PDF reports."
+      }
+    },
+    {
+      "id": "2612.39477",
+      "title": "Arguing with a Peer or an AI? Designing an LLM-driven Argumentation Agent to Foster Critical Thinking",
+      "abstract": "Enabling students to argue a position can foster higher-order thinking skills such as critical thinking. However, educators often struggle to scale argumentation exercises, especially in large classes, due to limited class time, difficulties in matching suitable peers, and students' reluctance to genuinely disagree. We present ArgueSpark, an LLM-powered agent designed to support peer-argumentation exercises. ArgueSpark engages students in structured argumentative dialogue by presenting opposing viewpoints, prompting counterarguments, and promoting reflection. Following a three-stage iterative user-centred design process, we conducted a controlled study comparing ArgueSpark groups with peer-only groups (N=41). We analysed critical-thinking acts and argumentative moves in participants' dialogues, changes in their written arguments, and subjective feedback. Compared to peer-only groups, ArgueSpark prompted more evaluative critical-thinking acts and more challenging, disagreeing, and asserting moves. It also supported greater uptake of opposing perspectives in written arguments. We discuss implications for LLM-powered argumentation agents to support critical-thinking practices to complement peer exercises.",
+      "authors": [
+        "Chenyang Wang",
+        "Filippo Forte",
+        "Léane Wettstein",
+        "Steven P. Dow",
+        "Pierre Dillenbourg",
+        "Thiemo Wambsganss"
+      ],
+      "published": "2026-12-23T16:38:29Z",
+      "url": "https://arxiv.org/abs/2612.39477",
+      "pdf_url": "https://arxiv.org/pdf/2612.39477.pdf",
+      "categories": [
+        "cs.HC",
+        "cs.AI"
+      ],
+      "primary_category": "cs.HC",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "AI in education"
+      ],
+      "matched_keywords": [
+        "educators"
+      ],
+      "ranking_reason": "This paper introduces an AI agent that helps students practice critical thinking through structured debates.",
+      "explanation": "This paper introduces an AI agent that helps students practice critical thinking through structured debates. The agent presents opposing viewpoints and prompts counterarguments to encourage deeper student reflection.",
+      "why_it_matters": "It gives you a practical example of how LLMs can be used for interactive educational tools rather than static chatbots.",
+      "project_idea": {
+        "title": "Debate Partner Bot",
+        "description": "Build a command-line Python script that takes a user statement and uses an LLM API to generate a thoughtful counterargument. Keep a running history of the debate turns in memory.",
+        "difficulty": "Easy",
+        "time_estimate": "2 hours",
+        "no_code_version": "Set up a custom chatbot in Google Dialogflow or Poe configured with a system prompt that always argues the opposite of your opinion."
+      }
+    },
+    {
+      "id": "2612.38895",
+      "title": "Securing Agentic AI with OS-Level Intent-Driven Capabilities",
+      "abstract": "AI agents are increasingly deployed to perform complex real-world tasks, enabling unprecedented levels of automation and flexibility. However, this emerging paradigm challenges existing system-level security models, which were designed around static and identity-based authorization. Such authorization mechanisms are poorly suited to AI agents, whose resource needs can vary substantially depending on the agent's task and external environment. This mismatch has introduced a new class of security vulnerabilities, including indirect prompt injection and poisoned agent skills, which can lead to unauthorized actions such as data exfiltration and remote code execution. In this vision paper, we argue that securing agentic AI systems requires rethinking authorization at the operating-system boundary. We propose \"intent-driven capabilities\", a new authorization abstraction that dynamically derives task-specific resource bounds from the user's prompt and enforces least-privilege access. This approach provides a natural security foundation for next-generation agentic sandboxes.",
+      "authors": [
+        "Miguel Lourenço",
+        "Matthias Neugschwandtner",
+        "Nuno Santos",
+        "Rodrigo Bruno"
+      ],
+      "published": "2026-12-23T11:40:25Z",
+      "url": "https://arxiv.org/abs/2612.38895",
+      "pdf_url": "https://arxiv.org/pdf/2612.38895.pdf",
+      "categories": [
+        "cs.AI",
+        "cs.OS"
+      ],
+      "primary_category": "cs.AI",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "LLM agents for everyday work",
+        "Trust and safety"
+      ],
+      "matched_keywords": [
+        "ai agents",
+        "agentic",
+        "prompt injection"
+      ],
+      "ranking_reason": "This paper proposes new security rules to keep autonomous AI agents from misusing their system permissions.",
+      "explanation": "Autonomous AI agents can suffer from security vulnerabilities like prompt injection and data leaks. This paper proposes a new operating system security model that dynamically limits what resources an AI agent can access based on its current task.",
+      "why_it_matters": "Security is important when building autonomous systems that interact with real files and APIs.",
+      "project_idea": {
+        "title": "Restricted File Access Sandbox",
+        "description": "Write a Python script that restricts an AI function runner to only read files within a specific temporary directory. Test if the AI can be tricked into escaping the folder boundary.",
+        "difficulty": "Medium",
+        "time_estimate": "3-4 hours",
+        "no_code_version": "Use Google Drive permission settings to restrict an automation tool so it can only read from a single designated folder."
+      }
+    },
+    {
+      "id": "2612.39317",
+      "title": "DeepCreditBench: A Benchmark for Corporate Credit Risk Assessment",
+      "abstract": "Corporate credit assessment informs lending and investment decisions. Strong performance on individual financial tasks does not establish whether models can form and justify credit judgments across business environments. We introduce DeepCreditBench, a benchmark grounded in corporate credit practice. Its TriCredit framework organizes three complementary tiers: multi-horizon default prediction, cross-environment evaluation, and analytical credit report generation. The benchmark contains 84,305 training and test instances across 30 economies, 11 industries, and three macroeconomic regimes. Industry-appropriate features and explicit transfer scenarios connect the tasks to credit practice. We assess default judgments against observed events and compare probability of default (PD) estimates and ratings with model-based references from the Credit Research Initiative at the National University of Singapore (NUS-CRI). We evaluate five supervised machine learning baselines and ten large language models (LLMs), with zero-shot prompting for the main LLM evaluation. Zero-shot LLMs achieve ROC-AUCs of 0.755-0.804 on balanced default prediction tests, yet seven of ten detect fewer than a quarter of defaults at a 0.5 threshold. Transfer performance varies with the target environment and the availability of local training labels. In credit reports, the best exact agreement with NUS-CRI letter grades is 35.71%, compared with 27.00% for a constant BBB prediction. For rating migration, no model beats a constant downgrade prediction on this default-enriched sample. Predicted PDs often diverge from the reference values. These findings motivate evaluating quantitative credit judgments and their supporting explanations through complementary tasks. The data and code will be made publicly available.",
+      "authors": [
+        "Xiangyu Li",
+        "Shuping Li",
+        "Xuan Yao",
+        "Xiaoni Wang",
+        "Yuxuan Tan",
+        "Yi Zhou",
+        "Xiaoluan Liu",
+        "Kelvin J. L. Koa",
+        "Fengbin Zhu",
+        "Ke-Wei Huang"
+      ],
+      "published": "2026-12-22T09:40:45Z",
+      "url": "https://arxiv.org/abs/2612.39317",
+      "pdf_url": "https://arxiv.org/pdf/2612.39317.pdf",
+      "categories": [
+        "q-fin.RM",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "primary_category": "q-fin.RM",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "AI for business and money"
+      ],
+      "matched_keywords": [
+        "business",
+        "financial"
+      ],
+      "ranking_reason": "This paper presents a benchmark for testing how well AI models assess corporate credit risk and financial default.",
+      "explanation": "This paper introduces a benchmark to evaluate how well machine learning models and language models assess corporate credit risk. The results show that current LLMs struggle to reliably detect financial default events or predict accurate credit ratings.",
+      "why_it_matters": "It highlights the gaps in using general-purpose AI for complex financial decision-making.",
+      "project_idea": {
+        "title": "Financial Ratio Calculator",
+        "description": "Write a Python script that reads a CSV file of company financial metrics and calculates basic credit risk scores using standard formulas. Output the results into a formatted markdown report.",
+        "difficulty": "Easy",
+        "time_estimate": "2-3 hours",
+        "no_code_version": "Use Google Sheets formulas to calculate credit risk scores automatically whenever new financial data rows are added."
+      }
+    }
+  ]
+}
