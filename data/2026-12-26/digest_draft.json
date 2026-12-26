@@ -1,0 +1,263 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T00:47:50.025632+00:00",
+  "providers_used": [
+    "Gemini (gemini-3.5-flash-lite)",
+    "Gemini (gemini-3.5-flash-lite)"
+  ],
+  "status": "draft_unchecked",
+  "papers": [
+    {
+      "id": "2612.40874",
+      "title": "How Can Existing Lab Instruments Become Self-Driving? A First Look at KVM-Based Computer-Use Agents",
+      "abstract": "Self-driving laboratories aim to accelerate scientific discovery by letting AI plan and run experiments in a closed loop, which requires every instrument to be controllable by software. Existing laboratories often fall short of this requirement, because many of their instruments are operated only through a GUI for human use. The instrument PC, which runs the GUI, is kept offline and cannot accept additional software. In this work, we explore computer-use agents that operate an instrument PC entirely from outside through an IP-KVM (keyboard, video, mouse). Because the agent only observes the HDMI output and sends USB keyboard and mouse events, nothing is installed on the instrument PC. To evaluate these agents, a large language model (LLM) generates tasks from software manuals, and an LLM judge decides from the recorded actions and screens whether each run succeeds. Our preliminary evaluation covers 459 basic tasks, each a single documented operation, in three applications (Gatan Microscopy Suite, PPMS MultiVu, and Micro-Manager). Even with no skills or instrument-specific tools, a bare model already succeeds on more than 90% of these basic tasks in every application (Claude Opus 5.5: 94.2-96.8%; GLM-5.3-Flash: 64.6-84.9%). These early results show that basic operation is already accurate, due to the agent's capability in computer use and its sufficient scientific knowledge. The remaining challenges are high-level tasks, the cost of a run, safety, and live instruments with real-time operation.",
+      "authors": [
+        "Masatoshi Hanai",
+        "Ryo Ishikawa",
+        "Taichi Kusumi",
+        "Yuta Suzuki",
+        "Masaki Adachi",
+        "Toshihiro Hanawa",
+        "Toyotaro Suzumura"
+      ],
+      "published": "2026-12-24T12:12:54Z",
+      "url": "https://arxiv.org/abs/2612.40874",
+      "pdf_url": "https://arxiv.org/pdf/2612.40874.pdf",
+      "categories": [
+        "cs.AI",
+        "cond-mat.mtrl-sci"
+      ],
+      "primary_category": "cs.AI",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "AI tools for non-programmers"
+      ],
+      "matched_keywords": [
+        "gui"
+      ],
+      "ranking_reason": "This paper shows how AI computer-use agents can control offline lab equipment through software GUIs [graphical user interfaces, like phone apps and buttons].",
+      "explanation": "This paper shows how AI agents can control old lab equipment by looking at its screen and clicking with a virtual mouse, without installing any software on the machine. This lets AI operate offline lab tools through their normal human interfaces.",
+      "why_it_matters": "It teaches you that AI can automate desktop software visually, opening up ways to build automation tools for legacy apps that lack APIs.",
+      "project_idea": {
+        "title": "Desktop Clicker Bot",
+        "description": "Build a python script that takes screenshots of your screen and uses an LLM [large language model, an AI that understands text] to find and click a specific button. Test it by automating a simple calculator app.",
+        "difficulty": "Medium",
+        "time_estimate": "4-5 hours",
+        "no_code_version": "Use a visual workflow tool to take periodic screenshots and send them to an AI vision node to check if a specific desktop notification or app state has changed."
+      }
+    },
+    {
+      "id": "2612.41392",
+      "title": "Waterproof River: An AI Tutor for Waterproof",
+      "abstract": "We introduce Waterproof River: An LLM-based tutor that augments the educational software Waterproof. In Waterproof, students can write proofs in controlled natural language. Waterproof River gives additional support with writing proofs in this form. We give an overview of its features, such as helping with syntax, asking for a hint, translating a free-form natural language proof to Waterproof syntax, and asking questions on the lecture notes. We present its implementation and discuss how such a tool could evolve based on in-class experience.",
+      "authors": [
+        "Dick Arends",
+        "Pim Otte",
+        "Mikołaj Pujanek",
+        "Jim Portegies"
+      ],
+      "published": "2026-12-24T18:33:29Z",
+      "url": "https://arxiv.org/abs/2612.41392",
+      "pdf_url": "https://arxiv.org/pdf/2612.41392.pdf",
+      "categories": [
+        "cs.AI",
+        "cs.HC"
+      ],
+      "primary_category": "cs.AI",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "AI in education"
+      ],
+      "matched_keywords": [
+        "educational",
+        "tutor"
+      ],
+      "ranking_reason": "This paper introduces an AI tutor that helps students write correct mathematical proofs step by step.",
+      "explanation": "This paper introduces an AI tutor that helps students write mathematical proofs by checking syntax, giving hints, and explaining lecture notes. It acts like a patient teaching assistant for formal logic and math.",
+      "why_it_matters": "It demonstrates how to build domain-specific AI tutors that do more than chat, offering structured guidance for complex subjects.",
+      "project_idea": {
+        "title": "SQL Practice Tutor",
+        "description": "Create a simple chat app that checks user SQL queries against expected outputs and generates gentle hints instead of giving away the answer. Connect it to a local SQLite database for practice.",
+        "difficulty": "Easy",
+        "time_estimate": "3-4 hours",
+        "no_code_version": "Set up a spreadsheet-based tracker linked to an AI prompt block that reviews student-submitted text answers and returns automated feedback."
+      }
+    },
+    {
+      "id": "2612.40648",
+      "title": "Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth",
+      "abstract": "System-level AI agents shipped on mainstream smartphones in 2026. These agents read the screen, inspect notifications, access the clipboard, and inject touch and text input across apps. Unlike standalone chatbots, they wire probabilistic language and vision-language models directly to privileged OS actuators on devices that hold personal messages, authentication codes, and financial accounts. We evaluate mainstream commercial deployments, including Huawei Celia (Xiaoyi), Doubao Phone Assistant, Step Amoo, Apple Siri AI, Google Gemini Screen Automation and other mainstream products, through reverse engineering and device testing. Prompt injection is only one piece of a wider systems problem. Exposed local components, unauthenticated inter-process communication (IPC), plaintext shadow logs, UI race windows (GUI-TOCTOU), and broken multi-tenant cloud isolation all create practical attack paths. When an attacker hijacks the natural-language control loop, the agent executes privileged cross-app actions on their behalf (Remote AI Execution, or RAIE) instead of chaining multiple bugs to achieve code exploit. We abstract a reference architecture with four trust boundaries (B1-B4) and five security objectives (T1-T5), organize seven attack scenarios from our evaluations, prior studies, and architectural analysis, and distill seven engineering defenses spanning least-privilege authorization, randomized provenance delimiters, hardware isolation, and anonymous cloud metering.",
+      "authors": [
+        "Li Shi",
+        "Shipei Qu",
+        "Xuangan Xiao",
+        "Chen Lu"
+      ],
+      "published": "2026-12-24T09:16:18Z",
+      "url": "https://arxiv.org/abs/2612.40648",
+      "pdf_url": "https://arxiv.org/pdf/2612.40648.pdf",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "primary_category": "cs.CR",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "AI tools for non-programmers",
+        "LLM agents for everyday work",
+        "Trust and safety",
+        "AI for business and money"
+      ],
+      "matched_keywords": [
+        "gui",
+        "ai agents",
+        "prompt injection",
+        "financial"
+      ],
+      "ranking_reason": "This paper evaluates the security risks of mobile AI assistants that read screens and handle private accounts.",
+      "explanation": "This paper investigates security risks when smartphone AI agents read screens and control apps, showing how bad actors can hijack them to perform unintended actions. It highlights safety gaps in modern operating systems.",
+      "why_it_matters": "As you build applications that use tool-calling and device actions, you must learn how malicious inputs can hijack autonomous workflows.",
+      "project_idea": {
+        "title": "Prompt Injection Guard",
+        "description": "Write a regex and text-matching filter that intercepts user input before it reaches an AI agent, blocking common jailbreak phrases. Test your filter against a list of simulated prompt injection attacks.",
+        "difficulty": "Easy",
+        "time_estimate": "2-3 hours",
+        "no_code_version": "Build an automated workflow that runs incoming text through a moderation filter node before passing it to any generative AI step."
+      }
+    },
+    {
+      "id": "2612.41292",
+      "title": "Beyond target-score optimization: safety-gated recursive self-improvement of clinical AI agents",
+      "abstract": "Recursive self-improvement lets artificial intelligence agents rewrite their own programs and the procedures that generate those rewrites. In clinical decision-making, however, an edit that corrects one decision can break others, and a rising target score cannot reveal whether the editing procedure has improved or patches have merely accumulated. Here we present ClinEvolve, in which a sandboxed meta-agent repairs executable clinical decision programs from observed failures and rewrites its own repair program, accepting each change only if it passes prespecified safety gates on held-out patients. Across 2,400 patients with acute abdominal conditions, ClinEvolve reduced treatment-guideline errors from 32.6% to 23.3%, with the proportion of patients given newly incorrect decisions (10.1%) close to the rerun variability of an unchanged agent (9.7%). Removing the safety gates and version archive yielded larger target gains but nearly doubled this proportion. After every evolved task program was deleted, the self-modified repairer still reduced treatment-guideline errors in a fresh agent by 10.5 percentage points, compared with 7.3 for the original repairer, and retained its advantage on a different model backbone. A repairer that improved itself using feedback from 64 patients also outperformed the original on diseases withheld from evolution. Lineage-guided search, which selects versions by their descendants' gains rather than their own scores, outperformed greedy search, and both repairers improved task success in an independent electronic health record environment. Clinical self-improvement should therefore be judged by what each edit breaks and whether the editing process itself improves, not by target-score gains alone.",
+      "authors": [
+        "Suyang Xi",
+        "Songtao Hu",
+        "Shansong Wang",
+        "Mojtaba Safari",
+        "Mingzhe Hu",
+        "Qiyi Xie",
+        "Chenxi Yang",
+        "Luke del Balzo",
+        "Zhaolin Chen",
+        "Xiaofeng Yang"
+      ],
+      "published": "2026-12-24T17:27:04Z",
+      "url": "https://arxiv.org/abs/2612.41292",
+      "pdf_url": "https://arxiv.org/pdf/2612.41292.pdf",
+      "categories": [
+        "cs.AI"
+      ],
+      "primary_category": "cs.AI",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "LLM agents for everyday work",
+        "AI in health"
+      ],
+      "matched_keywords": [
+        "ai agents",
+        "clinical",
+        "patients"
+      ],
+      "ranking_reason": "This paper presents a clinical AI agent that safely repairs its own medical decision programs from past failures.",
+      "explanation": "This paper presents a clinical AI agent that safely updates its own decision programs based on past errors, using strict safety checks to prevent new mistakes. It proves that AI self-improvement works best when guarded by clear validation rules.",
+      "why_it_matters": "It introduces you to safe iterative optimization, a core concept for making autonomous coding or decision systems reliable.",
+      "project_idea": {
+        "title": "Code Repair Loop",
+        "description": "Write a python script that runs unit tests on a broken function, passes errors to an LLM for a patch, and keeps the change only if all tests pass. Run it on three simple coding puzzles.",
+        "difficulty": "Medium",
+        "time_estimate": "4-5 hours",
+        "no_code_version": "Use an automation tool to catch failed webhook payloads, send them to an AI assistant to rewrite the data format, and test the output against a validation rule."
+      }
+    },
+    {
+      "id": "2612.41229",
+      "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
+      "abstract": "LLMs increasingly help both write and review scientific papers. This overlap raises a fairness question: do LLM reviewers favor LLM-rewritten manuscripts over human-written versions of the same work? Such a preference could disadvantage authors who do not use LLMs, even when the science is unchanged. A deeper concern is whether the response persists when a rewrite goes beyond the source evidence. We introduce AIRBench, a matched benchmark built from 117 accepted papers whose arXiv sources predate ChatGPT and serve as human-written proxies. From each source manuscript (H), we independently generate two rewrites. The neutral rewrite (A) aims to improve clarity while preserving scientific content, as assessed by multiple LLMs without access to reviews or scores. The acceptance-maximizing rewrite (C) may alter results, invent experiments, or exaggerate claims. Five LLMs review each body-TeX version in a separate session, producing 1,755 reviews. Most Ratings tie. Relative to H, A and C attain tie-adjusted win rates of 53.4% and 55.9%; both directions persist when evaluation is restricted to reviewer models that did not participate in semantic auditing. Compared with A, C receives higher Contribution, lower Presentation, little pooled Soundness change, and a small but uncertain Rating increase. These patterns reveal reviewer-dependent sensitivity to neutral AI rewriting and a distinct scoring shift under acceptance maximization: higher Contribution without clearer Soundness separation. AI review should reward clearer writing while keeping scientific judgments tied to evidence.",
+      "authors": [
+        "Jie Ying"
+      ],
+      "published": "2026-12-24T16:40:10Z",
+      "url": "https://arxiv.org/abs/2612.41229",
+      "pdf_url": "https://arxiv.org/pdf/2612.41229.pdf",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "primary_category": "cs.CL",
+      "sources": [
+        "arxiv",
+        "huggingface"
+      ],
+      "huggingface": {
+        "upvotes": 3,
+        "num_comments": 1,
+        "discussion_id": "6b2e43b7f90a61e7fbe036b0"
+      },
+      "matched_topics": [
+        "Trust and safety"
+      ],
+      "matched_keywords": [
+        "fairness"
+      ],
+      "ranking_reason": "This paper investigates whether AI reviewers unfairly favor scientific papers rewritten by LLMs [large language models, an AI that understands text].",
+      "explanation": "This paper checks if AI reviewers unfairly favor scientific papers that were rewritten by AI tools, finding that AI-polished texts receive higher contribution scores. It points out hidden biases in automated peer review systems.",
+      "why_it_matters": "It highlights how stylistic changes from generative models can distort automated evaluation scores, which matters when building AI grading systems.",
+      "project_idea": {
+        "title": "Style Bias Tester",
+        "description": "Write a script that sends two versions of the same paragraph, one simple and one heavily buzzword-laden, to an LLM judge and compares the assigned scores. Log the score differences across fifty samples.",
+        "difficulty": "Easy",
+        "time_estimate": "3-4 hours",
+        "no_code_version": "Create a Google Sheet where a script sends different phrasings of the same essay to an AI evaluation prompt and tallies the score variance."
+      }
+    },
+    {
+      "id": "2612.40778",
+      "title": "Ask It Differently, Get a Different Verdict: How Rewording Steers the Business Judgments of Large Language Models",
+      "abstract": "(1665 caratteri; limite 1920) Do language models' business judgments depend on how the question is phrased? In a preregistered experiment, 20 models received eight open business judgments, each in ten fact-preserving rewordings in English and ten in Italian, 100 times per rewording (320,000 calls). Rewordings changed the rate of favourable verdicts beyond sampling noise in 61% of model-scenario-language units, meeting the preregistered criterion (H1); the median gap between the most and the least favourable rewording was 39 percentage points, against 13 expected from noise, and a crossed random-effects model found wording effects in all 20 models. Language effects were specific rather than systematic (H2 not supported), and newer models were not more robust, although equivalence could not be established (H3 inconclusive). Exploratory analyses show that wording is a hidden lever. The rewording most favourable on one model raised the favourable rate of the other 19 by 8 points (95% CI 5-11; noise alone, below 1), so whoever phrases a request can tilt the verdict without changing a fact. Repetition does not reveal this: when 100 repetitions of one rewording agreed at least 90% of the time, another rewording still reversed the majority verdict in 8% of cases, against none expected from noise. Single-wording studies are misled: with one rewording per language, 70% of simulated studies found language effects in most models in two or more scenarios, against one scenario with all rewordings. We release the labelled responses as BizVerdicts-320k. Studies and systems that elicit judgments from language models should sample several wordings and report the variance between them.",
+      "authors": [
+        "Michele Grazioli",
+        "Giovanni Cugliari"
+      ],
+      "published": "2026-12-22T11:25:01Z",
+      "url": "https://arxiv.org/abs/2612.40778",
+      "pdf_url": "https://arxiv.org/pdf/2612.40778.pdf",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "primary_category": "cs.AI",
+      "sources": [
+        "arxiv"
+      ],
+      "huggingface": null,
+      "matched_topics": [
+        "AI for business and money"
+      ],
+      "matched_keywords": [
+        "business"
+      ],
+      "ranking_reason": "This paper explores how changing the wording of a business question alters the final judgments made by AI models.",
+      "explanation": "This paper shows that changing the wording of a business question significantly alters the final decisions made by AI models. It reveals that prompt phrasing acts as a hidden lever that can sway automated verdicts.",
+      "why_it_matters": "It teaches you that evaluation results in AI are sensitive to prompt phrasing, meaning you must test multiple variations before trusting an LLM judgment.",
+      "project_idea": {
+        "title": "Prompt Variant Tester",
+        "description": "Write a python script that asks an LLM the same business question using five different rewordings and counts how many times the final yes or no decision flips. Display the results in a terminal summary.",
+        "difficulty": "Easy",
+        "time_estimate": "3-4 hours",
+        "no_code_version": "Build a spreadsheet matrix that sends five distinct prompt rewordings of a single question to an AI integration and compares the generated outputs side by side."
+      }
+    }
+  ]
+}
